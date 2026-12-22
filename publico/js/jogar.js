@@ -1,7 +1,7 @@
 // Celular de quem joga: entra pelo PIN (ou QR code), monta o boneco e responde.
 
 import {
-  h, $, trocar, simbolo, avatarSvg, avatarSorteado, conectar, vibrar, CORES, NOMES_SIMBOLOS, PARTES_AVATAR, NOMES_PARTES, ROTULOS_TIPO, formatar, formatarValor, ordinal,
+  h, $, trocar, simbolo, avatarImagem, avatarSorteado, conectar, vibrar, CORES, NOMES_SIMBOLOS, TOTAL_BONECOS, ROTULOS_TIPO, formatar, formatarValor, ordinal,
 } from './comum.js';
 
 const tela = $('#tela');
@@ -19,11 +19,11 @@ const estado = {
   dentro: false,
 };
 
-/** O boneco guardado no celular, se for do modelo atual (o antigo não tinha a parte "pele"). */
+/** O boneco guardado no celular, se for do modelo atual (os antigos eram montados por partes). */
 function avatarSalvo() {
   try {
     const a = JSON.parse(localStorage.getItem('bp-avatar') ?? 'null');
-    return a && 'pele' in a ? a : null;
+    return Number.isInteger(a?.boneco) && a.boneco >= 0 && a.boneco < TOTAL_BONECOS ? a : null;
   } catch {
     return null;
   }
@@ -112,25 +112,32 @@ function telaNome() {
   estado.atualizarSorteio = (nome) => { nomeSorteado.textContent = nome; };
 }
 
+/** Galeria de bonecos: toca em um para escolher. */
 function editorDeBoneco(aoMudar) {
   const previa = h('div.boneco-grande');
-  const desenhar = () => trocar(previa, avatarSvg(estado.avatar));
-  desenhar();
-  const nomes = NOMES_PARTES;
-  const mudar = (parte, passo) => {
-    const total = PARTES_AVATAR[parte];
-    estado.avatar = { ...estado.avatar, [parte]: (estado.avatar[parte] + passo + total) % total };
-    desenhar();
-    localStorage.setItem('bp-avatar', JSON.stringify(estado.avatar));
-    aoMudar?.();
+  const opcoes = Array.from({ length: TOTAL_BONECOS }, (_, n) => h('button.boneco-op', {
+    type: 'button', role: 'radio', 'aria-label': `Boneco ${n + 1}`, onclick: () => escolher(n),
+  }, avatarImagem({ boneco: n })));
+  const marcar = () => {
+    trocar(previa, avatarImagem(estado.avatar));
+    opcoes.forEach((b, n) => b.setAttribute('aria-checked', String(n === estado.avatar.boneco)));
   };
+  function escolher(n) {
+    estado.avatar = { boneco: n };
+    localStorage.setItem('bp-avatar', JSON.stringify(estado.avatar));
+    marcar();
+    aoMudar?.();
+  }
+  marcar();
+  const galeria = h('div.galeria-bonecos', { role: 'radiogroup', 'aria-label': 'Bonecos' }, opcoes);
+  // Ao abrir, rola a galeria (só ela) até o boneco escolhido.
+  requestAnimationFrame(() => { const b = opcoes[estado.avatar.boneco]; if (b) galeria.scrollTop = b.offsetTop - galeria.clientHeight / 2 + b.offsetHeight / 2; });
   return h('div.boneco', {},
     previa,
-    h('div.boneco-partes', {}, Object.keys(nomes).map((parte) => h('div.parte', {},
-      h('button.seta', { type: 'button', 'aria-label': `${nomes[parte]} anterior`, onclick: () => mudar(parte, -1) }, '‹'),
-      h('span', {}, nomes[parte]),
-      h('button.seta', { type: 'button', 'aria-label': `Próximo ${nomes[parte].toLowerCase()}`, onclick: () => mudar(parte, 1) }, '›')))),
-    h('button.link', { type: 'button', onclick: () => { estado.avatar = avatarSorteado(); desenhar(); aoMudar?.(); } }, 'Sortear um boneco'));
+    h('div.boneco-lado', {},
+      h('p.boneco-titulo', {}, 'Escolha o seu boneco'),
+      h('button.link', { type: 'button', onclick: () => { escolher(avatarSorteado().boneco); const b = opcoes[estado.avatar.boneco]; b.parentElement.scrollTop = b.offsetTop - b.parentElement.clientHeight / 2 + b.offsetHeight / 2; } }, 'Sortear um boneco')),
+    galeria);
 }
 
 // ---------- mensagens ----------
@@ -205,7 +212,8 @@ function voltar() {
 function receber(v) {
   estado.v = v;
   document.body.dataset.fase = v.fase;
-  const chave = [v.fase, v.pergunta?.numero, v.respondi, v.quiz.id, v.modo].join(':');
+  // O boneco entra na chave: ao trocar de boneco, a tela (e o rodapé) desenham o novo na hora.
+  const chave = [v.fase, v.pergunta?.numero, v.respondi, v.quiz.id, v.modo, v.eu.avatar?.boneco].join(':');
   if (chave === estado.chave) {
     if (v.fase === 'sala') atualizarSala(v);
     return;
@@ -232,7 +240,7 @@ function cabecalho(v) {
 
 function rodape(v) {
   return h('footer.rodape', {},
-    h('span.rodape-boneco', {}, avatarSvg(v.eu.avatar)),
+    h('span.rodape-boneco', {}, avatarImagem(v.eu.avatar)),
     h('span.rodape-nome', {}, v.eu.nome),
     v.fase !== 'sala' && v.modo !== 'equipes' ? h('span.rodape-pontos', {}, textoDosPontos(v)) : null);
 }
@@ -251,7 +259,7 @@ function telaSala(v) {
   return h('div.sala', {},
     h('p.grande', {}, 'Você está dentro!'),
     h('p', {}, 'Confira se o seu nome apareceu na tela grande.'),
-    h('div.boneco-sala', {}, avatarSvg(v.eu.avatar)),
+    h('div.boneco-sala', {}, avatarImagem(v.eu.avatar)),
     h('button.botao.secundario', { onclick: () => abrirEditor() }, 'Trocar o boneco'),
     blocoDeEquipes,
     reacoes());
@@ -313,7 +321,7 @@ function telaResposta(v) {
       const opcoes = p.tipo === 'vf' ? [{ texto: 'Verdadeiro' }, { texto: 'Falso' }] : p.opcoes;
       if (p.tipo === 'enquete' && opcoes.some((o) => o.avatar)) {
         return h('div.resposta', {}, titulo, h('div.lista-pessoas', {}, opcoes.map((o, i) => h('button.pessoa-op', { onclick: () => responder([i]) },
-          h('span.pessoa-op-boneco', {}, avatarSvg(o.avatar)), o.texto))));
+          h('span.pessoa-op-boneco', {}, avatarImagem(o.avatar)), o.texto))));
       }
       const marcadas = new Set();
       const enviarMulti = h('button.botao.largo', { disabled: true, onclick: () => responder([...marcadas]) }, 'Enviar');
@@ -450,7 +458,7 @@ function colocacaoNoPodio(v) {
     h('p.podio-nome', {}, v.modo === 'equipes' && v.nomeEquipe ? `Equipe ${v.nomeEquipe}` : v.eu.nome),
     h('p.podio-valor', {}, valor),
     h('div.podio-retrato', {},
-      h('div.boneco-sala', {}, avatarSvg(v.eu.avatar)),
+      h('div.boneco-sala', {}, avatarImagem(v.eu.avatar)),
       h('div.faixa', {}, medalha ? h(`span.medalha-cel.${medalha}`, {}, v.posicao) : h('span.faixa-texto', {}, 'Obrigado por jogar!'))),
     h('p.dica', {}, 'Se o anfitrião começar outra rodada, você já entra junto.'),
     reacoes());

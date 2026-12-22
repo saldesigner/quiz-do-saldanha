@@ -30,13 +30,17 @@ body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
 .quiz-nome { margin: 0; font-weight: 700; font-size: 1.3rem; text-align: center; }
 .voltar { background: var(--verde); box-shadow: 0 4px 0 #1a6008; }
 
-.boneco { display: grid; grid-template-columns: 8rem 1fr; gap: 0.4rem 1rem; align-items: center; }
-.boneco-grande { width: 8rem; height: 8rem; grid-row: span 2; }
-.boneco-partes { display: grid; gap: 0.3rem; }
-.parte { display: grid; grid-template-columns: 2.6rem 1fr 2.6rem; align-items: center; text-align: center; font-weight: 600; font-size: 0.95rem; }
+.boneco { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.7rem 1rem; align-items: center; }
+.boneco-grande { width: 6.5rem; height: 6.5rem; border-radius: 50%; box-shadow: 0 0 0 4px var(--roxo); }
+.boneco-lado { display: grid; gap: 0.1rem; justify-items: start; text-align: left; }
+.boneco-titulo { margin: 0; font-weight: 700; font-size: 1.1rem; }
+.galeria-bonecos { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(3.3rem, 1fr)); gap: 0.45rem; max-height: 14.5rem; overflow-y: auto; padding: 0.35rem; overscroll-behavior: contain; }
+.boneco-op { border: 0; padding: 0; background: none; border-radius: 50%; aspect-ratio: 1; box-shadow: 0 0 0 2px var(--linha); transition: transform 0.1s; }
+.boneco-op:active { transform: scale(0.92); }
+.boneco-op[aria-checked='true'] { box-shadow: 0 0 0 4px var(--roxo); }
 .seta { width: 2.6rem; height: 2.4rem; border: 0; border-radius: 14px; background: var(--cinza); color: var(--tinta); font-size: 1.3rem; font-weight: 700; }
 .seta:disabled { opacity: 0.3; }
-.boneco .link { grid-column: 2; justify-self: start; padding: 0.2rem 0; color: var(--roxo); }
+.boneco .link { padding: 0.2rem 0; color: var(--roxo); }
 .sorteio { text-align: center; display: grid; gap: 0.4rem; justify-items: center; }
 .sorteio p { margin: 0; }
 .nome-sorteado { font-size: 1.8rem !important; font-weight: 700; color: var(--roxo); }

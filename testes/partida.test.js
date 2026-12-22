@@ -271,3 +271,16 @@ test('o emoji de uma pergunta não vai para a tela (dava a resposta); o do slide
   if (p.fase === 'pronto') p.avancar();
   assert.equal(p.vistaAnfitriao().pergunta.emoji, undefined);
 });
+
+test('avatar é um dos 48 bonecos; o modelo antigo por partes vira sempre o mesmo boneco', async () => {
+  const { limparAvatar } = await import('../lib/partida.js');
+  assert.deepEqual(limparAvatar({ boneco: 5 }), { boneco: 5 });
+  assert.deepEqual(limparAvatar({ boneco: 47 }), { boneco: 47 });
+  assert.deepEqual(limparAvatar({ boneco: 48 }).boneco < 48, true);
+  assert.deepEqual(limparAvatar({ boneco: -1 }).boneco >= 0, true);
+  assert.deepEqual(limparAvatar({ boneco: '3' }), { boneco: 3 });
+  const antigo = { pele: 2, cabelo: 4, corCabelo: 1, roupa: 3, detalhe: 0 };
+  assert.deepEqual(limparAvatar(antigo), limparAvatar({ ...antigo }));
+  assert.ok(Number.isInteger(limparAvatar({}).boneco));
+  assert.ok(Number.isInteger(limparAvatar(null).boneco));
+});

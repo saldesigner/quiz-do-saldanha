@@ -43,7 +43,7 @@ Também dá para atualizar à mão: baixe o instalador novo e abra. Quem está n
 1. Dê dois cliques no atalho **Quiz do Saldanha** na área de trabalho. A tela grande abre sozinha no navegador.
 2. Escolha um quiz, o jeito de jogar e clique em **Abrir a sala**.
 3. Cada pessoa aponta a câmera do celular para o QR code. Quem preferir pode digitar o endereço que aparece na tela (por exemplo `192.168.15.10:3456`) e o PIN.
-4. Cada um escolhe o nome e monta o boneco. Quando todos aparecerem na sala, clique em **Começar**.
+4. Cada um escolhe o nome e um dos 48 bonecos. Quando todos aparecerem na sala, clique em **Começar**.
 5. Para avançar, use o botão no canto de baixo ou a **barra de espaço**.
 
 Os celulares precisam estar no **mesmo Wi-Fi** do computador.

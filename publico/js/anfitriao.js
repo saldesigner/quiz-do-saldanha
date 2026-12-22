@@ -2,7 +2,7 @@
 
 import qrcode from '/vendor/qrcode.mjs';
 import {
-  h, $, trocar, simbolo, avatarSvg, conectar, cronometro, CORES, NOMES_MODOS, ROTULOS_TIPO, formatar, formatarValor, ordinal,
+  h, $, trocar, simbolo, avatarImagem, conectar, cronometro, CORES, NOMES_MODOS, ROTULOS_TIPO, formatar, formatarValor, ordinal,
 } from './comum.js';
 import { trilhaDe, efeito, destravarSom, ligarSom, somLigado } from './som.js';
 
@@ -368,13 +368,13 @@ const TELAS = {
 
 function fichaDeJogador(j, aoClicar) {
   return h('button.ficha', { onclick: aoClicar, title: `${j.nome}: clique para opções`, 'data-off': j.conectado ? null : 'sim' },
-    h('span.ficha-boneco', {}, avatarSvg(j.avatar)), h('span.ficha-nome', {}, j.nome));
+    h('span.ficha-boneco', {}, avatarImagem(j.avatar)), h('span.ficha-nome', {}, j.nome));
 }
 
 function menuDoJogador(j) {
   const v = estado.v;
   const d = caixa([
-    h('div.caixa-pessoa', {}, h('span.ficha-boneco', {}, avatarSvg(j.avatar)), h('strong', {}, j.nome)),
+    h('div.caixa-pessoa', {}, h('span.ficha-boneco', {}, avatarImagem(j.avatar)), h('strong', {}, j.nome)),
     v.modo === 'equipes' ? h('div.mover', {}, h('p', {}, 'Mudar de equipe:'),
       v.equipes.map((e) => h('button.botao.secundario', { disabled: e.id === j.equipe, onclick: () => { estado.conexao.enviar({ t: 'moverJogador', id: j.id, equipe: e.id }); d.close(); } }, e.nome))) : null,
     h('div.caixa-botoes', {},
@@ -449,7 +449,7 @@ function respostas(p, resultado) {
     const certa = resultado?.certas?.[i];
     return h(`div.resposta-barra.cor-${corDaOpcao(p.tipo, i)}`, { 'data-certa': resultado?.certas ? String(Boolean(certa)) : null },
       simbolo(simboloDaOpcao(p.tipo, i)),
-      o.avatar ? h('span.resposta-boneco', {}, avatarSvg(o.avatar)) : null,
+      o.avatar ? h('span.resposta-boneco', {}, avatarImagem(o.avatar)) : null,
       h('span.resposta-texto', {}, o.texto),
       resultado?.certas && certa ? h('span.resposta-certo', { 'aria-label': 'Resposta certa' }, '✓') : null);
   }));
@@ -535,7 +535,7 @@ function telaResultado(v) {
       const pos = (x) => `${((x - p.min) / (p.max - p.min)) * 100}%`;
       centro = h('div.regua-resultado', {},
         h('div.regua-trilho', {},
-          r.palpites.map((g) => h('span.palpite', { style: { left: pos(g.valor) }, title: `${g.nome}: ${formatarValor(g.valor)}`, 'data-certo': String(g.certo) }, avatarSvg(g.avatar))),
+          r.palpites.map((g) => h('span.palpite', { style: { left: pos(g.valor) }, title: `${g.nome}: ${formatarValor(g.valor)}`, 'data-certo': String(g.certo) }, avatarImagem(g.avatar))),
           h('span.alvo', { style: { left: pos(r.certo) } }, h('strong', {}, formatarValor(r.certo), p.unidade ? ` ${p.unidade}` : ''))),
         h('div.regua-pontas', {}, h('span', {}, formatarValor(p.min)), h('span', {}, formatarValor(p.max))));
       break;
@@ -586,7 +586,7 @@ function telaPlacar(v) {
     h('ol.placar-lista', {}, linhas.map((l) => {
       const valor = h('span.placar-pontos', {}, formatar(l.pontos - l.ganho));
       const linha = h('li.placar-linha', { style: { '--subiu': l.subiu } },
-        h('span.placar-bonecos', {}, l.avatares.map((a) => avatarSvg(a))),
+        h('span.placar-bonecos', {}, l.avatares.map((a) => avatarImagem(a))),
         h('span.placar-nome', {}, l.nome, l.sequencia >= 3 ? h('span.sequencia', { title: `${l.sequencia} acertos seguidos` }, ` 🔥${l.sequencia}`) : null),
         valor);
       contarAte(valor, l.pontos - l.ganho, l.pontos);
@@ -615,7 +615,7 @@ function telaPodio(v) {
   const [primeiro, segundo, terceiro] = v.placar;
   const valorDe = (l) => `${formatar(l.pontos)} pontos`;
   const degrau = (l, lugar) => h(`div.degrau.lugar-${lugar}`, { 'data-revelado': 'nao' },
-    h('div.degrau-gente', {}, l ? l.avatares.slice(0, 4).map((a) => h('span.degrau-boneco', {}, avatarSvg(a))) : null),
+    h('div.degrau-gente', {}, l ? l.avatares.slice(0, 4).map((a) => h('span.degrau-boneco', {}, avatarImagem(a))) : null),
     h('div.degrau-bloco', {},
       h('span.degrau-tampa'),
       h('span.medalha', {}, lugar),

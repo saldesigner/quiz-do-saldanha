@@ -259,14 +259,14 @@ body.celular[data-fase='resposta'] .reacoes button { background: #fff; }
 /* pergunta no celular: cartão branco com fita e pílula colorida embaixo */
 .pergunta-cel { font-family: var(--serifa); font-weight: 700; }
 .pergunta-cel.pequena { position: relative; display: grid; justify-items: center; gap: 0.35rem; padding-bottom: 1.1rem; text-align: center; background: #fff; color: var(--tinta); border: 0; box-shadow: 0 4px 0 var(--linha); }
-.pergunta-cel.pequena::after { content: ''; position: absolute; left: 50%; bottom: 0.4rem; width: 3rem; height: 0.35rem; border-radius: 99px; background: var(--vermelho); transform: translateX(-50%); }
+.pergunta-cel.pequena::after { content: ''; position: absolute; left: 50%; bottom: 0.35rem; width: 2.4rem; height: 0.28rem; border-radius: 99px; background: var(--vermelho); transform: translateX(-50%); }
 .pergunta-cel .pergunta-rotulo { --fita: var(--vermelho); display: inline-flex; padding: 0.3em 1.5em 0.3em 0.8em; background: var(--fita); color: #fff; font-size: 0.68rem; clip-path: polygon(0 0, calc(100% - 0.9em) 0, 100% 50%, calc(100% - 0.9em) 100%, 0 100%); border-radius: 4px 0 0 4px; }
-.pergunta-cel-texto { font-size: clamp(1.9rem, 8.6vw, 2.6rem); line-height: 1.12; padding: 0.2rem 0.2rem 0.4rem; }
-.pergunta-cel[data-tamanho='media'] .pergunta-cel-texto { font-size: clamp(1.6rem, 7vw, 2.2rem); }
-.pergunta-cel[data-tamanho='longa'] .pergunta-cel-texto { font-size: clamp(1.3rem, 5.6vw, 1.8rem); }
+/* na tela de respostas a pergunta fica num cabeçalho pequeno: ela já apareceu grande na leitura */
+.pergunta-cel-texto { font-size: 1.1rem; line-height: 1.22; }
+.pergunta-cel[data-tamanho='longa'] .pergunta-cel-texto { font-size: 1rem; }
 /* a pergunta fica com o espaço que sobra; os cartões de resposta têm altura contida */
-.celular .pergunta-cel.pequena { align-content: center; min-height: clamp(10rem, 28vh, 16rem); padding-top: 0.9rem; padding-bottom: 1.6rem; }
-.celular .ladrilhos { min-height: 14rem; gap: 0.55rem; }
+.celular .pergunta-cel.pequena { padding: 0.6rem 0.9rem 1.05rem; gap: 0.3rem; }
+.celular .ladrilhos { gap: 0.55rem; }
 .pergunta-cel.na-tv { font-family: var(--fonte); color: var(--suave); background: none; box-shadow: none; }
 .pergunta-cel.na-tv::after { display: none; }
 /* leitura no celular: a pergunta num cartão branco, em letra grande */
@@ -284,7 +284,7 @@ body.celular[data-fase='resposta'] .reacoes button { background: #fff; }
   font-family: var(--fonte); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
 }
 .ladrilho .ladrilho-faixa .simbolo, .ladrilhos[data-com-texto] .ladrilho .ladrilho-faixa .simbolo { font-size: 1.05rem; filter: none; }
-.ladrilho-texto { flex: 1; display: grid; place-items: center; padding: 0.8rem 0.9rem 1.2rem; text-align: center; position: relative; z-index: 1; font-family: var(--serifa); font-weight: 700; font-size: 1.3rem; line-height: 1.15; }
+.ladrilho-texto { flex: 1; display: grid; place-items: center; padding: 0.8rem 0.9rem 1.2rem; text-align: center; position: relative; z-index: 1; font-family: var(--serifa); font-weight: 700; font-size: 1.45rem; line-height: 1.15; }
 .ladrilho .ladrilho-texto .simbolo.grande { font-size: 3.8rem; color: #fff; filter: drop-shadow(0 3px 0 rgb(0 0 0 / 0.15)); }
 .ladrilhos .ladrilho > .simbolo.marca-dagua { width: 1em; height: 1em; position: absolute; right: -1.2rem; bottom: -1.5rem; font-size: 5.6rem; color: #fff; opacity: 0.16; filter: none; pointer-events: none; }
 .ladrilho[aria-pressed='true'] { box-shadow: 0 5px 0 var(--sombra), 0 0 0 4px #fff, 0 0 0 7px var(--cor); }

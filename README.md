@@ -75,4 +75,4 @@ A tela grande e o editor só abrem no próprio computador. Assim ninguém pelo c
 
 ## Licença
 
-Código sob a licença MIT (arquivo `LICENSE`). As bibliotecas e as fontes incluídas mantêm as próprias licenças: `ws` (MIT), `qrcode-generator` (MIT), Familjen Grotesk e Shrikhand (SIL Open Font License).
+Código sob a licença MIT (arquivo `LICENSE`). As bibliotecas e as fontes incluídas mantêm as próprias licenças: `ws` (MIT), `qrcode-generator` (MIT), Familjen Grotesk e Bebas Neue (SIL Open Font License).

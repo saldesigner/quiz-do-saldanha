@@ -13,7 +13,7 @@ body { overflow: hidden; font-size: clamp(15px, 1.05vw + 0.35vh, 26px); backgrou
   grid-column: 1 / -1; display: flex; align-items: center; gap: 1.6rem; padding: 1rem 2.4rem;
   border-bottom: 1px solid var(--linha); box-shadow: 0 2px 8px rgb(0 0 0 / 0.04);
 }
-.cabeca .marca { font-size: clamp(2rem, 3.4vw, 3.4rem); }
+.cabeca .marca { font-size: clamp(2.6rem, 4.4vw, 4.4rem); }
 .lema { margin: 0; color: var(--suave); flex: 1; }
 .coluna-quizzes { padding: 1.6rem 2.4rem 2rem; overflow-y: auto; background: var(--cinza); }
 .coluna-jogo { padding: 1.4rem 2.4rem 2rem; overflow-y: auto; display: flex; flex-direction: column; gap: 1.1rem; border-left: 1px solid var(--linha); }
@@ -60,7 +60,7 @@ legend { font-weight: 700; font-size: 1.05rem; margin-bottom: 0.5rem; padding: 0
 /* ---------- barra de baixo ---------- */
 .barra { display: flex; align-items: center; gap: 1.2rem; padding: 0.6rem 1.6rem; background: #fff; border-top: 1px solid var(--linha); }
 body[data-fase='biblioteca'] .barra { display: none; }
-.barra-marca { font-size: 1.5rem; }
+.barra-marca { font-size: 2rem; }
 .entrada-tardia { display: flex; align-items: baseline; gap: 0.45rem; color: var(--suave); flex-wrap: wrap; }
 .entrada-tardia strong { color: var(--tinta); font-size: 1.15rem; }
 .progresso { font-weight: 700; color: var(--suave); margin-left: auto; }
@@ -89,7 +89,7 @@ body[data-fase='biblioteca'] .barra { display: none; }
 .qr-botao { border: 0; padding: 0; background: none; width: clamp(7rem, 16vh, 12rem); }
 .qr { display: block; width: 100%; height: auto; }
 .sala-meio { text-align: center; padding: 3vh 2rem 1vh; }
-.sala-marca { color: #fff; font-size: clamp(3rem, 7vw, 7rem); text-shadow: 0 6px 0 rgb(0 0 0 / 0.18); }
+.sala-marca { color: #fff; font-size: clamp(4rem, 9.5vw, 9.5rem); text-shadow: 0 6px 0 rgb(0 0 0 / 0.18); }
 .sala-quiz { margin: 1vh 0 0; font-size: 1.3rem; font-weight: 700; display: flex; justify-content: center; gap: 1rem; align-items: center; }
 .sala-modo { font-size: 0.95rem; padding: 0.15rem 0.8rem; border-radius: 99px; background: rgb(255 255 255 / 0.18); }
 .sala-contador { margin: 1vh 0 0; font-size: 1.15rem; }

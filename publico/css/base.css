@@ -5,8 +5,8 @@
   font-display: swap;
 }
 @font-face {
-  font-family: 'Shrikhand';
-  src: url('/fontes/shrikhand-latin-400-normal.woff2') format('woff2');
+  font-family: 'Bebas Neue';
+  src: url('/fontes/bebas-neue-latin-400-normal.woff2') format('woff2');
   font-display: swap;
 }
 
@@ -30,7 +30,7 @@
   --prata: #c9ccd6;
   --bronze: #e0752d;
   --fonte: 'Familjen Grotesk', 'Segoe UI', system-ui, sans-serif;
-  --fonte-marca: 'Shrikhand', 'Familjen Grotesk', serif;
+  --fonte-marca: 'Bebas Neue', 'Familjen Grotesk', sans-serif;
   --raio: 16px;
   color-scheme: light;
 }
@@ -51,7 +51,7 @@ button { cursor: pointer; }
 [hidden] { display: none !important; }
 img { max-width: 100%; }
 
-.marca { font-family: var(--fonte-marca); font-weight: 400; color: var(--roxo); letter-spacing: 0.01em; margin: 0; line-height: 1; }
+.marca { font-family: var(--fonte-marca); font-weight: 400; color: var(--roxo); letter-spacing: 0.04em; margin: 0; line-height: 1; }
 
 /* botões */
 .botao {

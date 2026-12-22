@@ -32,7 +32,11 @@ Se você criou ou editou algum quiz, uma cópia fica guardada na pasta **Documen
 
 ### Atualizar
 
-Baixe o instalador novo e abra. Se o jogo estiver ligado, ele é desligado, atualizado e aberto de novo. Os quizzes que você criou ou editou continuam do jeito que estão.
+Quando sai uma versão nova, a tela grande avisa: aparece **Saiu a versão…** com o botão **Atualizar agora**. O jogo baixa a versão nova, confere se o arquivo é exatamente o publicado aqui no GitHub, desliga, atualiza e liga de novo sozinho. Os quizzes que você criou ou editou continuam do jeito que estão.
+
+Para procurar a versão nova, o jogo consulta a página de versões do GitHub quando liga e a cada 6 horas. Nada sobre você ou sobre as partidas é enviado. Sem internet, o jogo funciona normalmente e só não avisa.
+
+Também dá para atualizar à mão: baixe o instalador novo e abra. Quem está na versão 1.1.2 ou anterior precisa fazer isso uma vez, porque o aviso chegou na 1.2.0.
 
 ## Como jogar
 

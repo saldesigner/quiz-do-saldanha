@@ -366,3 +366,12 @@ body[data-fase='biblioteca'] .barra { display: none; }
 .formas-pulando span:nth-child(4) { animation-delay: 0.9s; }
 @keyframes formas-pulando { 0%, 60%, 100% { transform: translateY(0) rotate(0); } 25% { transform: translateY(-22%) rotate(-6deg); } 40% { transform: translateY(0) rotate(0); } }
 @media (prefers-reduced-motion: reduce) { .formas-pulando span { animation: none; } }
+
+/* ---------- aviso de versão nova ---------- */
+.aviso-versao { display: grid; gap: 0.5rem; padding: 1rem 1.1rem; border-radius: 18px; background: #eaf6e6; border: 2px solid var(--verde); }
+.aviso-versao strong { font-size: 1.1rem; color: #1a6008; }
+.aviso-versao p { margin: 0; color: var(--tinta); font-size: 0.95rem; }
+.aviso-botoes { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 0.2rem; }
+.aviso-botoes .botao { min-height: 2.8rem; }
+.aviso-versao .botao:not(.secundario) { background: var(--verde); box-shadow: 0 4px 0 #1a6008; }
+.link-novidades { color: var(--roxo); font-weight: 600; }

@@ -6,7 +6,8 @@ param(
   [Parameter(Mandatory)] [string] $Endereco,
   [string] $Celulares = '',
   [Parameter(Mandatory)] [int] $Jogo,
-  [switch] $PrimeiraVez
+  [switch] $PrimeiraVez,
+  [string] $Atualizado = ''
 )
 
 Add-Type -AssemblyName System.Windows.Forms
@@ -38,7 +39,9 @@ $icone.add_DoubleClick({ Start-Process $Endereco })
 $icone.add_BalloonTipClicked({ Start-Process $Endereco })
 $icone.Visible = $true
 
-if ($PrimeiraVez) {
+if ($Atualizado) {
+  $icone.ShowBalloonTip(8000, "$nome atualizado!", "Agora você está na versão $Atualizado.", 'Info')
+} elseif ($PrimeiraVez) {
   $icone.ShowBalloonTip(10000, "$nome instalado!", 'O atalho ficou na área de trabalho. Para desligar o jogo, clique com o botão direito neste ícone.', 'Info')
 } else {
   $icone.ShowBalloonTip(6000, "$nome está ligado", 'Para desligar o jogo, clique com o botão direito neste ícone.', 'Info')

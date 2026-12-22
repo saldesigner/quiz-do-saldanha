@@ -16,6 +16,8 @@ const estado = {
   chaveTela: null,
   tela: null,
   conexao: null,
+  atualizacao: null,
+  atualizando: null,
 };
 
 const OPCOES = [
@@ -97,6 +99,69 @@ async function mostrarBiblioteca() {
   }
   if (!estado.quizzes.some((q) => q.id === estado.escolha.quizId)) estado.escolha.quizId = estado.quizzes.find((q) => !q.problemas.length)?.id ?? null;
   desenharBiblioteca();
+  procurarAtualizacao();
+}
+
+// ---------- versão nova ----------
+
+let esperaAtualizacao = null;
+
+/** Pergunta ao jogo instalado se saiu versão nova. A procura no GitHub demora uns segundos depois de ligar. */
+async function procurarAtualizacao(tentativa = 1) {
+  clearTimeout(esperaAtualizacao);
+  try {
+    estado.atualizacao = await api('/api/atualizacao');
+  } catch {
+    return;
+  }
+  if (!estado.info?.versao) return; // rodando com "npm start": não há atualização automática
+  const cedo = !estado.atualizacao.verificada && tentativa < 6;
+  esperaAtualizacao = setTimeout(() => procurarAtualizacao(cedo ? tentativa + 1 : 1), cedo ? 5000 : 30 * 60 * 1000);
+  if (estado.chaveTela === 'biblioteca') desenharBiblioteca();
+}
+
+function avisoDeAtualizacao() {
+  const a = estado.atualizacao;
+  if (!a?.disponivel || sessionStorage.getItem('bp-depois') === a.versao) return null;
+  if (estado.atualizando) {
+    return h('div.aviso-versao', { role: 'status' }, h('strong', {}, estado.atualizando.erro ? 'A atualização não deu certo' : `Atualizando para a versão ${a.versao}…`),
+      h('p', {}, estado.atualizando.erro ?? 'Baixando e conferindo o arquivo. O jogo vai fechar e abrir de novo sozinho, e esta tela recarrega.'),
+      estado.atualizando.erro ? h('div.aviso-botoes', {}, h('button.botao', { onclick: () => { estado.atualizando = null; desenharBiblioteca(); } }, 'Fechar'), h('a.botao.secundario', { href: a.pagina, target: '_blank', rel: 'noopener' }, 'Abrir a página da versão')) : null);
+  }
+  const mb = a.tamanho ? ` (${Math.round(a.tamanho / 1048576)} MB)` : '';
+  return h('div.aviso-versao', { role: 'status' },
+    h('strong', {}, `Saiu a versão ${a.versao} do Quiz do Saldanha`),
+    h('p', {}, `Você está na ${a.atual}. A atualização baixa sozinha${mb}, e os quizzes que você criou ou editou continuam do jeito que estão.`),
+    h('div.aviso-botoes', {},
+      h('button.botao', { onclick: atualizarAgora }, 'Atualizar agora'),
+      h('button.botao.secundario', { onclick: () => { sessionStorage.setItem('bp-depois', a.versao); desenharBiblioteca(); } }, 'Agora não'),
+      a.pagina ? h('a.link-novidades', { href: a.pagina, target: '_blank', rel: 'noopener' }, 'Ver o que mudou') : null));
+}
+
+async function atualizarAgora() {
+  if (estado.v?.pin && !confirm('A sala aberta vai ser fechada durante a atualização. Continuar?')) return;
+  const versaoAntes = estado.info?.versao;
+  estado.atualizando = {};
+  desenharBiblioteca();
+  try {
+    const r = await fetch('/api/atualizar', { method: 'POST', headers: { 'x-quiz-saldanha': '1' } });
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).erro ?? 'Não consegui baixar a versão nova.');
+  } catch (erro) {
+    estado.atualizando = { erro: erro.message };
+    desenharBiblioteca();
+    return;
+  }
+  // O jogo fecha e abre de novo: quando voltar com outra versão, recarrega a página.
+  const fim = Date.now() + 3 * 60 * 1000;
+  const conferir = async () => {
+    try {
+      const info = await api('/api/info');
+      if (info.versao && info.versao !== versaoAntes) return location.reload();
+    } catch {}
+    if (Date.now() < fim) setTimeout(conferir, 2000);
+    else { estado.atualizando = { erro: 'O jogo não voltou sozinho. Abra pelo atalho Quiz do Saldanha na área de trabalho.' }; desenharBiblioteca(); }
+  };
+  setTimeout(conferir, 3000);
 }
 
 function desenharBiblioteca() {
@@ -141,6 +206,7 @@ function desenharBiblioteca() {
     h('section.coluna-quizzes', { 'aria-label': 'Escolha o quiz' },
       estado.quizzes.length ? lista : h('p', {}, 'Nenhum quiz por aqui ainda. Crie o primeiro no editor.')),
     h('section.coluna-jogo', { 'aria-label': 'Como jogar' },
+      avisoDeAtualizacao(),
       quiz ? h('div.escolhido', {}, h('span.escolhido-emoji', { 'aria-hidden': 'true' }, quiz.emoji),
         h('div', {}, h('h2', {}, quiz.titulo), h('p', {}, quiz.descricao))) : null,
       modos, quantas, opcoes,

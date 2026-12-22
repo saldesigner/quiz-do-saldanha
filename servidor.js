@@ -118,7 +118,19 @@ async function tratarApi(req, res, caminho) {
   if (req.method !== 'GET' && req.headers['x-quiz-saldanha'] !== '1') return responder(res, 403, { erro: 'Pedido recusado.' });
 
   if (caminho === '/api/info') {
-    return responder(res, 200, { enderecos: enderecos(), porta, anfitriaoNaRede: ANFITRIAO_NA_REDE });
+    return responder(res, 200, { enderecos: enderecos(), porta, anfitriaoNaRede: ANFITRIAO_NA_REDE, versao: globalThis.quizDoSaldanha?.versao ?? null });
+  }
+  // Versão nova do jogo instalado (instalador/principal.cjs). Rodando com "npm start", não há aviso.
+  if (caminho === '/api/atualizacao' && req.method === 'GET') {
+    return responder(res, 200, globalThis.quizDoSaldanha?.atualizacao() ?? { disponivel: false });
+  }
+  if (caminho === '/api/atualizar' && req.method === 'POST') {
+    if (!globalThis.quizDoSaldanha) return responder(res, 400, { erro: 'Só o jogo instalado se atualiza sozinho.' });
+    try {
+      return responder(res, 202, await globalThis.quizDoSaldanha.atualizar());
+    } catch (erro) {
+      return responder(res, 502, { erro: erro.message });
+    }
   }
   if (caminho === '/api/quizzes' && req.method === 'GET') return responder(res, 200, await acervo.listar());
   if (caminho === '/api/quizzes' && req.method === 'POST') {

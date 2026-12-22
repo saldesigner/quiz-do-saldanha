@@ -13,7 +13,8 @@
 // Para testes, estas variáveis trocam os lugares de verdade por pastas de teste:
 // QUIZ_PASTA_INSTALACAO, QUIZ_AREA_DE_TRABALHO, QUIZ_MENU_INICIAR, QUIZ_DOCUMENTOS,
 // QUIZ_SEM_REGISTRO=1, QUIZ_SEM_DIALOGO=1 (responde "sim"), QUIZ_NAO_ABRIR=1, QUIZ_SEM_NAVEGADOR=1
-// e QUIZ_SEM_BANDEJA=1 (sem o ícone ao lado do relógio).
+// e QUIZ_SEM_BANDEJA=1 (sem o ícone ao lado do relógio). QUIZ_ATUALIZACOES troca o endereço onde o jogo
+// procura versões novas (o padrão é a última versão publicada no GitHub).
 
 const sea = require('node:sea');
 const fs = require('node:fs');
@@ -36,6 +37,8 @@ const BANDEJA = path.join(PASTA, 'bandeja.ps1');
 const REGISTRO = path.join(PASTA, 'registro.txt');
 const ORIGINAIS = path.join(APP, 'quizzes-originais.json');
 const VERSAO = Buffer.from(sea.getAsset('versao')).toString('utf8');
+const VERSAO_CURTA = VERSAO.split('+')[0];
+const ATUALIZACOES = env.QUIZ_ATUALIZACOES || 'https://api.github.com/repos/saldesigner/quiz-do-saldanha/releases/latest';
 const BOM = Buffer.from([0xef, 0xbb, 0xbf]); // o PowerShell do Windows só lê acentos em .ps1 com BOM
 
 process.title = NOME;
@@ -136,6 +139,15 @@ function quizzesDaPessoa() {
   return nomes.filter((f) => originais[`quizzes/${f}`] !== hash(fs.readFileSync(path.join(pasta, f)))).map((f) => path.join(pasta, f));
 }
 
+/** Desliga o jogo instalado nesta pasta, se estiver ligado. */
+function desligarJogoInstalado() {
+  try {
+    powershell(`Get-CimInstance Win32_Process -Filter "Name='${NOME}.exe'" | Where-Object { $_.ExecutablePath -eq ${ps(EXE)} -and $_.ProcessId -ne ${process.pid} } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }`);
+  } catch (erro) {
+    registrarNoArquivo('Não consegui desligar o jogo:', erro.message);
+  }
+}
+
 // ---------- instalar ----------
 
 function criarAtalhos(desktop, menu) {
@@ -169,7 +181,7 @@ function instalar() {
       break;
     } catch (erro) {
       if (!['EBUSY', 'EPERM', 'EACCES'].includes(erro.code)) throw erro;
-      if (tentativa === 1) spawnSync('taskkill.exe', ['/f', '/fi', `IMAGENAME eq ${NOME}.exe`, '/fi', `PID ne ${process.pid}`], semJanela);
+      if (tentativa === 1) desligarJogoInstalado();
       if (tentativa === 5) {
         avisar(`Não consegui atualizar o ${NOME} porque ele está ligado. Desligue o jogo pelo ícone ao lado do relógio (botão direito > Desligar) e abra este instalador de novo.`);
         process.exit(1);
@@ -184,8 +196,9 @@ function instalar() {
   registrar();
   registrarNoArquivo(`Instalado em ${PASTA} (versão ${VERSAO})`);
   if (env.QUIZ_NAO_ABRIR === '1') return;
-  // Liga o jogo já instalado e fecha o instalador.
-  spawn(EXE, ['--primeira-vez'], { detached: true, stdio: 'ignore', cwd: PASTA }).unref();
+  // Liga o jogo já instalado e fecha o instalador. Numa atualização pelo próprio jogo, a tela grande
+  // que já estava aberta recarrega sozinha, então não abre outra aba.
+  spawn(EXE, [args.includes('--atualizar') ? '--atualizado' : '--primeira-vez'], { detached: true, stdio: 'ignore', cwd: PASTA }).unref();
 }
 
 // ---------- desinstalar ----------
@@ -205,7 +218,7 @@ function desinstalar() {
     for (const f of minhas) fs.copyFileSync(f, path.join(copia, path.basename(f)));
   }
   // Desliga o jogo, se estiver ligado (o ícone ao lado do relógio some junto).
-  spawnSync('taskkill.exe', ['/f', '/fi', `IMAGENAME eq ${NOME}.exe`, '/fi', `PID ne ${process.pid}`], semJanela);
+  desligarJogoInstalado();
   fs.rmSync(path.join(desktop, `${NOME}.lnk`), { force: true });
   fs.rmSync(menu, { recursive: true, force: true });
   if (env.QUIZ_SEM_REGISTRO !== '1') spawnSync('reg.exe', ['delete', CHAVE_REGISTRO, '/f'], semJanela);
@@ -215,6 +228,78 @@ function desinstalar() {
   // Este próprio .exe só pode ser apagado depois de fechar: um cmd espera um pouco e apaga a pasta.
   spawn('cmd.exe', ['/c', `ping -n 4 127.0.0.1 >nul & rmdir /s /q "${PASTA}"`], { detached: true, stdio: 'ignore', windowsVerbatimArguments: true, ...semJanela }).unref();
 }
+
+// ---------- atualizações ----------
+
+const novaVersao = { verificada: false, disponivel: false };
+let baixando = null;
+
+const numeros = (v) => String(v).replace(/^v/i, '').split('.').map((n) => Number.parseInt(n, 10) || 0);
+function maisNova(a, b) {
+  const [x, y] = [numeros(a), numeros(b)];
+  for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) > (y[i] ?? 0);
+  return false;
+}
+
+/** Pergunta ao GitHub qual é a última versão publicada. Sem internet, não faz nada. */
+async function verificarAtualizacao() {
+  try {
+    const r = await fetch(ATUALIZACOES, { headers: { 'User-Agent': 'quiz-do-saldanha', Accept: 'application/vnd.github+json' }, signal: AbortSignal.timeout(10000) });
+    if (!r.ok) throw new Error(`resposta ${r.status}`);
+    const ultima = await r.json();
+    const instalador = (ultima.assets ?? []).find((a) => /\.exe$/i.test(a.name));
+    Object.assign(novaVersao, {
+      verificada: true,
+      atual: VERSAO_CURTA,
+      versao: String(ultima.tag_name ?? '').replace(/^v/i, ''),
+      disponivel: Boolean(instalador) && maisNova(ultima.tag_name, VERSAO_CURTA),
+      pagina: ultima.html_url,
+      endereco: instalador?.browser_download_url,
+      resumo: instalador?.digest,
+      tamanho: instalador?.size,
+    });
+    if (novaVersao.disponivel) registrarNoArquivo(`Versão nova disponível: ${novaVersao.versao}`);
+  } catch (erro) {
+    registrarNoArquivo('Não deu para procurar versão nova:', erro.message);
+  }
+}
+
+/** Baixa o instalador novo, confere se é o arquivo publicado e abre: ele desliga este jogo, troca e liga de novo. */
+function atualizar() {
+  baixando ??= (async () => {
+    await verificarAtualizacao(); // dados frescos: o arquivo publicado pode ter mudado desde a última procura
+    if (!novaVersao.disponivel) throw new Error('Não achei a versão nova no GitHub agora. Confira a internet e tente de novo.');
+    const [algoritmo, esperado] = String(novaVersao.resumo ?? '').split(':');
+    if (algoritmo !== 'sha256' || !esperado) throw new Error('O GitHub não informou a conferência do arquivo. Baixe a versão nova pela página do jogo.');
+    const r = await fetch(novaVersao.endereco, { headers: { 'User-Agent': 'quiz-do-saldanha' }, signal: AbortSignal.timeout(10 * 60 * 1000) });
+    if (!r.ok) throw new Error(`O download falhou (${r.status}).`);
+    const dados = Buffer.from(await r.arrayBuffer());
+    if (hash(dados) !== esperado.toLowerCase()) throw new Error('O arquivo baixado não confere com o publicado. Tente de novo mais tarde.');
+    const destino = path.join(os.tmpdir(), `Instalar ${NOME} ${novaVersao.versao}.exe`);
+    fs.writeFileSync(destino, dados);
+    registrarNoArquivo(`Atualizando para a versão ${novaVersao.versao}`);
+    spawn(destino, ['--atualizar'], { detached: true, stdio: 'ignore', cwd: os.tmpdir(), env }).unref();
+    return { versao: novaVersao.versao };
+  })();
+  baixando.catch(() => { baixando = null; });
+  return baixando;
+}
+
+/** Depois de atualizar, apaga o instalador que ficou na pasta temporária. */
+function apagarInstaladoresBaixados() {
+  try {
+    for (const nome of fs.readdirSync(os.tmpdir())) {
+      if (nome.startsWith(`Instalar ${NOME} `) && nome.endsWith('.exe')) fs.rmSync(path.join(os.tmpdir(), nome), { force: true });
+    }
+  } catch {}
+}
+
+// O servidor do jogo usa isto para mostrar o aviso na tela grande.
+globalThis.quizDoSaldanha = {
+  versao: VERSAO_CURTA,
+  atualizacao: () => ({ ...novaVersao, baixando: Boolean(baixando) }),
+  atualizar,
+};
 
 // ---------- jogar ----------
 
@@ -239,6 +324,7 @@ function mostrarIcone({ porta, ip }) {
   const parametros = ['-Icone', ICONE, '-Endereco', `http://localhost:${porta}/anfitriao`, '-Jogo', String(process.pid)];
   if (ip) parametros.push('-Celulares', `${ip}:${porta}`);
   if (args.includes('--primeira-vez')) parametros.push('-PrimeiraVez');
+  if (args.includes('--atualizado')) parametros.push('-Atualizado', VERSAO_CURTA);
   const bandeja = spawn('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-WindowStyle', 'Hidden', '-File', BANDEJA, ...parametros], { stdio: ['ignore', 'ignore', 'pipe'], ...semJanela });
   const inicio = Date.now();
   let erros = '';
@@ -261,10 +347,15 @@ async function jogar() {
   try { versao = fs.readFileSync(path.join(APP, 'versao.txt'), 'utf8'); } catch {}
   if (versao !== VERSAO || !fs.existsSync(BANDEJA)) extrair();
   fs.writeFileSync(REGISTRO, `${NOME} ${VERSAO}, ligado em ${new Date().toLocaleString('pt-BR')}\n`);
+  if (args.includes('--atualizado')) apagarInstaladoresBaixados();
   process.on('quiz:no-ar', mostrarIcone);
   const servidor = path.join(APP, 'servidor.js');
-  process.argv = [process.execPath, servidor, ...(env.QUIZ_SEM_NAVEGADOR === '1' ? [] : ['--abrir'])];
+  const abrir = env.QUIZ_SEM_NAVEGADOR !== '1' && !args.includes('--atualizado');
+  process.argv = [process.execPath, servidor, ...(abrir ? ['--abrir'] : [])];
   createRequire(servidor)(servidor);
+  // Procura versão nova ao ligar e depois a cada 6 horas, enquanto o jogo ficar ligado.
+  verificarAtualizacao();
+  setInterval(verificarAtualizacao, 6 * 60 * 60 * 1000).unref();
 }
 
 // ---------- início ----------

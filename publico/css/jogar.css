@@ -1,5 +1,10 @@
 /* Celular de quem joga: botões grandes, dá para responder com o polegar. */
 
+/* Toque duplo não dá zoom, segurar o dedo não seleciona texto e o toque não pisca cinza. */
+html, body, * { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+body { -webkit-user-select: none; user-select: none; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+input, textarea { -webkit-user-select: text; user-select: text; }
+
 body { min-height: 100dvh; font-size: 17px; overscroll-behavior: none; transition: background-color 0.3s; color: #fff;
   background: radial-gradient(ellipse at 50% 0%, #6a35c4 0%, var(--roxo) 50%, var(--roxo-escuro) 100%) fixed; }
 body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
@@ -55,7 +60,8 @@ body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
 @keyframes girar { 50% { transform: rotate(180deg); } }
 .dobro { color: var(--ouro); font-weight: 700; font-size: 1.3rem; }
 .pergunta-cel { font-size: 1.5rem; font-weight: 700; text-align: center; margin: 0; line-height: 1.2; }
-.pergunta-cel.pequena { font-size: 1.1rem; flex: 0 !important; }
+.pergunta-cel.pequena { flex: none !important; font-size: 1.2rem; line-height: 1.25; padding: 0.7rem 0.9rem; border-radius: 16px; background: #fff; color: var(--tinta); box-shadow: 0 2px 0 var(--linha); overflow-wrap: anywhere; }
+.pergunta-cel.na-tv { font-weight: 600; color: var(--suave); background: none; box-shadow: none; padding: 0.2rem; }
 
 .escolha-equipe { display: grid; gap: 0.5rem; width: 100%; }
 .escolha-equipe p { font-weight: 700; }
@@ -69,8 +75,8 @@ body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
 
 /* respostas */
 .resposta { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.6rem; }
-.resposta .dica { color: var(--suave); opacity: 1; flex: 0 !important; }
-.ladrilhos { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; min-height: 60dvh; }
+.resposta .dica { color: var(--suave); opacity: 1; flex: none !important; }
+.ladrilhos { flex: 1 1 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; min-height: 13rem; }
 .ladrilhos.n2 { grid-template-columns: 1fr; }
 .ladrilho {
   border: 0; border-radius: 14px; background: var(--cor); color: #fff; box-shadow: inset 0 -6px 0 var(--sombra);
@@ -85,14 +91,14 @@ body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
 .lista-pessoas { display: grid; gap: 0.5rem; }
 .pessoa-op { display: flex; align-items: center; gap: 0.8rem; padding: 0.5rem 1rem; border: 0; border-radius: 16px; background: #fff; color: var(--tinta); font-weight: 700; font-size: 1.2rem; text-align: left; box-shadow: 0 2px 0 var(--linha); }
 .pessoa-op-boneco { width: 3rem; height: 3rem; flex: none; }
-.resposta .cartao { flex: 0 !important; }
-.mostrador { font-size: 3rem; font-weight: 700; text-align: center; margin: 0.5rem 0 0; color: var(--roxo); flex: 0 !important; }
-.deslizador { width: 100%; accent-color: var(--roxo); height: 3rem; flex: 0 !important; }
-.limites { display: flex; justify-content: space-between; color: var(--suave); font-weight: 700; flex: 0 !important; }
-.ajuste { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; flex: 0 !important; }
+.resposta .cartao { flex: none !important; }
+.mostrador { font-size: 3rem; font-weight: 700; text-align: center; margin: 0.5rem 0 0; color: var(--roxo); flex: none !important; }
+.deslizador { width: 100%; accent-color: var(--roxo); height: 3rem; flex: none !important; }
+.limites { display: flex; justify-content: space-between; color: var(--suave); font-weight: 700; flex: none !important; }
+.ajuste { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; flex: none !important; }
 .ajuste .botao { font-size: 1.8rem; }
-.resposta > .botao.largo { flex: 0; }
-.ordenar { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; flex: 0 !important; }
+.resposta > .botao.largo { flex: none; }
+.ordenar { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; flex: none !important; }
 .ordenar li { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0.5rem 0.5rem 0.8rem; border-radius: 14px; background: var(--cor); color: #fff; font-weight: 700; }
 .ordenar li .simbolo { font-size: 1.6rem; }
 .ordenar-texto { flex: 1; text-align: left; }

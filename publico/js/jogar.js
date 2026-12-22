@@ -305,7 +305,7 @@ function telaResposta(v) {
     enviar({ t: 'responder', valor });
     vibrar(25);
   };
-  const titulo = p.texto ? h('p.pergunta-cel.pequena', {}, p.texto) : null;
+  const titulo = p.texto ? h('p.pergunta-cel.pequena', {}, p.texto) : h('p.pergunta-cel.pequena.na-tv', {}, 'Olhe a pergunta na tela grande');
   switch (p.tipo) {
     case 'quiz':
     case 'vf':

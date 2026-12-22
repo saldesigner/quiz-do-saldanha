@@ -1,0 +1,1096 @@
+{
+  "titulo": "Pequenos gênios",
+  "descricao": "Perguntas fáceis para as crianças brilharem.",
+  "emoji": "🧸",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é o céu num dia sem nuvens?",
+      "fonte": "Britannica Escola: o céu",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Azul",
+          "certa": true
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        },
+        {
+          "texto": "Roxo",
+          "certa": false
+        },
+        {
+          "texto": "Laranja",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas pernas tem uma galinha?",
+      "fonte": "Britannica Escola: galinha",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "2",
+          "certa": true
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O gato faz \"au au\".",
+      "fonte": "Britannica Escola: gato",
+      "tempo": 25,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destas frutas é amarela?",
+      "fonte": "Embrapa: banana",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Banana",
+          "certa": true
+        },
+        {
+          "texto": "Morango",
+          "certa": false
+        },
+        {
+          "texto": "Uva",
+          "certa": false
+        },
+        {
+          "texto": "Jabuticaba",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal faz \"muuu\"?",
+      "fonte": "Britannica Escola: vaca",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vaca",
+          "certa": true
+        },
+        {
+          "texto": "Porco",
+          "certa": false
+        },
+        {
+          "texto": "Pato",
+          "certa": false
+        },
+        {
+          "texto": "Ovelha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do menor número para o maior",
+      "fonte": "BNCC: matemática",
+      "tempo": 40,
+      "pontos": 1,
+      "itens": [
+        "2",
+        "7",
+        "15",
+        "40"
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 2 + 3?",
+      "fonte": "BNCC: matemática",
+      "tempo": 40,
+      "pontos": 1,
+      "aceitas": [
+        "5",
+        "cinco"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que forma tem uma pizza inteira?",
+      "fonte": "BNCC: geometria",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Círculo",
+          "certa": true
+        },
+        {
+          "texto": "Quadrado",
+          "certa": false
+        },
+        {
+          "texto": "Triângulo",
+          "certa": false
+        },
+        {
+          "texto": "Estrela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos dedos temos em uma mão?",
+      "fonte": "Britannica Escola: corpo humano",
+      "tempo": 30,
+      "pontos": 1,
+      "min": 0,
+      "max": 10,
+      "certo": 5,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "vf",
+      "texto": "O peixe vive na água.",
+      "fonte": "Britannica Escola: peixes",
+      "tempo": 25,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que a abelha produz?",
+      "fonte": "Embrapa: apicultura",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mel",
+          "certa": true
+        },
+        {
+          "texto": "Leite",
+          "certa": false
+        },
+        {
+          "texto": "Ovo",
+          "certa": false
+        },
+        {
+          "texto": "Lã",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes bichos voam?",
+      "fonte": "Britannica Escola: animais",
+      "tempo": 40,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Passarinho",
+          "certa": true
+        },
+        {
+          "texto": "Borboleta",
+          "certa": true
+        },
+        {
+          "texto": "Cachorro",
+          "certa": false
+        },
+        {
+          "texto": "Peixe",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal faz \"au au\"?",
+      "fonte": "Britannica Escola: cão",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cachorro",
+          "certa": true
+        },
+        {
+          "texto": "Gato",
+          "certa": false
+        },
+        {
+          "texto": "Vaca",
+          "certa": false
+        },
+        {
+          "texto": "Pato",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas rodas tem uma bicicleta?",
+      "fonte": "Britannica Escola: bicicleta",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "2",
+          "certa": true
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "1",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é a banana madura?",
+      "fonte": "Embrapa: banana",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amarela",
+          "certa": true
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Roxa",
+          "certa": false
+        },
+        {
+          "texto": "Preta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes animais vive no mar?",
+      "fonte": "Britannica Escola: baleia",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Baleia",
+          "certa": true
+        },
+        {
+          "texto": "Leão",
+          "certa": false
+        },
+        {
+          "texto": "Cavalo",
+          "certa": false
+        },
+        {
+          "texto": "Galinha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Com que parte do corpo nós enxergamos?",
+      "fonte": "Britannica Escola: os sentidos",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Os olhos",
+          "certa": true
+        },
+        {
+          "texto": "As orelhas",
+          "certa": false
+        },
+        {
+          "texto": "O nariz",
+          "certa": false
+        },
+        {
+          "texto": "A boca",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é a grama?",
+      "fonte": "Britannica Escola: plantas",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Verde",
+          "certa": true
+        },
+        {
+          "texto": "Rosa",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Laranja",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos dias tem uma semana?",
+      "fonte": "Calendário gregoriano",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Sol aparece durante o dia.",
+      "fonte": "Britannica Escola: dia e noite",
+      "tempo": 25,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal pula e carrega o filhote numa bolsa na barriga?",
+      "fonte": "Britannica Escola: canguru",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Canguru",
+          "certa": true
+        },
+        {
+          "texto": "Coelho",
+          "certa": false
+        },
+        {
+          "texto": "Sapo",
+          "certa": false
+        },
+        {
+          "texto": "Macaco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a primeira letra do alfabeto?",
+      "fonte": "Academia Brasileira de Letras: alfabeto",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "A",
+          "certa": true
+        },
+        {
+          "texto": "B",
+          "certa": false
+        },
+        {
+          "texto": "Z",
+          "certa": false
+        },
+        {
+          "texto": "E",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 1 + 1?",
+      "fonte": "BNCC: matemática",
+      "tempo": 40,
+      "pontos": 1,
+      "aceitas": [
+        "2",
+        "dois"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que a vaca nos dá?",
+      "fonte": "Embrapa Gado de Leite",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Leite",
+          "certa": true
+        },
+        {
+          "texto": "Mel",
+          "certa": false
+        },
+        {
+          "texto": "Lã",
+          "certa": false
+        },
+        {
+          "texto": "Ovos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes voa pelo céu?",
+      "fonte": "Britannica Escola: avião",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Avião",
+          "certa": true
+        },
+        {
+          "texto": "Carro",
+          "certa": false
+        },
+        {
+          "texto": "Barco",
+          "certa": false
+        },
+        {
+          "texto": "Trem",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas patas tem um cachorro?",
+      "fonte": "Britannica Escola: cão",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "4",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Onde o passarinho mora?",
+      "fonte": "Britannica Escola: aves",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "No ninho",
+          "certa": true
+        },
+        {
+          "texto": "Na toca",
+          "certa": false
+        },
+        {
+          "texto": "Na colmeia",
+          "certa": false
+        },
+        {
+          "texto": "No aquário",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do menor bicho para o maior",
+      "fonte": "Britannica Escola: animais",
+      "tempo": 40,
+      "pontos": 1,
+      "itens": [
+        "Formiga",
+        "Gato",
+        "Cavalo",
+        "Baleia"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o formato de uma bola?",
+      "fonte": "BNCC: geometria",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Redonda",
+          "certa": true
+        },
+        {
+          "texto": "Quadrada",
+          "certa": false
+        },
+        {
+          "texto": "Triangular",
+          "certa": false
+        },
+        {
+          "texto": "Reta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual fruta é verde por fora e vermelha por dentro?",
+      "fonte": "Embrapa: melancia",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Melancia",
+          "certa": true
+        },
+        {
+          "texto": "Banana",
+          "certa": false
+        },
+        {
+          "texto": "Laranja",
+          "certa": false
+        },
+        {
+          "texto": "Uva",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que acontece com o gelo no sol quente?",
+      "fonte": "Britannica Escola: estados da água",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Derrete",
+          "certa": true
+        },
+        {
+          "texto": "Cresce",
+          "certa": false
+        },
+        {
+          "texto": "Vira pedra",
+          "certa": false
+        },
+        {
+          "texto": "Fica azul",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os peixes respiram fora da água.",
+      "explicacao": "Os peixes respiram pelas guelras, dentro da água.",
+      "fonte": "Britannica Escola: peixes",
+      "tempo": 25,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas cores tem o semáforo?",
+      "explicacao": "Vermelho, amarelo e verde.",
+      "fonte": "Código de Trânsito Brasileiro",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "No semáforo, que cor manda parar?",
+      "fonte": "Código de Trânsito Brasileiro",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vermelho",
+          "certa": true
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        },
+        {
+          "texto": "Amarelo",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos dedos temos nas duas mãos juntas?",
+      "fonte": "Britannica Escola: corpo humano",
+      "tempo": 30,
+      "pontos": 1,
+      "min": 0,
+      "max": 20,
+      "certo": 10,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é maior: o elefante ou o rato?",
+      "fonte": "Britannica Escola: elefante",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O elefante",
+          "certa": true
+        },
+        {
+          "texto": "O rato",
+          "certa": false
+        },
+        {
+          "texto": "Os dois são iguais",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal faz \"miau\"?",
+      "fonte": "Britannica Escola: gato",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gato",
+          "certa": true
+        },
+        {
+          "texto": "Cachorro",
+          "certa": false
+        },
+        {
+          "texto": "Porco",
+          "certa": false
+        },
+        {
+          "texto": "Galo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Com o que escovamos os dentes?",
+      "fonte": "Ministério da Saúde: saúde bucal",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Escova de dentes",
+          "certa": true
+        },
+        {
+          "texto": "Pente",
+          "certa": false
+        },
+        {
+          "texto": "Colher",
+          "certa": false
+        },
+        {
+          "texto": "Lápis",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são frutas?",
+      "explicacao": "A cenoura é uma raiz.",
+      "fonte": "Embrapa: frutas",
+      "tempo": 40,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maçã",
+          "certa": true
+        },
+        {
+          "texto": "Uva",
+          "certa": true
+        },
+        {
+          "texto": "Pera",
+          "certa": true
+        },
+        {
+          "texto": "Cenoura",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual estação do ano costuma ser a mais quente?",
+      "fonte": "Instituto Nacional de Meteorologia (Inmet)",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Verão",
+          "certa": true
+        },
+        {
+          "texto": "Inverno",
+          "certa": false
+        },
+        {
+          "texto": "Outono",
+          "certa": false
+        },
+        {
+          "texto": "Primavera",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 5 − 2?",
+      "fonte": "BNCC: matemática",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que a lagarta vira quando cresce?",
+      "fonte": "Britannica Escola: borboleta",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Borboleta",
+          "certa": true
+        },
+        {
+          "texto": "Abelha",
+          "certa": false
+        },
+        {
+          "texto": "Passarinho",
+          "certa": false
+        },
+        {
+          "texto": "Formiga",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal faz \"quá quá\"?",
+      "fonte": "Livros infantis de sons dos animais",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pato",
+          "certa": true
+        },
+        {
+          "texto": "Galinha",
+          "certa": false
+        },
+        {
+          "texto": "Sapo",
+          "certa": false
+        },
+        {
+          "texto": "Porco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é o morango maduro?",
+      "fonte": "Embrapa: morango",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vermelho",
+          "certa": true
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Roxo",
+          "certa": false
+        },
+        {
+          "texto": "Branco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 3 + 3?",
+      "fonte": "Soma: 3 + 3 = 6",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "9",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Com que parte do corpo nós ouvimos?",
+      "fonte": "Corpo humano: a audição",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "As orelhas",
+          "certa": true
+        },
+        {
+          "texto": "O nariz",
+          "certa": false
+        },
+        {
+          "texto": "A boca",
+          "certa": false
+        },
+        {
+          "texto": "As mãos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é a neve?",
+      "fonte": "Ciências para crianças: a neve",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Branca",
+          "certa": true
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        },
+        {
+          "texto": "Preta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes anda em trilhos?",
+      "fonte": "Meios de transporte",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Trem",
+          "certa": true
+        },
+        {
+          "texto": "Ônibus",
+          "certa": false
+        },
+        {
+          "texto": "Bicicleta",
+          "certa": false
+        },
+        {
+          "texto": "Barco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O sorvete é quente.",
+      "fonte": "Ciências para crianças: sorvete é gelado",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas rodas tem um carro?",
+      "fonte": "Meios de transporte: o carro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "4",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 110
+}

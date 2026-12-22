@@ -1,0 +1,1161 @@
+{
+  "titulo": "Esportes",
+  "descricao": "Olimpíadas, quadras, pistas, piscinas e os grandes campeões do Brasil e do mundo.",
+  "emoji": "🏅",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Quantos jogadores de cada time ficam em quadra no basquete?",
+      "fonte": "FIBA: Regras Oficiais do Basquete, regra 4",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos pontos vale um lance livre convertido no basquete?",
+      "fonte": "FIBA: Regras Oficiais do Basquete, regra 16",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "0",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte se usa uma raquete e uma peteca?",
+      "fonte": "BWF: Leis do Badminton",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Badminton",
+          "certa": true
+        },
+        {
+          "texto": "Tênis",
+          "certa": false
+        },
+        {
+          "texto": "Squash",
+          "certa": false
+        },
+        {
+          "texto": "Tênis de mesa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte Ayrton Senna foi campeão mundial?",
+      "fonte": "FIA: campeões mundiais de Fórmula 1",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Fórmula 1",
+          "certa": true
+        },
+        {
+          "texto": "Motociclismo",
+          "certa": false
+        },
+        {
+          "texto": "Rali",
+          "certa": false
+        },
+        {
+          "texto": "Fórmula Indy",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos títulos mundiais de Fórmula 1 Ayrton Senna conquistou?",
+      "fonte": "FIA: Senna foi campeão em 1988, 1990 e 1991",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3",
+          "certa": true
+        },
+        {
+          "texto": "1",
+          "certa": false
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro foi o primeiro campeão mundial de Fórmula 1, em 1972?",
+      "fonte": "FIA: campeões mundiais de Fórmula 1",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Emerson Fittipaldi",
+          "certa": true
+        },
+        {
+          "texto": "Nelson Piquet",
+          "certa": false
+        },
+        {
+          "texto": "Ayrton Senna",
+          "certa": false
+        },
+        {
+          "texto": "Rubens Barrichello",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade aconteceram os Jogos Olímpicos de 2016?",
+      "fonte": "Comitê Olímpico Internacional: Rio 2016",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rio de Janeiro",
+          "certa": true
+        },
+        {
+          "texto": "São Paulo",
+          "certa": false
+        },
+        {
+          "texto": "Londres",
+          "certa": false
+        },
+        {
+          "texto": "Tóquio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?",
+      "explicacao": "A exceção foi Tóquio 2020, adiada para 2021 por causa da pandemia.",
+      "fonte": "Carta Olímpica, regra 32",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "4",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país surgiram os Jogos Olímpicos da Antiguidade?",
+      "fonte": "Comitê Olímpico Internacional: os Jogos da Antiguidade, em Olímpia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Grécia",
+          "certa": true
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        },
+        {
+          "texto": "Egito",
+          "certa": false
+        },
+        {
+          "texto": "Turquia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano aconteceram os primeiros Jogos Olímpicos modernos, em Atenas?",
+      "fonte": "Comitê Olímpico Internacional: Atenas 1896",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1896",
+          "certa": true
+        },
+        {
+          "texto": "1900",
+          "certa": false
+        },
+        {
+          "texto": "1924",
+          "certa": false
+        },
+        {
+          "texto": "1850",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é considerado o criador dos Jogos Olímpicos modernos?",
+      "fonte": "Comitê Olímpico Internacional: Pierre de Coubertin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pierre de Coubertin",
+          "certa": true
+        },
+        {
+          "texto": "Jules Rimet",
+          "certa": false
+        },
+        {
+          "texto": "Avery Brundage",
+          "certa": false
+        },
+        {
+          "texto": "Juan Antonio Samaranch",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual atleta jamaicano tem o recorde mundial dos 100 metros rasos?",
+      "fonte": "World Athletics: recordes mundiais (9,58 s, em 2009)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Usain Bolt",
+          "certa": true
+        },
+        {
+          "texto": "Carl Lewis",
+          "certa": false
+        },
+        {
+          "texto": "Yohan Blake",
+          "certa": false
+        },
+        {
+          "texto": "Asafa Powell",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o recorde mundial masculino dos 100 metros rasos?",
+      "fonte": "World Athletics: recorde de Usain Bolt em Berlim, 2009",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "9,58 segundos",
+          "certa": true
+        },
+        {
+          "texto": "9,89 segundos",
+          "certa": false
+        },
+        {
+          "texto": "10,12 segundos",
+          "certa": false
+        },
+        {
+          "texto": "9,21 segundos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual nadador americano é o maior medalhista de ouro da história olímpica?",
+      "fonte": "Comitê Olímpico Internacional: Michael Phelps",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Michael Phelps",
+          "certa": true
+        },
+        {
+          "texto": "Mark Spitz",
+          "certa": false
+        },
+        {
+          "texto": "Ryan Lochte",
+          "certa": false
+        },
+        {
+          "texto": "Caeleb Dressel",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantas medalhas de ouro olímpicas Michael Phelps ganhou?",
+      "fonte": "Comitê Olímpico Internacional: Michael Phelps, 23 ouros entre 2004 e 2016",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 0,
+      "max": 30,
+      "certo": 23,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": "ouros"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a distância oficial de uma maratona?",
+      "fonte": "World Athletics: regras de corridas de rua",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "42,195 km",
+          "certa": true
+        },
+        {
+          "texto": "40 km",
+          "certa": false
+        },
+        {
+          "texto": "21,1 km",
+          "certa": false
+        },
+        {
+          "texto": "50 km",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte um golpe perfeito vale \"ippon\"?",
+      "fonte": "Federação Internacional de Judô: regras de arbitragem",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Judô",
+          "certa": true
+        },
+        {
+          "texto": "Boxe",
+          "certa": false
+        },
+        {
+          "texto": "Esgrima",
+          "certa": false
+        },
+        {
+          "texto": "Luta olímpica",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos sets uma equipe precisa vencer para ganhar uma partida de vôlei?",
+      "explicacao": "A partida é disputada em melhor de cinco sets.",
+      "fonte": "FIVB: Regras Oficiais do Voleibol, regra 6",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Até quantos pontos vai um set normal de vôlei, sem contar o tie-break?",
+      "explicacao": "É preciso ter 2 pontos de vantagem. O tie-break, o quinto set, vai até 15.",
+      "fonte": "FIVB: Regras Oficiais do Voleibol, regra 6",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "25",
+          "certa": true
+        },
+        {
+          "texto": "21",
+          "certa": false
+        },
+        {
+          "texto": "15",
+          "certa": false
+        },
+        {
+          "texto": "30",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual esporte foi inventado por James Naismith em 1891?",
+      "fonte": "FIBA: história do basquete",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Basquete",
+          "certa": true
+        },
+        {
+          "texto": "Vôlei",
+          "certa": false
+        },
+        {
+          "texto": "Handebol",
+          "certa": false
+        },
+        {
+          "texto": "Beisebol",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual esporte foi inventado por William G. Morgan em 1895?",
+      "fonte": "FIVB: história do voleibol",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vôlei",
+          "certa": true
+        },
+        {
+          "texto": "Basquete",
+          "certa": false
+        },
+        {
+          "texto": "Tênis",
+          "certa": false
+        },
+        {
+          "texto": "Futsal",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "A contagem de pontos num game de tênis",
+      "fonte": "ITF: Regras do Tênis, regra 5",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "15",
+        "30",
+        "40",
+        "Game"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual torneio de tênis é jogado na grama, em Londres?",
+      "fonte": "The All England Lawn Tennis Club: Wimbledon",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Wimbledon",
+          "certa": true
+        },
+        {
+          "texto": "Roland Garros",
+          "certa": false
+        },
+        {
+          "texto": "US Open",
+          "certa": false
+        },
+        {
+          "texto": "Australian Open",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que tipo de quadra se joga Roland Garros?",
+      "fonte": "Federação Francesa de Tênis: Roland Garros",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Saibro",
+          "certa": true
+        },
+        {
+          "texto": "Grama",
+          "certa": false
+        },
+        {
+          "texto": "Cimento",
+          "certa": false
+        },
+        {
+          "texto": "Carpete",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro foi tricampeão de Roland Garros?",
+      "fonte": "Roland Garros: campeões em 1997, 2000 e 2001",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gustavo Kuerten",
+          "certa": true
+        },
+        {
+          "texto": "Fernando Meligeni",
+          "certa": false
+        },
+        {
+          "texto": "Thomaz Bellucci",
+          "certa": false
+        },
+        {
+          "texto": "João Fonseca",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte Oscar Schmidt, o \"Mão Santa\", ficou famoso?",
+      "fonte": "FIBA Hall of Fame: Oscar Schmidt",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Basquete",
+          "certa": true
+        },
+        {
+          "texto": "Vôlei",
+          "certa": false
+        },
+        {
+          "texto": "Handebol",
+          "certa": false
+        },
+        {
+          "texto": "Polo aquático",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos buracos tem um percurso de golfe padrão?",
+      "fonte": "The R&A e USGA: Regras do Golfe",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "18",
+          "certa": true
+        },
+        {
+          "texto": "9",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "24",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte se faz um \"strike\" ao derrubar todos os pinos de uma vez?",
+      "fonte": "World Bowling: regras",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Boliche",
+          "certa": true
+        },
+        {
+          "texto": "Beisebol",
+          "certa": false
+        },
+        {
+          "texto": "Críquete",
+          "certa": false
+        },
+        {
+          "texto": "Bocha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileira ganhou ouro no salto da ginástica artística em Tóquio 2020?",
+      "fonte": "Comitê Olímpico do Brasil: Tóquio 2020",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rebeca Andrade",
+          "certa": true
+        },
+        {
+          "texto": "Daiane dos Santos",
+          "certa": false
+        },
+        {
+          "texto": "Jade Barbosa",
+          "certa": false
+        },
+        {
+          "texto": "Flávia Saraiva",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual surfista brasileiro ganhou o primeiro ouro olímpico da história do surfe, em Tóquio 2020?",
+      "fonte": "Comitê Olímpico Internacional: surfe em Tóquio 2020",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ítalo Ferreira",
+          "certa": true
+        },
+        {
+          "texto": "Gabriel Medina",
+          "certa": false
+        },
+        {
+          "texto": "Filipe Toledo",
+          "certa": false
+        },
+        {
+          "texto": "Adriano de Souza",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual surfista brasileiro foi campeão mundial pela primeira vez em 2014?",
+      "fonte": "World Surf League: campeões mundiais",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gabriel Medina",
+          "certa": true
+        },
+        {
+          "texto": "Ítalo Ferreira",
+          "certa": false
+        },
+        {
+          "texto": "Mineirinho",
+          "certa": false
+        },
+        {
+          "texto": "Filipe Toledo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual skatista brasileira ganhou prata em Tóquio 2020, com apenas 13 anos?",
+      "fonte": "Comitê Olímpico do Brasil: Tóquio 2020",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rayssa Leal",
+          "certa": true
+        },
+        {
+          "texto": "Letícia Bufoni",
+          "certa": false
+        },
+        {
+          "texto": "Pâmela Rosa",
+          "certa": false
+        },
+        {
+          "texto": "Karen Jonz",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Comitê Olímpico Internacional reconhece o xadrez como esporte.",
+      "fonte": "Comitê Olímpico Internacional: a FIDE é federação reconhecida desde 1999",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas peças cada jogador tem no início de uma partida de xadrez?",
+      "fonte": "FIDE: Leis do Xadrez, artigo 2",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "16",
+          "certa": true
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "20",
+          "certa": false
+        },
+        {
+          "texto": "32",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual peça do xadrez anda em \"L\"?",
+      "fonte": "FIDE: Leis do Xadrez, artigo 3",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cavalo",
+          "certa": true
+        },
+        {
+          "texto": "Bispo",
+          "certa": false
+        },
+        {
+          "texto": "Torre",
+          "certa": false
+        },
+        {
+          "texto": "Rainha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "No basquete, o jogador pode andar com a bola na mão sem quicá-la.",
+      "fonte": "FIBA: Regras Oficiais do Basquete, regra 25 (andar com a bola)",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "A que altura do chão fica o aro da cesta de basquete?",
+      "fonte": "FIBA: Equipamento oficial do basquete",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3,05 metros",
+          "certa": true
+        },
+        {
+          "texto": "2,50 metros",
+          "certa": false
+        },
+        {
+          "texto": "3,50 metros",
+          "certa": false
+        },
+        {
+          "texto": "2,80 metros",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos jogadores de cada time ficam em quadra no handebol, contando o goleiro?",
+      "fonte": "IHF: Regras do Handebol, regra 4",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "11",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro ganhou ouro nos 50 metros livre da natação em Pequim 2008?",
+      "fonte": "Comitê Olímpico do Brasil: Pequim 2008",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "César Cielo",
+          "certa": true
+        },
+        {
+          "texto": "Gustavo Borges",
+          "certa": false
+        },
+        {
+          "texto": "Thiago Pereira",
+          "certa": false
+        },
+        {
+          "texto": "Bruno Fratus",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte Isaquias Queiroz é medalhista olímpico?",
+      "fonte": "Comitê Olímpico do Brasil: Isaquias Queiroz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Canoagem",
+          "certa": true
+        },
+        {
+          "texto": "Remo",
+          "certa": false
+        },
+        {
+          "texto": "Natação",
+          "certa": false
+        },
+        {
+          "texto": "Vela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que esporte Robert Scheidt ganhou duas medalhas de ouro olímpicas?",
+      "fonte": "Comitê Olímpico do Brasil: Robert Scheidt, ouro em 1996 e 2004",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vela",
+          "certa": true
+        },
+        {
+          "texto": "Remo",
+          "certa": false
+        },
+        {
+          "texto": "Canoagem",
+          "certa": false
+        },
+        {
+          "texto": "Natação",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em quais Olimpíadas a seleção masculina de vôlei do Brasil ganhou ouro?",
+      "fonte": "Comitê Olímpico do Brasil: medalhas do vôlei",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Barcelona 1992",
+          "certa": true
+        },
+        {
+          "texto": "Atenas 2004",
+          "certa": true
+        },
+        {
+          "texto": "Rio 2016",
+          "certa": true
+        },
+        {
+          "texto": "Sydney 2000",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileira ganhou ouro no salto em distância em Pequim 2008?",
+      "fonte": "Comitê Olímpico do Brasil: Pequim 2008",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maurren Maggi",
+          "certa": true
+        },
+        {
+          "texto": "Fabiana Murer",
+          "certa": false
+        },
+        {
+          "texto": "Keila Costa",
+          "certa": false
+        },
+        {
+          "texto": "Daiane dos Santos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro ganhou ouro no salto com vara nos Jogos do Rio 2016?",
+      "fonte": "Comitê Olímpico do Brasil: Rio 2016",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Thiago Braz",
+          "certa": true
+        },
+        {
+          "texto": "Augusto Dutra",
+          "certa": false
+        },
+        {
+          "texto": "Fabiana Murer",
+          "certa": false
+        },
+        {
+          "texto": "Darlan Romani",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi a primeira brasileira campeã olímpica no judô?",
+      "fonte": "Comitê Olímpico do Brasil: Sarah Menezes, ouro em Londres 2012",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sarah Menezes",
+          "certa": true
+        },
+        {
+          "texto": "Rafaela Silva",
+          "certa": false
+        },
+        {
+          "texto": "Mayra Aguiar",
+          "certa": false
+        },
+        {
+          "texto": "Ketleyn Quadros",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual famosa corrida de ciclismo dura três semanas e percorre a França?",
+      "fonte": "Union Cycliste Internationale: grandes voltas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tour de France",
+          "certa": true
+        },
+        {
+          "texto": "Giro d'Italia",
+          "certa": false
+        },
+        {
+          "texto": "Paris-Dakar",
+          "certa": false
+        },
+        {
+          "texto": "Le Mans",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Os estilos do medley individual, na ordem da prova",
+      "fonte": "World Aquatics: regras da natação, SW 9",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Borboleta",
+        "Costas",
+        "Peito",
+        "Livre"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos minutos dura cada quarto de um jogo de basquete pelas regras da FIBA?",
+      "explicacao": "Na NBA, cada quarto tem 12 minutos.",
+      "fonte": "FIBA: Regras Oficiais do Basquete, regra 8",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "10",
+          "certa": true
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "15",
+          "certa": false
+        },
+        {
+          "texto": "20",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O tênis de mesa também é conhecido como pingue-pongue.",
+      "fonte": "ITTF: história do tênis de mesa",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Em que esporte se disputa o Super Bowl?",
+      "fonte": "NFL: o Super Bowl é a final da liga de futebol americano",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "futebol americano",
+        "futebol-americano"
+      ]
+    }
+  ],
+  "ordem": 90
+}

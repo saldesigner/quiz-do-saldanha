@@ -1,0 +1,10 @@
+{
+  "name": "quiz-do-tio-sal",
+  "version": "1.0.0",
+  "description": "Quiz em família pela rede de casa, com entrada por QR code",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node servidor.js --abrir", "test": "node --test testes/*.test.js" }
+}

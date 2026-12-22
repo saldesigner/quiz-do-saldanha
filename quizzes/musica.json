@@ -1,0 +1,1207 @@
+{
+  "titulo": "Música",
+  "descricao": "Do básico ao avançado: instrumentos, artistas, compositores e teoria musical.",
+  "emoji": "🎵",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Quantas notas tem a escala musical básica (dó, ré, mi…)?",
+      "explicacao": "Dó, ré, mi, fá, sol, lá e si.",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes instrumentos tem teclas brancas e pretas?",
+      "fonte": "Encyclopaedia Britannica: piano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Piano",
+          "certa": true
+        },
+        {
+          "texto": "Violão",
+          "certa": false
+        },
+        {
+          "texto": "Bateria",
+          "certa": false
+        },
+        {
+          "texto": "Flauta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas cordas tem um violão comum?",
+      "fonte": "Encyclopaedia Britannica: guitar",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é um instrumento de percussão?",
+      "fonte": "Encyclopaedia Britannica: percussion instrument",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bateria",
+          "certa": true
+        },
+        {
+          "texto": "Trompete",
+          "certa": false
+        },
+        {
+          "texto": "Violino",
+          "certa": false
+        },
+        {
+          "texto": "Flauta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama um grupo de quatro músicos?",
+      "fonte": "Dicionário Grove de Música",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Quarteto",
+          "certa": true
+        },
+        {
+          "texto": "Trio",
+          "certa": false
+        },
+        {
+          "texto": "Dueto",
+          "certa": false
+        },
+        {
+          "texto": "Quinteto",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes instrumentos se toca com um arco?",
+      "fonte": "Encyclopaedia Britannica: violin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Violino",
+          "certa": true
+        },
+        {
+          "texto": "Piano",
+          "certa": false
+        },
+        {
+          "texto": "Flauta",
+          "certa": false
+        },
+        {
+          "texto": "Tambor",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é chamado de \"Rei do Pop\"?",
+      "fonte": "Encyclopaedia Britannica: Michael Jackson",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Michael Jackson",
+          "certa": true
+        },
+        {
+          "texto": "Elvis Presley",
+          "certa": false
+        },
+        {
+          "texto": "Prince",
+          "certa": false
+        },
+        {
+          "texto": "Freddie Mercury",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é chamado de \"Rei do Rock\"?",
+      "fonte": "Encyclopaedia Britannica: Elvis Presley",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Elvis Presley",
+          "certa": true
+        },
+        {
+          "texto": "Michael Jackson",
+          "certa": false
+        },
+        {
+          "texto": "Chuck Berry",
+          "certa": false
+        },
+        {
+          "texto": "Mick Jagger",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que país eram os Beatles?",
+      "explicacao": "A banda surgiu em Liverpool.",
+      "fonte": "Encyclopaedia Britannica: the Beatles",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Inglaterra",
+          "certa": true
+        },
+        {
+          "texto": "Estados Unidos",
+          "certa": false
+        },
+        {
+          "texto": "Irlanda",
+          "certa": false
+        },
+        {
+          "texto": "Austrália",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O violoncelo é tocado em pé, apoiado no ombro.",
+      "explicacao": "Ele é tocado sentado, apoiado no chão entre as pernas.",
+      "fonte": "Encyclopaedia Britannica: cello",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que instrumento de teclas e tubos costuma ficar nas igrejas?",
+      "fonte": "Encyclopaedia Britannica: organ",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Órgão",
+          "certa": true
+        },
+        {
+          "texto": "Harpa",
+          "certa": false
+        },
+        {
+          "texto": "Sanfona",
+          "certa": false
+        },
+        {
+          "texto": "Cravo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama quem rege uma orquestra?",
+      "fonte": "Dicionário Houaiss: maestro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maestro",
+          "certa": true
+        },
+        {
+          "texto": "Solista",
+          "certa": false
+        },
+        {
+          "texto": "Spalla",
+          "certa": false
+        },
+        {
+          "texto": "Compositor",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual nota vem logo depois do mi?",
+      "fonte": "Teoria musical: dó, ré, mi, fá, sol, lá, si",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Fá",
+          "certa": true
+        },
+        {
+          "texto": "Sol",
+          "certa": false
+        },
+        {
+          "texto": "Ré",
+          "certa": false
+        },
+        {
+          "texto": "Lá",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantora americana ficou conhecida como \"Rainha do Pop\"?",
+      "fonte": "Encyclopaedia Britannica: Madonna",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Madonna",
+          "certa": true
+        },
+        {
+          "texto": "Whitney Houston",
+          "certa": false
+        },
+        {
+          "texto": "Beyoncé",
+          "certa": false
+        },
+        {
+          "texto": "Lady Gaga",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem era o vocalista da banda Queen?",
+      "fonte": "Encyclopaedia Britannica: Queen",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Freddie Mercury",
+          "certa": true
+        },
+        {
+          "texto": "Brian May",
+          "certa": false
+        },
+        {
+          "texto": "Mick Jagger",
+          "certa": false
+        },
+        {
+          "texto": "Elton John",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes NÃO é um instrumento de percussão?",
+      "fonte": "Encyclopaedia Britannica: percussion instrument",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Flauta",
+          "certa": true
+        },
+        {
+          "texto": "Pandeiro",
+          "certa": false
+        },
+        {
+          "texto": "Tambor",
+          "certa": false
+        },
+        {
+          "texto": "Xilofone",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o trecho em que só um músico toca ou canta em destaque?",
+      "fonte": "Dicionário Houaiss: solo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Solo",
+          "certa": true
+        },
+        {
+          "texto": "Coro",
+          "certa": false
+        },
+        {
+          "texto": "Dueto",
+          "certa": false
+        },
+        {
+          "texto": "Refrão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"As Quatro Estações\"?",
+      "fonte": "Encyclopaedia Britannica: Antonio Vivaldi",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Antonio Vivaldi",
+          "certa": true
+        },
+        {
+          "texto": "Mozart",
+          "certa": false
+        },
+        {
+          "texto": "Beethoven",
+          "certa": false
+        },
+        {
+          "texto": "Bach",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual compositor continuou compondo mesmo depois de ficar surdo?",
+      "fonte": "Encyclopaedia Britannica: Ludwig van Beethoven",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ludwig van Beethoven",
+          "certa": true
+        },
+        {
+          "texto": "Mozart",
+          "certa": false
+        },
+        {
+          "texto": "Chopin",
+          "certa": false
+        },
+        {
+          "texto": "Vivaldi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual banda gravou \"Bohemian Rhapsody\"?",
+      "explicacao": "Lançada em 1975.",
+      "fonte": "Encyclopaedia Britannica: Queen",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Queen",
+          "certa": true
+        },
+        {
+          "texto": "The Beatles",
+          "certa": false
+        },
+        {
+          "texto": "Rolling Stones",
+          "certa": false
+        },
+        {
+          "texto": "Led Zeppelin",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas linhas tem uma pauta musical?",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual figura musical vale o dobro de uma mínima?",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Semibreve",
+          "certa": true
+        },
+        {
+          "texto": "Colcheia",
+          "certa": false
+        },
+        {
+          "texto": "Semínima",
+          "certa": false
+        },
+        {
+          "texto": "Fusa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual compositor brasileiro escreveu as \"Bachianas Brasileiras\"?",
+      "fonte": "Museu Villa-Lobos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Heitor Villa-Lobos",
+          "certa": true
+        },
+        {
+          "texto": "Carlos Gomes",
+          "certa": false
+        },
+        {
+          "texto": "Ernesto Nazareth",
+          "certa": false
+        },
+        {
+          "texto": "Chiquinha Gonzaga",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a ópera mais famosa do brasileiro Carlos Gomes?",
+      "explicacao": "Estreou no Teatro alla Scala, em Milão, em 1870.",
+      "fonte": "Encyclopaedia Britannica: Carlos Gomes",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O Guarani",
+          "certa": true
+        },
+        {
+          "texto": "Carmen",
+          "certa": false
+        },
+        {
+          "texto": "Aida",
+          "certa": false
+        },
+        {
+          "texto": "La Traviata",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do som mais grave para o mais agudo",
+      "fonte": "Encyclopaedia Britannica: violin family",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Contrabaixo",
+        "Violoncelo",
+        "Viola",
+        "Violino"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem ficou conhecida como \"Rainha do Soul\"?",
+      "fonte": "Encyclopaedia Britannica: Aretha Franklin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Aretha Franklin",
+          "certa": true
+        },
+        {
+          "texto": "Whitney Houston",
+          "certa": false
+        },
+        {
+          "texto": "Tina Turner",
+          "certa": false
+        },
+        {
+          "texto": "Diana Ross",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Chiquinha Gonzaga foi a primeira mulher a fazer o quê no Brasil?",
+      "fonte": "Instituto Moreira Salles: Chiquinha Gonzaga",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Reger uma orquestra",
+          "certa": true
+        },
+        {
+          "texto": "Gravar um disco",
+          "certa": false
+        },
+        {
+          "texto": "Tocar violão",
+          "certa": false
+        },
+        {
+          "texto": "Cantar no rádio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior e mais grave instrumento da família do violino?",
+      "fonte": "Encyclopaedia Britannica: double bass",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Contrabaixo",
+          "certa": true
+        },
+        {
+          "texto": "Viola",
+          "certa": false
+        },
+        {
+          "texto": "Violoncelo",
+          "certa": false
+        },
+        {
+          "texto": "Bandolim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama um conjunto de três ou mais notas tocadas ao mesmo tempo?",
+      "fonte": "Encyclopaedia Britannica: chord",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Acorde",
+          "certa": true
+        },
+        {
+          "texto": "Escala",
+          "certa": false
+        },
+        {
+          "texto": "Compasso",
+          "certa": false
+        },
+        {
+          "texto": "Pausa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O piano é um instrumento de cordas percutidas por martelos.",
+      "fonte": "Encyclopaedia Britannica: piano",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs o balé \"O Lago dos Cisnes\"?",
+      "fonte": "Encyclopaedia Britannica: Swan Lake (1877)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Piotr Ilitch Tchaikovsky",
+          "certa": true
+        },
+        {
+          "texto": "Igor Stravinsky",
+          "certa": false
+        },
+        {
+          "texto": "Sergei Prokofiev",
+          "certa": false
+        },
+        {
+          "texto": "Frédéric Chopin",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs o \"Bolero\", de 1928?",
+      "fonte": "Encyclopaedia Britannica: Boléro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maurice Ravel",
+          "certa": true
+        },
+        {
+          "texto": "Claude Debussy",
+          "certa": false
+        },
+        {
+          "texto": "Erik Satie",
+          "certa": false
+        },
+        {
+          "texto": "Georges Bizet",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que clave marca a nota sol na segunda linha da pauta?",
+      "fonte": "Teoria musical: claves",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Clave de sol",
+          "certa": true
+        },
+        {
+          "texto": "Clave de fá",
+          "certa": false
+        },
+        {
+          "texto": "Clave de dó",
+          "certa": false
+        },
+        {
+          "texto": "Clave de lá",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual figura musical vale a metade de uma semínima?",
+      "fonte": "Teoria musical: valores das figuras",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Colcheia",
+          "certa": true
+        },
+        {
+          "texto": "Mínima",
+          "certa": false
+        },
+        {
+          "texto": "Semicolcheia",
+          "certa": false
+        },
+        {
+          "texto": "Semibreve",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que indica o andamento \"Allegro\"?",
+      "fonte": "Dicionário Grove de Música",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rápido e alegre",
+          "certa": true
+        },
+        {
+          "texto": "Muito lento",
+          "certa": false
+        },
+        {
+          "texto": "Moderado e solene",
+          "certa": false
+        },
+        {
+          "texto": "Cada vez mais lento",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que indica o sinal \"p\" (piano) numa partitura?",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tocar suave",
+          "certa": true
+        },
+        {
+          "texto": "Tocar forte",
+          "certa": false
+        },
+        {
+          "texto": "Tocar rápido",
+          "certa": false
+        },
+        {
+          "texto": "Repetir o trecho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos semitons há em uma oitava?",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "12",
+          "certa": true
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o intervalo entre dó e sol?",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Quinta justa",
+          "certa": true
+        },
+        {
+          "texto": "Terça maior",
+          "certa": false
+        },
+        {
+          "texto": "Quarta justa",
+          "certa": false
+        },
+        {
+          "texto": "Sexta menor",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais notas formam o acorde de dó maior?",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dó, mi e sol",
+          "certa": true
+        },
+        {
+          "texto": "Dó, mi bemol e sol",
+          "certa": false
+        },
+        {
+          "texto": "Dó, fá e lá",
+          "certa": false
+        },
+        {
+          "texto": "Dó, ré e mi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos sustenidos tem a escala de sol maior?",
+      "explicacao": "É o fá sustenido.",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1",
+          "certa": true
+        },
+        {
+          "texto": "0",
+          "certa": false
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a relativa menor de dó maior?",
+      "explicacao": "As duas escalas usam as mesmas notas, sem sustenidos nem bemóis.",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Lá menor",
+          "certa": true
+        },
+        {
+          "texto": "Mi menor",
+          "certa": false
+        },
+        {
+          "texto": "Ré menor",
+          "certa": false
+        },
+        {
+          "texto": "Dó menor",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs a Nona Sinfonia, com o coral \"Ode à Alegria\"?",
+      "fonte": "Encyclopaedia Britannica: Symphony No. 9",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Beethoven",
+          "certa": true
+        },
+        {
+          "texto": "Mozart",
+          "certa": false
+        },
+        {
+          "texto": "Haydn",
+          "certa": false
+        },
+        {
+          "texto": "Brahms",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs a ópera \"A Flauta Mágica\"?",
+      "fonte": "Encyclopaedia Britannica: The Magic Flute",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Wolfgang Amadeus Mozart",
+          "certa": true
+        },
+        {
+          "texto": "Richard Wagner",
+          "certa": false
+        },
+        {
+          "texto": "Giuseppe Verdi",
+          "certa": false
+        },
+        {
+          "texto": "Franz Schubert",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Qual é a frequência do lá usado como afinação padrão?",
+      "fonte": "ISO 16: frequência padrão de afinação",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 400,
+      "max": 480,
+      "certo": 440,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": "Hz"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos bemóis tem a escala de fá maior?",
+      "fonte": "Teoria musical: fá maior tem si bemol",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1",
+          "certa": true
+        },
+        {
+          "texto": "0",
+          "certa": false
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o intervalo entre dó e mi?",
+      "fonte": "Teoria musical: dó a mi são 4 semitons",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Terça maior",
+          "certa": true
+        },
+        {
+          "texto": "Terça menor",
+          "certa": false
+        },
+        {
+          "texto": "Quarta justa",
+          "certa": false
+        },
+        {
+          "texto": "Segunda maior",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que indica a fermata numa partitura?",
+      "fonte": "Encyclopaedia Britannica: fermata",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Segurar a nota além do tempo escrito",
+          "certa": true
+        },
+        {
+          "texto": "Repetir o trecho",
+          "certa": false
+        },
+        {
+          "texto": "Tocar mais rápido",
+          "certa": false
+        },
+        {
+          "texto": "Fazer silêncio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"O Cravo Bem Temperado\" e \"A Arte da Fuga\"?",
+      "fonte": "Encyclopaedia Britannica: Johann Sebastian Bach",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Johann Sebastian Bach",
+          "certa": true
+        },
+        {
+          "texto": "Georg Friedrich Händel",
+          "certa": false
+        },
+        {
+          "texto": "Antonio Vivaldi",
+          "certa": false
+        },
+        {
+          "texto": "Joseph Haydn",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que compasso costuma ser escrita a valsa?",
+      "fonte": "Encyclopaedia Britannica: waltz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3/4",
+          "certa": true
+        },
+        {
+          "texto": "2/4",
+          "certa": false
+        },
+        {
+          "texto": "4/4",
+          "certa": false
+        },
+        {
+          "texto": "6/8",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual modo começa no ré e usa só as teclas brancas do piano?",
+      "fonte": "Teoria musical: modos gregos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dórico",
+          "certa": true
+        },
+        {
+          "texto": "Jônio",
+          "certa": false
+        },
+        {
+          "texto": "Lídio",
+          "certa": false
+        },
+        {
+          "texto": "Mixolídio",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 80
+}

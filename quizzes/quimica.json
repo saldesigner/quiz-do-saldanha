@@ -1,0 +1,1181 @@
+{
+  "titulo": "Química",
+  "descricao": "Elementos, misturas, reações e a química que acontece na cozinha e no dia a dia.",
+  "emoji": "🧪",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o primeiro elemento da tabela periódica?",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos (número atômico 1)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Hidrogênio",
+          "certa": true
+        },
+        {
+          "texto": "Hélio",
+          "certa": false
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Carbono",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual gás deixa os balões leves a ponto de flutuar no ar?",
+      "fonte": "Royal Society of Chemistry: Helium",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Hélio",
+          "certa": true
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Gás carbônico",
+          "certa": false
+        },
+        {
+          "texto": "Nitrogênio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a fórmula do gás carbônico?",
+      "fonte": "IUPAC: dióxido de carbono",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "CO2",
+          "certa": true
+        },
+        {
+          "texto": "CO",
+          "certa": false
+        },
+        {
+          "texto": "O2",
+          "certa": false
+        },
+        {
+          "texto": "CH4",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome químico do sal de cozinha?",
+      "fonte": "Royal Society of Chemistry: Sodium chloride",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cloreto de sódio",
+          "certa": true
+        },
+        {
+          "texto": "Bicarbonato de sódio",
+          "certa": false
+        },
+        {
+          "texto": "Carbonato de cálcio",
+          "certa": false
+        },
+        {
+          "texto": "Sulfato de cobre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a fórmula do sal de cozinha?",
+      "fonte": "IUPAC: cloreto de sódio",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "NaCl",
+          "certa": true
+        },
+        {
+          "texto": "KCl",
+          "certa": false
+        },
+        {
+          "texto": "NaOH",
+          "certa": false
+        },
+        {
+          "texto": "CaCl2",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o símbolo químico do carbono?",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "C"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o símbolo químico do sódio?",
+      "explicacao": "Vem do latim natrium.",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Na",
+          "certa": true
+        },
+        {
+          "texto": "So",
+          "certa": false
+        },
+        {
+          "texto": "S",
+          "certa": false
+        },
+        {
+          "texto": "Sd",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o símbolo químico do potássio?",
+      "explicacao": "Vem do latim kalium. P é o fósforo.",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "K",
+          "certa": true
+        },
+        {
+          "texto": "P",
+          "certa": false
+        },
+        {
+          "texto": "Po",
+          "certa": false
+        },
+        {
+          "texto": "Pt",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o símbolo químico da prata?",
+      "explicacao": "Vem do latim argentum.",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ag",
+          "certa": true
+        },
+        {
+          "texto": "Pr",
+          "certa": false
+        },
+        {
+          "texto": "Pt",
+          "certa": false
+        },
+        {
+          "texto": "Au",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o símbolo químico do chumbo?",
+      "explicacao": "Vem do latim plumbum.",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pb",
+          "certa": true
+        },
+        {
+          "texto": "Ch",
+          "certa": false
+        },
+        {
+          "texto": "Cu",
+          "certa": false
+        },
+        {
+          "texto": "Pl",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual elemento é a base de toda a química orgânica?",
+      "fonte": "Encyclopaedia Britannica: organic chemistry",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Carbono",
+          "certa": true
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Ferro",
+          "certa": false
+        },
+        {
+          "texto": "Silício",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O diamante e o grafite do lápis são feitos do mesmo elemento químico.",
+      "explicacao": "Os dois são carbono puro; muda só o jeito como os átomos se arrumam.",
+      "fonte": "Royal Society of Chemistry: Carbon",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem organizou a primeira tabela periódica, em 1869?",
+      "fonte": "IUPAC: 150 anos da Tabela Periódica",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dmitri Mendeleiev",
+          "certa": true
+        },
+        {
+          "texto": "Antoine Lavoisier",
+          "certa": false
+        },
+        {
+          "texto": "John Dalton",
+          "certa": false
+        },
+        {
+          "texto": "Marie Curie",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos elementos tem a tabela periódica hoje?",
+      "fonte": "IUPAC: os elementos 113, 115, 117 e 118 foram nomeados em 2016",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "118",
+          "certa": true
+        },
+        {
+          "texto": "92",
+          "certa": false
+        },
+        {
+          "texto": "100",
+          "certa": false
+        },
+        {
+          "texto": "150",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o pH da água pura a 25 °C?",
+      "fonte": "IUPAC: definição de pH",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "0",
+          "certa": false
+        },
+        {
+          "texto": "1",
+          "certa": false
+        },
+        {
+          "texto": "14",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Uma substância com pH menor que 7 é:",
+      "fonte": "IUPAC: definição de pH",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ácida",
+          "certa": true
+        },
+        {
+          "texto": "Básica",
+          "certa": false
+        },
+        {
+          "texto": "Neutra",
+          "certa": false
+        },
+        {
+          "texto": "Metálica",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é uma base, e não um ácido?",
+      "fonte": "Royal Society of Chemistry: Sodium hydroxide",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Soda cáustica",
+          "certa": true
+        },
+        {
+          "texto": "Vinagre",
+          "certa": false
+        },
+        {
+          "texto": "Suco de limão",
+          "certa": false
+        },
+        {
+          "texto": "Refrigerante de cola",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ácido dá o gosto azedo do vinagre?",
+      "fonte": "Encyclopaedia Britannica: vinegar",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ácido acético",
+          "certa": true
+        },
+        {
+          "texto": "Ácido cítrico",
+          "certa": false
+        },
+        {
+          "texto": "Ácido sulfúrico",
+          "certa": false
+        },
+        {
+          "texto": "Ácido clorídrico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ácido existe no suco gástrico do nosso estômago?",
+      "fonte": "Encyclopaedia Britannica: gastric juice",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ácido clorídrico",
+          "certa": true
+        },
+        {
+          "texto": "Ácido acético",
+          "certa": false
+        },
+        {
+          "texto": "Ácido cítrico",
+          "certa": false
+        },
+        {
+          "texto": "Ácido sulfúrico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ácido é usado na bateria dos carros?",
+      "fonte": "Encyclopaedia Britannica: lead-acid battery",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ácido sulfúrico",
+          "certa": true
+        },
+        {
+          "texto": "Ácido acético",
+          "certa": false
+        },
+        {
+          "texto": "Ácido clorídrico",
+          "certa": false
+        },
+        {
+          "texto": "Ácido nítrico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destas partículas ficam no núcleo do átomo?",
+      "fonte": "Encyclopaedia Britannica: atomic nucleus",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Prótons",
+          "certa": true
+        },
+        {
+          "texto": "Nêutrons",
+          "certa": true
+        },
+        {
+          "texto": "Elétrons",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual partícula do átomo tem carga elétrica negativa?",
+      "fonte": "Encyclopaedia Britannica: electron",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Elétron",
+          "certa": true
+        },
+        {
+          "texto": "Próton",
+          "certa": false
+        },
+        {
+          "texto": "Nêutron",
+          "certa": false
+        },
+        {
+          "texto": "Núcleo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a passagem direta do sólido para o gasoso, como no gelo-seco?",
+      "fonte": "Encyclopaedia Britannica: sublimation",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sublimação",
+          "certa": true
+        },
+        {
+          "texto": "Fusão",
+          "certa": false
+        },
+        {
+          "texto": "Evaporação",
+          "certa": false
+        },
+        {
+          "texto": "Condensação",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a passagem do líquido para o sólido?",
+      "fonte": "Encyclopaedia Britannica: freezing",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Solidificação",
+          "certa": true
+        },
+        {
+          "texto": "Fusão",
+          "certa": false
+        },
+        {
+          "texto": "Ebulição",
+          "certa": false
+        },
+        {
+          "texto": "Sublimação",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a passagem do vapor para o líquido, como nas gotas no espelho do banheiro?",
+      "fonte": "Encyclopaedia Britannica: condensation",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Condensação",
+          "certa": true
+        },
+        {
+          "texto": "Evaporação",
+          "certa": false
+        },
+        {
+          "texto": "Fusão",
+          "certa": false
+        },
+        {
+          "texto": "Sublimação",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do menor para o maior número atômico",
+      "fonte": "IUPAC: números atômicos 1, 2, 6 e 8",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Hidrogênio",
+        "Hélio",
+        "Carbono",
+        "Oxigênio"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o metal mais abundante na crosta terrestre?",
+      "fonte": "U.S. Geological Survey: composição da crosta terrestre",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Alumínio",
+          "certa": true
+        },
+        {
+          "texto": "Ferro",
+          "certa": false
+        },
+        {
+          "texto": "Cobre",
+          "certa": false
+        },
+        {
+          "texto": "Ouro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que gás aparece quando se mistura vinagre com bicarbonato de sódio?",
+      "fonte": "Royal Society of Chemistry: reação do bicarbonato com ácido",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gás carbônico",
+          "certa": true
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Hidrogênio",
+          "certa": false
+        },
+        {
+          "texto": "Cloro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "A ferrugem aparece quando o ferro reage com:",
+      "fonte": "Encyclopaedia Britannica: rust",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Oxigênio e água",
+          "certa": true
+        },
+        {
+          "texto": "Nitrogênio",
+          "certa": false
+        },
+        {
+          "texto": "Hélio",
+          "certa": false
+        },
+        {
+          "texto": "Sal e açúcar",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a reação química da queima?",
+      "fonte": "Encyclopaedia Britannica: combustion",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Combustão",
+          "certa": true
+        },
+        {
+          "texto": "Fotossíntese",
+          "certa": false
+        },
+        {
+          "texto": "Fermentação",
+          "certa": false
+        },
+        {
+          "texto": "Destilação",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes formam o \"triângulo do fogo\"?",
+      "fonte": "Corpo de Bombeiros: teoria do fogo",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Combustível",
+          "certa": true
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": true
+        },
+        {
+          "texto": "Calor",
+          "certa": true
+        },
+        {
+          "texto": "Nitrogênio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a fórmula do ozônio, o gás que protege a Terra dos raios ultravioleta?",
+      "fonte": "NASA: Ozone Watch",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O3",
+          "certa": true
+        },
+        {
+          "texto": "O2",
+          "certa": false
+        },
+        {
+          "texto": "CO2",
+          "certa": false
+        },
+        {
+          "texto": "H2O2",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o principal componente do gás natural?",
+      "fonte": "U.S. Energy Information Administration: natural gas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Metano",
+          "certa": true
+        },
+        {
+          "texto": "Propano",
+          "certa": false
+        },
+        {
+          "texto": "Hélio",
+          "certa": false
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que é feito principalmente o gás de cozinha (GLP) do botijão?",
+      "fonte": "ANP: Gás Liquefeito de Petróleo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Propano e butano",
+          "certa": true
+        },
+        {
+          "texto": "Metano e hélio",
+          "certa": false
+        },
+        {
+          "texto": "Hidrogênio e oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Gás carbônico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual elemento é colocado no sal de cozinha para prevenir o bócio?",
+      "fonte": "Anvisa: iodação do sal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Iodo",
+          "certa": true
+        },
+        {
+          "texto": "Flúor",
+          "certa": false
+        },
+        {
+          "texto": "Ferro",
+          "certa": false
+        },
+        {
+          "texto": "Cálcio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual elemento é colocado na água e na pasta de dentes para proteger contra cáries?",
+      "fonte": "Ministério da Saúde: fluoretação da água",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Flúor",
+          "certa": true
+        },
+        {
+          "texto": "Iodo",
+          "certa": false
+        },
+        {
+          "texto": "Cloro",
+          "certa": false
+        },
+        {
+          "texto": "Sódio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual elemento, de símbolo Ca, é essencial para ossos e dentes?",
+      "fonte": "IUPAC: Tabela Periódica dos Elementos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cálcio",
+          "certa": true
+        },
+        {
+          "texto": "Carbono",
+          "certa": false
+        },
+        {
+          "texto": "Cobre",
+          "certa": false
+        },
+        {
+          "texto": "Cádmio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem disse \"Na natureza nada se cria, nada se perde, tudo se transforma\"?",
+      "fonte": "Encyclopaedia Britannica: Antoine Lavoisier, lei da conservação da massa",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Antoine Lavoisier",
+          "certa": true
+        },
+        {
+          "texto": "Isaac Newton",
+          "certa": false
+        },
+        {
+          "texto": "Albert Einstein",
+          "certa": false
+        },
+        {
+          "texto": "Dmitri Mendeleiev",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi a primeira pessoa a ganhar dois prêmios Nobel?",
+      "fonte": "Nobel Prize: Marie Curie, Física em 1903 e Química em 1911",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Marie Curie",
+          "certa": true
+        },
+        {
+          "texto": "Albert Einstein",
+          "certa": false
+        },
+        {
+          "texto": "Linus Pauling",
+          "certa": false
+        },
+        {
+          "texto": "Niels Bohr",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais elementos Marie Curie descobriu?",
+      "explicacao": "O polônio recebeu esse nome em homenagem à Polônia, onde ela nasceu.",
+      "fonte": "Nobel Prize: Marie Curie",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Polônio",
+          "certa": true
+        },
+        {
+          "texto": "Rádio",
+          "certa": true
+        },
+        {
+          "texto": "Urânio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Na água com açúcar, o açúcar é o soluto. E a água é o:",
+      "fonte": "Encyclopaedia Britannica: solution",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Solvente",
+          "certa": true
+        },
+        {
+          "texto": "Soluto também",
+          "certa": false
+        },
+        {
+          "texto": "Precipitado",
+          "certa": false
+        },
+        {
+          "texto": "Catalisador",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O gelo boia porque é menos denso que a água líquida.",
+      "fonte": "U.S. Geological Survey: water density",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Todo metal é atraído por ímã.",
+      "explicacao": "Ferro, níquel e cobalto são atraídos; alumínio, cobre e ouro, não.",
+      "fonte": "Encyclopaedia Britannica: magnetism",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual metal é o mais usado nos fios elétricos das casas?",
+      "fonte": "Copper Development Association: electrical wire",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cobre",
+          "certa": true
+        },
+        {
+          "texto": "Ferro",
+          "certa": false
+        },
+        {
+          "texto": "Alumínio",
+          "certa": false
+        },
+        {
+          "texto": "Ouro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual liga metálica é feita de cobre e estanho?",
+      "explicacao": "O latão é cobre com zinco.",
+      "fonte": "Encyclopaedia Britannica: bronze",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bronze",
+          "certa": true
+        },
+        {
+          "texto": "Latão",
+          "certa": false
+        },
+        {
+          "texto": "Aço",
+          "certa": false
+        },
+        {
+          "texto": "Ouro branco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual elemento faz o aço inoxidável resistir à ferrugem?",
+      "fonte": "Encyclopaedia Britannica: stainless steel",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cromo",
+          "certa": true
+        },
+        {
+          "texto": "Chumbo",
+          "certa": false
+        },
+        {
+          "texto": "Enxofre",
+          "certa": false
+        },
+        {
+          "texto": "Sódio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é um gás nobre?",
+      "fonte": "IUPAC: grupo 18 da Tabela Periódica",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Argônio",
+          "certa": true
+        },
+        {
+          "texto": "Nitrogênio",
+          "certa": false
+        },
+        {
+          "texto": "Cloro",
+          "certa": false
+        },
+        {
+          "texto": "Hidrogênio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chamam átomos do mesmo elemento com números diferentes de nêutrons?",
+      "fonte": "IUPAC: Gold Book, isotopes",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Isótopos",
+          "certa": true
+        },
+        {
+          "texto": "Íons",
+          "certa": false
+        },
+        {
+          "texto": "Isômeros",
+          "certa": false
+        },
+        {
+          "texto": "Moléculas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que tipo de ligação química une o sódio e o cloro no sal de cozinha?",
+      "fonte": "Encyclopaedia Britannica: ionic bond",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Iônica",
+          "certa": true
+        },
+        {
+          "texto": "Covalente",
+          "certa": false
+        },
+        {
+          "texto": "Metálica",
+          "certa": false
+        },
+        {
+          "texto": "De hidrogênio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a fórmula da glicose?",
+      "explicacao": "C12H22O11 é a sacarose, o açúcar de mesa.",
+      "fonte": "IUPAC: glicose",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "C6H12O6",
+          "certa": true
+        },
+        {
+          "texto": "C12H22O11",
+          "certa": false
+        },
+        {
+          "texto": "CH4",
+          "certa": false
+        },
+        {
+          "texto": "C2H5OH",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 45
+}

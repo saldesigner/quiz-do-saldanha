@@ -1,0 +1,372 @@
+{
+  "titulo": "Quem da família?",
+  "descricao": "Sem resposta certa: vote em quem combina com cada frase. As opções são as pessoas que estão jogando.",
+  "emoji": "👪",
+  "perguntas": [
+    {
+      "tipo": "slide",
+      "texto": "Hora da verdade",
+      "emoji": "🙈",
+      "corpo": "Aqui não tem resposta certa. Vote em quem combina mais com cada frase. Vale zoar, com carinho!"
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é mais provável de cochilar no sofá depois do almoço?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem conta as piores piadas?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem demora mais para se arrumar?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Descreva a nossa família em uma palavra",
+      "tempo": 30
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem chora mais assistindo filme?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem come o último pedaço sem perguntar?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem sobreviveria mais tempo numa ilha deserta?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Que comida não pode faltar no almoço de domingo?",
+      "tempo": 30
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Qual é o melhor programa em família?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Praia"
+        },
+        {
+          "texto": "Churrasco"
+        },
+        {
+          "texto": "Noite de filmes"
+        },
+        {
+          "texto": "Jogos de tabuleiro"
+        },
+        {
+          "texto": "Passeio no parque"
+        },
+        {
+          "texto": "Karaokê"
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é a pessoa mais competitiva neste jogo?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é mais provável de esquecer o aniversário de alguém?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem dança melhor nas festas?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem tem a risada mais alta?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem cozinha melhor?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é mais provável de ficar famoso?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem passa mais tempo no celular?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é a pessoa mais organizada?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem chega sempre atrasado?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem conta as melhores histórias?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem tem mais medo em filme de terror?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem adotaria mais bichos de estimação?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem dorme mais tarde?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem acorda mais cedo?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é a pessoa mais teimosa?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem seria o melhor professor?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem ganharia na loteria e não contaria para ninguém?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem canta mais alto no chuveiro?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é a pessoa mais sortuda?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem tem o melhor senso de humor?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem sempre pede mais um pedaço de sobremesa?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem seria o melhor detetive?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é a pessoa mais carinhosa?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Uma palavra para resumir a nossa última festa em família",
+      "tempo": 30
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Que prato não pode faltar nas festas da família?",
+      "tempo": 30
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Para onde a família deveria viajar junta?",
+      "tempo": 30
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Qual música sempre toca nas nossas festas?",
+      "tempo": 30
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Qual é o apelido mais engraçado da família?",
+      "tempo": 30
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Qual é o melhor dia para reunir a família?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Sábado"
+        },
+        {
+          "texto": "Domingo"
+        },
+        {
+          "texto": "Feriado"
+        },
+        {
+          "texto": "Qualquer dia"
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Pizza ou churrasco?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Pizza"
+        },
+        {
+          "texto": "Churrasco"
+        },
+        {
+          "texto": "Os dois!"
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Praia ou campo?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Praia"
+        },
+        {
+          "texto": "Campo"
+        },
+        {
+          "texto": "Cidade grande"
+        },
+        {
+          "texto": "Ficar em casa"
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é mais provável de virar a noite jogando videogame?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem dá os melhores conselhos?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem faz mais barulho comendo?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem se perde mais fácil na rua?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem tira as melhores fotos?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é a pessoa mais distraída?",
+      "tempo": 20,
+      "jogadores": true
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Qual é a melhor lembrança da nossa família?",
+      "tempo": 30
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Que talento escondido alguém da família tem?",
+      "tempo": 30
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Filme ou série?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Filme"
+        },
+        {
+          "texto": "Série"
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Quem é mais provável de esquecer onde deixou as chaves?",
+      "tempo": 20,
+      "jogadores": true
+    }
+  ],
+  "ordem": 150
+}

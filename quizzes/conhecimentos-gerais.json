@@ -1,0 +1,1092 @@
+{
+  "titulo": "Conhecimentos gerais",
+  "descricao": "Um pouco de tudo, para aquecer.",
+  "emoji": "🧠",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Quantos dias tem um ano bissexto?",
+      "fonte": "Calendário gregoriano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "366",
+          "certa": true
+        },
+        {
+          "texto": "365",
+          "certa": false
+        },
+        {
+          "texto": "364",
+          "certa": false
+        },
+        {
+          "texto": "360",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior planeta do Sistema Solar?",
+      "fonte": "NASA: Júpiter",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Júpiter",
+          "certa": true
+        },
+        {
+          "texto": "Saturno",
+          "certa": false
+        },
+        {
+          "texto": "Terra",
+          "certa": false
+        },
+        {
+          "texto": "Netuno",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é a capital da França?",
+      "fonte": "CIA World Factbook: França",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Paris"
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Sol é uma estrela.",
+      "fonte": "NASA: o Sol",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem pintou a Mona Lisa?",
+      "fonte": "Museu do Louvre: Mona Lisa",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Leonardo da Vinci",
+          "certa": true
+        },
+        {
+          "texto": "Michelangelo",
+          "certa": false
+        },
+        {
+          "texto": "Van Gogh",
+          "certa": false
+        },
+        {
+          "texto": "Picasso",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantas teclas tem um piano comum?",
+      "fonte": "Encyclopaedia Britannica: piano",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 50,
+      "max": 100,
+      "certo": 88,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do menor para o maior",
+      "fonte": "Britannica Escola: animais",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Formiga",
+        "Gato",
+        "Cavalo",
+        "Elefante"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos lados tem um hexágono?",
+      "fonte": "Wikipédia: Hexágono",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes animais são mamíferos?",
+      "explicacao": "Baleias e morcegos mamam quando filhotes. Tubarão é peixe e pinguim é ave.",
+      "fonte": "Encyclopaedia Britannica: mammal",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Baleia",
+          "certa": true
+        },
+        {
+          "texto": "Morcego",
+          "certa": true
+        },
+        {
+          "texto": "Tubarão",
+          "certa": false
+        },
+        {
+          "texto": "Pinguim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que continente fica o Egito?",
+      "fonte": "CIA World Factbook: Egito",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "África",
+          "certa": true
+        },
+        {
+          "texto": "Ásia",
+          "certa": false
+        },
+        {
+          "texto": "Europa",
+          "certa": false
+        },
+        {
+          "texto": "Oceania",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O vidro é feito principalmente de areia.",
+      "explicacao": "A areia tem sílica, que derrete em fornos muito quentes e vira vidro.",
+      "fonte": "Encyclopaedia Britannica: glass",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos minutos tem uma hora?",
+      "fonte": "Sistema Internacional de Unidades (BIPM)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "60",
+          "certa": true
+        },
+        {
+          "texto": "100",
+          "certa": false
+        },
+        {
+          "texto": "30",
+          "certa": false
+        },
+        {
+          "texto": "90",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior órgão do corpo humano?",
+      "fonte": "Encyclopaedia Britannica: skin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pele",
+          "certa": true
+        },
+        {
+          "texto": "Fígado",
+          "certa": false
+        },
+        {
+          "texto": "Coração",
+          "certa": false
+        },
+        {
+          "texto": "Pulmão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos anéis tem o símbolo dos Jogos Olímpicos?",
+      "explicacao": "Os cinco anéis representam a união dos continentes.",
+      "fonte": "Comitê Olímpico Internacional: os anéis olímpicos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o idioma com mais falantes nativos no mundo?",
+      "fonte": "Ethnologue: idiomas mais falados",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mandarim",
+          "certa": true
+        },
+        {
+          "texto": "Inglês",
+          "certa": false
+        },
+        {
+          "texto": "Espanhol",
+          "certa": false
+        },
+        {
+          "texto": "Hindi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas cores tem o arco-íris, na divisão tradicional?",
+      "fonte": "Isaac Newton, \"Opticks\" (1704)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem escreveu \"Dom Casmurro\"?",
+      "explicacao": "Publicado em 1899.",
+      "fonte": "Academia Brasileira de Letras: Machado de Assis",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Machado de Assis",
+          "certa": true
+        },
+        {
+          "texto": "José de Alencar",
+          "certa": false
+        },
+        {
+          "texto": "Jorge Amado",
+          "certa": false
+        },
+        {
+          "texto": "Clarice Lispector",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual instrumento mede a temperatura?",
+      "fonte": "Encyclopaedia Britannica: thermometer",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Termômetro",
+          "certa": true
+        },
+        {
+          "texto": "Barômetro",
+          "certa": false
+        },
+        {
+          "texto": "Velocímetro",
+          "certa": false
+        },
+        {
+          "texto": "Balança",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Monte Everest é a montanha mais alta do mundo acima do nível do mar.",
+      "fonte": "National Geographic: Mount Everest",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual metal fica líquido na temperatura ambiente?",
+      "fonte": "Tabela periódica (IUPAC)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mercúrio",
+          "certa": true
+        },
+        {
+          "texto": "Ferro",
+          "certa": false
+        },
+        {
+          "texto": "Alumínio",
+          "certa": false
+        },
+        {
+          "texto": "Cobre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas semanas tem um ano?",
+      "explicacao": "São 52 semanas e mais um ou dois dias.",
+      "fonte": "Calendário gregoriano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "52",
+          "certa": true
+        },
+        {
+          "texto": "48",
+          "certa": false
+        },
+        {
+          "texto": "50",
+          "certa": false
+        },
+        {
+          "texto": "56",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem pintou o teto da Capela Sistina?",
+      "fonte": "Museus do Vaticano: Capela Sistina",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Michelangelo",
+          "certa": true
+        },
+        {
+          "texto": "Leonardo da Vinci",
+          "certa": false
+        },
+        {
+          "texto": "Rafael",
+          "certa": false
+        },
+        {
+          "texto": "Caravaggio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o símbolo químico do ouro?",
+      "explicacao": "Vem do latim \"aurum\".",
+      "fonte": "Tabela periódica (IUPAC)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Au"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+      "fonte": "NASA: Apollo 11",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1969",
+          "certa": true
+        },
+        {
+          "texto": "1959",
+          "certa": false
+        },
+        {
+          "texto": "1975",
+          "certa": false
+        },
+        {
+          "texto": "1981",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ave é símbolo da paz?",
+      "fonte": "Wikipédia: Pomba da paz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pomba",
+          "certa": true
+        },
+        {
+          "texto": "Águia",
+          "certa": false
+        },
+        {
+          "texto": "Coruja",
+          "certa": false
+        },
+        {
+          "texto": "Cisne",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos jogadores de cada time ficam em quadra no vôlei?",
+      "fonte": "Federação Internacional de Vôlei (FIVB): regras oficiais",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "11",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é um número primo?",
+      "explicacao": "Número primo só se divide por 1 e por ele mesmo.",
+      "fonte": "Wikipédia: Número primo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "9",
+          "certa": false
+        },
+        {
+          "texto": "15",
+          "certa": false
+        },
+        {
+          "texto": "21",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais antigo para o mais recente",
+      "explicacao": "Por volta de 2500 a.C., ano 80, 1931 e 1960.",
+      "fonte": "UNESCO: lista do Patrimônio Mundial",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Pirâmides de Gizé",
+        "Coliseu de Roma",
+        "Cristo Redentor",
+        "Brasília"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem desenvolveu a primeira lâmpada incandescente prática para venda?",
+      "explicacao": "Edison apresentou sua lâmpada em 1879.",
+      "fonte": "Encyclopaedia Britannica: Thomas Edison",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Thomas Edison",
+          "certa": true
+        },
+        {
+          "texto": "Nikola Tesla",
+          "certa": false
+        },
+        {
+          "texto": "Graham Bell",
+          "certa": false
+        },
+        {
+          "texto": "Santos Dumont",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro voou com o 14-Bis em Paris, em 1906?",
+      "fonte": "Força Aérea Brasileira: Santos Dumont",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Santos Dumont",
+          "certa": true
+        },
+        {
+          "texto": "Bartolomeu de Gusmão",
+          "certa": false
+        },
+        {
+          "texto": "Oswaldo Cruz",
+          "certa": false
+        },
+        {
+          "texto": "Carlos Chagas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Grande Muralha da China foi construída em poucos anos.",
+      "explicacao": "Ela foi erguida e reformada ao longo de mais de dois mil anos.",
+      "fonte": "UNESCO: A Grande Muralha",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a moeda do Japão?",
+      "fonte": "Banco do Japão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Iene",
+          "certa": true
+        },
+        {
+          "texto": "Yuan",
+          "certa": false
+        },
+        {
+          "texto": "Won",
+          "certa": false
+        },
+        {
+          "texto": "Rupia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos lados tem um octógono?",
+      "explicacao": "A placa de \"Pare\" tem esse formato.",
+      "fonte": "Wikipédia: Octógono",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "8",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior planeta rochoso do Sistema Solar?",
+      "fonte": "NASA: planetas do Sistema Solar",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Terra",
+          "certa": true
+        },
+        {
+          "texto": "Marte",
+          "certa": false
+        },
+        {
+          "texto": "Vênus",
+          "certa": false
+        },
+        {
+          "texto": "Mercúrio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são instrumentos de sopro?",
+      "fonte": "Encyclopaedia Britannica: wind instrument",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Flauta",
+          "certa": true
+        },
+        {
+          "texto": "Saxofone",
+          "certa": true
+        },
+        {
+          "texto": "Trompete",
+          "certa": true
+        },
+        {
+          "texto": "Violino",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos graus tem um ângulo reto?",
+      "fonte": "Geometria euclidiana",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 0,
+      "max": 180,
+      "certo": 90,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": "graus"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual oceano banha o litoral do Brasil?",
+      "fonte": "IBGE: Brasil em síntese",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Atlântico",
+          "certa": true
+        },
+        {
+          "texto": "Pacífico",
+          "certa": false
+        },
+        {
+          "texto": "Índico",
+          "certa": false
+        },
+        {
+          "texto": "Ártico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem escreveu \"O Pequeno Príncipe\"?",
+      "explicacao": "Publicado em 1943.",
+      "fonte": "Wikipédia: O Pequeno Príncipe",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Antoine de Saint-Exupéry",
+          "certa": true
+        },
+        {
+          "texto": "Victor Hugo",
+          "certa": false
+        },
+        {
+          "texto": "Júlio Verne",
+          "certa": false
+        },
+        {
+          "texto": "Monteiro Lobato",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O coração humano tem quatro cavidades.",
+      "explicacao": "São dois átrios e dois ventrículos.",
+      "fonte": "MedlinePlus (Biblioteca Nacional de Medicina dos EUA): coração",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos centímetros há em um metro?",
+      "fonte": "Sistema Internacional de Unidades (BIPM)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "100",
+          "certa": true
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "1.000",
+          "certa": false
+        },
+        {
+          "texto": "60",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior animal terrestre?",
+      "fonte": "National Geographic: elefante-africano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Elefante-africano",
+          "certa": true
+        },
+        {
+          "texto": "Girafa",
+          "certa": false
+        },
+        {
+          "texto": "Rinoceronte",
+          "certa": false
+        },
+        {
+          "texto": "Hipopótamo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos zeros tem o número um milhão?",
+      "fonte": "Matemática: 1.000.000 = 10⁶",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "9",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem escreveu \"Romeu e Julieta\"?",
+      "fonte": "Encyclopaedia Britannica: Romeo and Juliet",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "William Shakespeare",
+          "certa": true
+        },
+        {
+          "texto": "Charles Dickens",
+          "certa": false
+        },
+        {
+          "texto": "Miguel de Cervantes",
+          "certa": false
+        },
+        {
+          "texto": "Victor Hugo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos meses do ano têm 31 dias?",
+      "fonte": "Calendário gregoriano: janeiro, março, maio, julho, agosto, outubro e dezembro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital da Espanha?",
+      "fonte": "Constituição Espanhola, artigo 5",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Madri",
+          "certa": true
+        },
+        {
+          "texto": "Barcelona",
+          "certa": false
+        },
+        {
+          "texto": "Lisboa",
+          "certa": false
+        },
+        {
+          "texto": "Sevilha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem patenteou o telefone em 1876?",
+      "fonte": "Encyclopaedia Britannica: Alexander Graham Bell",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Alexander Graham Bell",
+          "certa": true
+        },
+        {
+          "texto": "Thomas Edison",
+          "certa": false
+        },
+        {
+          "texto": "Nikola Tesla",
+          "certa": false
+        },
+        {
+          "texto": "Guglielmo Marconi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o menor osso do corpo humano?",
+      "fonte": "Encyclopaedia Britannica: stapes",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Estribo, no ouvido",
+          "certa": true
+        },
+        {
+          "texto": "Falange do dedo mindinho",
+          "certa": false
+        },
+        {
+          "texto": "Rótula",
+          "certa": false
+        },
+        {
+          "texto": "Cóccix",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Mona Lisa fica no Museu do Louvre, em Paris.",
+      "fonte": "Museu do Louvre: Mona Lisa",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual instrumento aponta sempre para o norte?",
+      "fonte": "Encyclopaedia Britannica: compass",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bússola",
+          "certa": true
+        },
+        {
+          "texto": "Barômetro",
+          "certa": false
+        },
+        {
+          "texto": "Termômetro",
+          "certa": false
+        },
+        {
+          "texto": "Sextante",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano começou o século XXI?",
+      "explicacao": "Como não existe o ano zero, cada século começa no ano terminado em 1.",
+      "fonte": "Observatório Nacional: o século XXI começou em 1º de janeiro de 2001",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "2001",
+          "certa": true
+        },
+        {
+          "texto": "2000",
+          "certa": false
+        },
+        {
+          "texto": "1999",
+          "certa": false
+        },
+        {
+          "texto": "2010",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 10
+}

@@ -1,0 +1,1127 @@
+{
+  "titulo": "Comidas e sabores",
+  "descricao": "Pratos daqui e de longe.",
+  "emoji": "🍲",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o ingrediente principal do guacamole?",
+      "fonte": "Wikipédia: Guacamole",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Abacate",
+          "certa": true
+        },
+        {
+          "texto": "Ervilha",
+          "certa": false
+        },
+        {
+          "texto": "Pepino",
+          "certa": false
+        },
+        {
+          "texto": "Kiwi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país nasceu a pizza?",
+      "fonte": "Wikipédia: Pizza",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Itália",
+          "certa": true
+        },
+        {
+          "texto": "Estados Unidos",
+          "certa": false
+        },
+        {
+          "texto": "França",
+          "certa": false
+        },
+        {
+          "texto": "Grécia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Para os botânicos, o tomate é uma fruta.",
+      "explicacao": "Ele nasce da flor e guarda as sementes, como toda fruta.",
+      "fonte": "Embrapa: tomate",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "digitar",
+      "texto": "De que planta vem a goma da tapioca?",
+      "fonte": "Embrapa: mandioca",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "mandioca",
+        "aipim",
+        "macaxeira"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes pratos é típico da Bahia?",
+      "fonte": "IPHAN: Ofício das Baianas de Acarajé",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Acarajé",
+          "certa": true
+        },
+        {
+          "texto": "Pão de queijo",
+          "certa": false
+        },
+        {
+          "texto": "Barreado",
+          "certa": false
+        },
+        {
+          "texto": "Arroz carreteiro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O sushi é um prato típico de qual país?",
+      "fonte": "Wikipédia: Sushi",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Japão",
+          "certa": true
+        },
+        {
+          "texto": "China",
+          "certa": false
+        },
+        {
+          "texto": "Coreia do Sul",
+          "certa": false
+        },
+        {
+          "texto": "Tailândia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Na ordem certa para fazer brigadeiro",
+      "fonte": "Wikipédia: Brigadeiro (doce)",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Juntar leite condensado, chocolate e manteiga",
+        "Mexer no fogo até desgrudar da panela",
+        "Deixar esfriar",
+        "Enrolar e passar no granulado"
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "A quantos graus Celsius a água ferve ao nível do mar?",
+      "fonte": "Sistema Internacional de Unidades (BIPM)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 0,
+      "max": 200,
+      "certo": 100,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são feitos com milho?",
+      "fonte": "Embrapa: milho",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pamonha",
+          "certa": true
+        },
+        {
+          "texto": "Canjica",
+          "certa": true
+        },
+        {
+          "texto": "Pipoca",
+          "certa": true
+        },
+        {
+          "texto": "Brigadeiro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O pão de queijo é típico de qual estado?",
+      "fonte": "Wikipédia: Pão de queijo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Minas Gerais",
+          "certa": true
+        },
+        {
+          "texto": "Paraná",
+          "certa": false
+        },
+        {
+          "texto": "Ceará",
+          "certa": false
+        },
+        {
+          "texto": "Amazonas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Doce ou salgado?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Doce, sempre"
+        },
+        {
+          "texto": "Salgado, sempre"
+        },
+        {
+          "texto": "Depende da hora"
+        },
+        {
+          "texto": "Os dois juntos"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o prato brasileiro feito com feijão-preto e carnes de porco?",
+      "fonte": "Wikipédia: Feijoada",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Feijoada",
+          "certa": true
+        },
+        {
+          "texto": "Moqueca",
+          "certa": false
+        },
+        {
+          "texto": "Vatapá",
+          "certa": false
+        },
+        {
+          "texto": "Tutu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O açaí vem de qual tipo de planta?",
+      "fonte": "Embrapa: açaí",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Uma palmeira",
+          "certa": true
+        },
+        {
+          "texto": "Um cacto",
+          "certa": false
+        },
+        {
+          "texto": "Uma videira",
+          "certa": false
+        },
+        {
+          "texto": "Um capim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O guaraná é nativo de qual região?",
+      "fonte": "Embrapa: guaraná",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amazônia",
+          "certa": true
+        },
+        {
+          "texto": "Pampa",
+          "certa": false
+        },
+        {
+          "texto": "Caatinga",
+          "certa": false
+        },
+        {
+          "texto": "Pantanal",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes queijos é italiano?",
+      "fonte": "Wikipédia: Parmigiano-Reggiano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Parmesão",
+          "certa": true
+        },
+        {
+          "texto": "Minas",
+          "certa": false
+        },
+        {
+          "texto": "Coalho",
+          "certa": false
+        },
+        {
+          "texto": "Requeijão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O croissant é um símbolo da padaria de qual país?",
+      "fonte": "Wikipédia: Croissant",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "França",
+          "certa": true
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        },
+        {
+          "texto": "Portugal",
+          "certa": false
+        },
+        {
+          "texto": "Espanha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Além do queijo, qual é o ingrediente principal do pão de queijo?",
+      "fonte": "Embrapa: polvilho",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Polvilho",
+          "certa": true
+        },
+        {
+          "texto": "Farinha de trigo",
+          "certa": false
+        },
+        {
+          "texto": "Fubá",
+          "certa": false
+        },
+        {
+          "texto": "Aveia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que é o tacacá?",
+      "fonte": "Wikipédia: Tacacá",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Um caldo típico do Pará",
+          "certa": true
+        },
+        {
+          "texto": "Um doce gaúcho",
+          "certa": false
+        },
+        {
+          "texto": "Um pão mineiro",
+          "certa": false
+        },
+        {
+          "texto": "Um suco paulista",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O vatapá é típico de qual estado?",
+      "fonte": "Wikipédia: Vatapá",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bahia",
+          "certa": true
+        },
+        {
+          "texto": "Paraná",
+          "certa": false
+        },
+        {
+          "texto": "Goiás",
+          "certa": false
+        },
+        {
+          "texto": "Amazonas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é um prato japonês?",
+      "fonte": "Wikipédia: Lámen",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Lámen",
+          "certa": true
+        },
+        {
+          "texto": "Paella",
+          "certa": false
+        },
+        {
+          "texto": "Taco",
+          "certa": false
+        },
+        {
+          "texto": "Estrogonofe",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "A paella é um prato típico de qual país?",
+      "fonte": "Wikipédia: Paella",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Espanha",
+          "certa": true
+        },
+        {
+          "texto": "México",
+          "certa": false
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        },
+        {
+          "texto": "Grécia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O chocolate é feito a partir das sementes do cacau.",
+      "fonte": "Embrapa: cacau",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes alimentos é rico em vitamina C?",
+      "fonte": "Ministério da Saúde: Guia Alimentar para a População Brasileira",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Laranja",
+          "certa": true
+        },
+        {
+          "texto": "Pão",
+          "certa": false
+        },
+        {
+          "texto": "Arroz",
+          "certa": false
+        },
+        {
+          "texto": "Queijo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o ingrediente principal do homus?",
+      "fonte": "Wikipédia: Homus",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Grão-de-bico",
+          "certa": true
+        },
+        {
+          "texto": "Lentilha",
+          "certa": false
+        },
+        {
+          "texto": "Feijão-branco",
+          "certa": false
+        },
+        {
+          "texto": "Ervilha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O brigadeiro ganhou esse nome em homenagem a quem?",
+      "explicacao": "Homenagem ao brigadeiro Eduardo Gomes, candidato à presidência em 1945.",
+      "fonte": "Wikipédia: Brigadeiro (doce)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Um brigadeiro candidato a presidente",
+          "certa": true
+        },
+        {
+          "texto": "Um jogador de futebol",
+          "certa": false
+        },
+        {
+          "texto": "Um cozinheiro francês",
+          "certa": false
+        },
+        {
+          "texto": "Uma rainha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é um doce português?",
+      "fonte": "Wikipédia: Pastel de nata",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pastel de nata",
+          "certa": true
+        },
+        {
+          "texto": "Brownie",
+          "certa": false
+        },
+        {
+          "texto": "Cheesecake",
+          "certa": false
+        },
+        {
+          "texto": "Macaron",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o tempero básico do churrasco gaúcho tradicional?",
+      "fonte": "Wikipédia: Churrasco",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sal grosso",
+          "certa": true
+        },
+        {
+          "texto": "Açúcar mascavo",
+          "certa": false
+        },
+        {
+          "texto": "Canela",
+          "certa": false
+        },
+        {
+          "texto": "Molho shoyu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que é a macaxeira?",
+      "explicacao": "Em parte do país também é chamada de aipim.",
+      "fonte": "Embrapa: mandioca",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mandioca",
+          "certa": true
+        },
+        {
+          "texto": "Batata-doce",
+          "certa": false
+        },
+        {
+          "texto": "Inhame",
+          "certa": false
+        },
+        {
+          "texto": "Cará",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Que fruta azeda é usada para fazer limonada?",
+      "fonte": "Embrapa: limão",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "limão",
+        "limao"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes alimentos é uma leguminosa?",
+      "fonte": "Embrapa: leguminosas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Feijão",
+          "certa": true
+        },
+        {
+          "texto": "Alface",
+          "certa": false
+        },
+        {
+          "texto": "Arroz",
+          "certa": false
+        },
+        {
+          "texto": "Batata",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "A mozarela tradicional italiana é feita com leite de qual animal?",
+      "fonte": "Wikipédia: Mozzarella di bufala campana",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Búfala",
+          "certa": true
+        },
+        {
+          "texto": "Cabra",
+          "certa": false
+        },
+        {
+          "texto": "Ovelha",
+          "certa": false
+        },
+        {
+          "texto": "Camela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O tomate é originário das Américas.",
+      "fonte": "Encyclopaedia Britannica: tomato",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "A batata é originária da Irlanda.",
+      "explicacao": "A batata vem dos Andes, na América do Sul.",
+      "fonte": "Centro Internacional da Batata (CIP)",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a massa italiana em formato de gravatinha?",
+      "fonte": "Wikipédia: Farfalle",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Farfalle",
+          "certa": true
+        },
+        {
+          "texto": "Penne",
+          "certa": false
+        },
+        {
+          "texto": "Fusilli",
+          "certa": false
+        },
+        {
+          "texto": "Rigatoni",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que quer dizer \"al dente\" no cozimento do macarrão?",
+      "fonte": "Dicionário Michaelis: al dente",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cozido, mas ainda firme",
+          "certa": true
+        },
+        {
+          "texto": "Muito mole",
+          "certa": false
+        },
+        {
+          "texto": "Cru",
+          "certa": false
+        },
+        {
+          "texto": "Frito",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destas são frutas cítricas?",
+      "fonte": "Embrapa: citros",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Laranja",
+          "certa": true
+        },
+        {
+          "texto": "Limão",
+          "certa": true
+        },
+        {
+          "texto": "Tangerina",
+          "certa": true
+        },
+        {
+          "texto": "Banana",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que é o baião de dois?",
+      "fonte": "Wikipédia: Baião de dois",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Arroz e feijão cozidos juntos",
+          "certa": true
+        },
+        {
+          "texto": "Um doce de leite",
+          "certa": false
+        },
+        {
+          "texto": "Um peixe assado",
+          "certa": false
+        },
+        {
+          "texto": "Uma sopa de legumes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O arroz carreteiro é típico de qual região?",
+      "fonte": "Wikipédia: Arroz de carreteiro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sul",
+          "certa": true
+        },
+        {
+          "texto": "Norte",
+          "certa": false
+        },
+        {
+          "texto": "Nordeste",
+          "certa": false
+        },
+        {
+          "texto": "Sudeste",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "A quantos graus Celsius a água pura congela?",
+      "fonte": "Sistema Internacional de Unidades (BIPM)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": -20,
+      "max": 20,
+      "certo": 0,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": "°C"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes temperos é um botão de flor seco?",
+      "explicacao": "A canela é uma casca e o gengibre, uma raiz.",
+      "fonte": "Encyclopaedia Britannica: clove",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cravo-da-índia",
+          "certa": true
+        },
+        {
+          "texto": "Pimenta-do-reino",
+          "certa": false
+        },
+        {
+          "texto": "Canela",
+          "certa": false
+        },
+        {
+          "texto": "Gengibre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O pequi é um fruto típico de qual bioma?",
+      "fonte": "Embrapa Cerrados: pequi",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cerrado",
+          "certa": true
+        },
+        {
+          "texto": "Pampa",
+          "certa": false
+        },
+        {
+          "texto": "Mata Atlântica",
+          "certa": false
+        },
+        {
+          "texto": "Manguezal",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual erva é o ingrediente principal do molho pesto?",
+      "fonte": "Wikipédia: Pesto",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Manjericão",
+          "certa": true
+        },
+        {
+          "texto": "Salsinha",
+          "certa": false
+        },
+        {
+          "texto": "Hortelã",
+          "certa": false
+        },
+        {
+          "texto": "Coentro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O taco é um prato típico de qual país?",
+      "fonte": "Wikipédia: Taco",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "México",
+          "certa": true
+        },
+        {
+          "texto": "Espanha",
+          "certa": false
+        },
+        {
+          "texto": "Argentina",
+          "certa": false
+        },
+        {
+          "texto": "Peru",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que é feito o cuscuz nordestino?",
+      "fonte": "Wikipédia: Cuscuz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Flocão de milho",
+          "certa": true
+        },
+        {
+          "texto": "Farinha de trigo",
+          "certa": false
+        },
+        {
+          "texto": "Mandioca",
+          "certa": false
+        },
+        {
+          "texto": "Arroz",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o ingrediente principal do pé de moleque?",
+      "fonte": "Wikipédia: Pé de moleque",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amendoim",
+          "certa": true
+        },
+        {
+          "texto": "Coco",
+          "certa": false
+        },
+        {
+          "texto": "Castanha-do-pará",
+          "certa": false
+        },
+        {
+          "texto": "Milho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que grão é feito o tofu?",
+      "fonte": "Wikipédia: Tofu",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Soja",
+          "certa": true
+        },
+        {
+          "texto": "Milho",
+          "certa": false
+        },
+        {
+          "texto": "Arroz",
+          "certa": false
+        },
+        {
+          "texto": "Feijão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual tempero, feito de partes de uma flor, é o mais caro do mundo?",
+      "fonte": "Encyclopaedia Britannica: saffron",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Açafrão",
+          "certa": true
+        },
+        {
+          "texto": "Canela",
+          "certa": false
+        },
+        {
+          "texto": "Pimenta-do-reino",
+          "certa": false
+        },
+        {
+          "texto": "Cúrcuma",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que é feito o nhoque tradicional?",
+      "fonte": "Wikipédia: Nhoque",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Batata",
+          "certa": true
+        },
+        {
+          "texto": "Arroz",
+          "certa": false
+        },
+        {
+          "texto": "Mandioca",
+          "certa": false
+        },
+        {
+          "texto": "Queijo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O kimchi, de repolho fermentado e apimentado, é típico de qual país?",
+      "fonte": "Wikipédia: Kimchi",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Coreia",
+          "certa": true
+        },
+        {
+          "texto": "Japão",
+          "certa": false
+        },
+        {
+          "texto": "China",
+          "certa": false
+        },
+        {
+          "texto": "Tailândia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o ingrediente principal do tabule?",
+      "fonte": "Wikipédia: Tabule",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Trigo para quibe",
+          "certa": true
+        },
+        {
+          "texto": "Arroz",
+          "certa": false
+        },
+        {
+          "texto": "Grão-de-bico",
+          "certa": false
+        },
+        {
+          "texto": "Lentilha",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 60
+}

@@ -1,0 +1,1148 @@
+{
+  "titulo": "Mundo e geografia",
+  "descricao": "Países, capitais e maravilhas do planeta.",
+  "emoji": "🌍",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior oceano do mundo?",
+      "fonte": "National Geographic: oceano Pacífico",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pacífico",
+          "certa": true
+        },
+        {
+          "texto": "Atlântico",
+          "certa": false
+        },
+        {
+          "texto": "Índico",
+          "certa": false
+        },
+        {
+          "texto": "Ártico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital da Argentina?",
+      "fonte": "CIA World Factbook: Argentina",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Buenos Aires",
+          "certa": true
+        },
+        {
+          "texto": "Montevidéu",
+          "certa": false
+        },
+        {
+          "texto": "Santiago",
+          "certa": false
+        },
+        {
+          "texto": "Lima",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Em que país ficam as pirâmides de Gizé?",
+      "fonte": "UNESCO: Mênfis e sua necrópole (Pirâmides de Gizé)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Egito"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é hoje o país mais populoso do mundo?",
+      "explicacao": "Segundo a ONU, a Índia passou a China em 2023.",
+      "fonte": "ONU: World Population Prospects 2023",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Índia",
+          "certa": true
+        },
+        {
+          "texto": "China",
+          "certa": false
+        },
+        {
+          "texto": "Estados Unidos",
+          "certa": false
+        },
+        {
+          "texto": "Indonésia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O rio Nilo fica na África.",
+      "fonte": "Encyclopaedia Britannica: Nile River",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos países independentes há na América do Sul?",
+      "fonte": "CIA World Factbook: países da América do Sul",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 5,
+      "max": 20,
+      "certo": 12,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do maior para o menor em área",
+      "fonte": "CIA World Factbook: áreas dos países",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Rússia",
+        "Canadá",
+        "Brasil",
+        "Argentina"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a montanha mais alta do mundo?",
+      "fonte": "National Geographic: Everest",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Everest",
+          "certa": true
+        },
+        {
+          "texto": "K2",
+          "certa": false
+        },
+        {
+          "texto": "Aconcágua",
+          "certa": false
+        },
+        {
+          "texto": "Kilimanjaro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes países tem o português como língua oficial?",
+      "fonte": "Comunidade dos Países de Língua Portuguesa (CPLP)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Angola",
+          "certa": true
+        },
+        {
+          "texto": "Chile",
+          "certa": false
+        },
+        {
+          "texto": "Peru",
+          "certa": false
+        },
+        {
+          "texto": "Marrocos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes países ficam na Europa?",
+      "fonte": "CIA World Factbook: países da Europa",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Espanha",
+          "certa": true
+        },
+        {
+          "texto": "Noruega",
+          "certa": true
+        },
+        {
+          "texto": "Grécia",
+          "certa": true
+        },
+        {
+          "texto": "Marrocos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do Japão?",
+      "fonte": "CIA World Factbook: Japão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tóquio",
+          "certa": true
+        },
+        {
+          "texto": "Quioto",
+          "certa": false
+        },
+        {
+          "texto": "Osaka",
+          "certa": false
+        },
+        {
+          "texto": "Pequim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Saara é o maior deserto quente do mundo.",
+      "fonte": "Encyclopaedia Britannica: Sahara",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital da Itália?",
+      "fonte": "CIA World Factbook: Itália",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Roma",
+          "certa": true
+        },
+        {
+          "texto": "Milão",
+          "certa": false
+        },
+        {
+          "texto": "Veneza",
+          "certa": false
+        },
+        {
+          "texto": "Nápoles",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do Canadá?",
+      "fonte": "CIA World Factbook: Canadá",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ottawa",
+          "certa": true
+        },
+        {
+          "texto": "Toronto",
+          "certa": false
+        },
+        {
+          "texto": "Vancouver",
+          "certa": false
+        },
+        {
+          "texto": "Montreal",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital da Austrália?",
+      "fonte": "CIA World Factbook: Austrália",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Camberra",
+          "certa": true
+        },
+        {
+          "texto": "Sydney",
+          "certa": false
+        },
+        {
+          "texto": "Melbourne",
+          "certa": false
+        },
+        {
+          "texto": "Perth",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior país do mundo em área?",
+      "fonte": "CIA World Factbook: áreas dos países",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rússia",
+          "certa": true
+        },
+        {
+          "texto": "Canadá",
+          "certa": false
+        },
+        {
+          "texto": "China",
+          "certa": false
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Contando os desertos gelados, qual é o maior deserto do mundo?",
+      "explicacao": "Deserto é onde chove muito pouco, e não precisa ser quente.",
+      "fonte": "Encyclopaedia Britannica: desert",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Antártida",
+          "certa": true
+        },
+        {
+          "texto": "Saara",
+          "certa": false
+        },
+        {
+          "texto": "Gobi",
+          "certa": false
+        },
+        {
+          "texto": "Atacama",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que continente fica o Japão?",
+      "fonte": "CIA World Factbook: Japão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ásia",
+          "certa": true
+        },
+        {
+          "texto": "Oceania",
+          "certa": false
+        },
+        {
+          "texto": "Europa",
+          "certa": false
+        },
+        {
+          "texto": "África",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país fica a Torre de Pisa?",
+      "fonte": "UNESCO: Praça da Catedral de Pisa",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Itália",
+          "certa": true
+        },
+        {
+          "texto": "França",
+          "certa": false
+        },
+        {
+          "texto": "Espanha",
+          "certa": false
+        },
+        {
+          "texto": "Grécia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país fica Machu Picchu?",
+      "fonte": "UNESCO: Santuário Histórico de Machu Picchu",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Peru",
+          "certa": true
+        },
+        {
+          "texto": "Bolívia",
+          "certa": false
+        },
+        {
+          "texto": "Chile",
+          "certa": false
+        },
+        {
+          "texto": "México",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade fica o Big Ben?",
+      "fonte": "Parlamento do Reino Unido: Big Ben",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Londres",
+          "certa": true
+        },
+        {
+          "texto": "Paris",
+          "certa": false
+        },
+        {
+          "texto": "Dublin",
+          "certa": false
+        },
+        {
+          "texto": "Edimburgo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o menor país do mundo?",
+      "fonte": "CIA World Factbook: Vaticano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vaticano",
+          "certa": true
+        },
+        {
+          "texto": "Mônaco",
+          "certa": false
+        },
+        {
+          "texto": "San Marino",
+          "certa": false
+        },
+        {
+          "texto": "Malta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual país tem o formato de uma bota no mapa?",
+      "fonte": "National Geographic: Itália",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Itália",
+          "certa": true
+        },
+        {
+          "texto": "Grécia",
+          "certa": false
+        },
+        {
+          "texto": "Portugal",
+          "certa": false
+        },
+        {
+          "texto": "Chile",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o país mais comprido e estreito da América do Sul?",
+      "fonte": "CIA World Factbook: Chile",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Chile",
+          "certa": true
+        },
+        {
+          "texto": "Argentina",
+          "certa": false
+        },
+        {
+          "texto": "Peru",
+          "certa": false
+        },
+        {
+          "texto": "Equador",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a língua oficial da Argentina?",
+      "fonte": "CIA World Factbook: Argentina",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Espanhol",
+          "certa": true
+        },
+        {
+          "texto": "Português",
+          "certa": false
+        },
+        {
+          "texto": "Inglês",
+          "certa": false
+        },
+        {
+          "texto": "Italiano",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que continente fica o Monte Kilimanjaro?",
+      "fonte": "UNESCO: Parque Nacional do Kilimanjaro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "África",
+          "certa": true
+        },
+        {
+          "texto": "Ásia",
+          "certa": false
+        },
+        {
+          "texto": "América do Sul",
+          "certa": false
+        },
+        {
+          "texto": "Europa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual oceano separa a América da Europa?",
+      "fonte": "National Geographic: oceano Atlântico",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Atlântico",
+          "certa": true
+        },
+        {
+          "texto": "Pacífico",
+          "certa": false
+        },
+        {
+          "texto": "Índico",
+          "certa": false
+        },
+        {
+          "texto": "Ártico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do Egito?",
+      "fonte": "CIA World Factbook: Egito",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cairo",
+          "certa": true
+        },
+        {
+          "texto": "Alexandria",
+          "certa": false
+        },
+        {
+          "texto": "Luxor",
+          "certa": false
+        },
+        {
+          "texto": "Gizé",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade fica a Cidade Proibida?",
+      "fonte": "UNESCO: Palácios Imperiais das Dinastias Ming e Qing",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pequim",
+          "certa": true
+        },
+        {
+          "texto": "Tóquio",
+          "certa": false
+        },
+        {
+          "texto": "Xangai",
+          "certa": false
+        },
+        {
+          "texto": "Seul",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país fica o Taj Mahal?",
+      "fonte": "UNESCO: Taj Mahal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Índia",
+          "certa": true
+        },
+        {
+          "texto": "Paquistão",
+          "certa": false
+        },
+        {
+          "texto": "Irã",
+          "certa": false
+        },
+        {
+          "texto": "Egito",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes países NÃO tem saída para o mar?",
+      "fonte": "CIA World Factbook: Bolívia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bolívia",
+          "certa": true
+        },
+        {
+          "texto": "Chile",
+          "certa": false
+        },
+        {
+          "texto": "Peru",
+          "certa": false
+        },
+        {
+          "texto": "Uruguai",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Com quantos países o Brasil faz fronteira?",
+      "explicacao": "Contando a França, pela Guiana Francesa. Na América do Sul, só Chile e Equador ficam de fora.",
+      "fonte": "IBGE: fronteiras do Brasil",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "10",
+          "certa": true
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "9",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais ao norte para o mais ao sul",
+      "fonte": "National Geographic: atlas",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Canadá",
+        "México",
+        "Brasil",
+        "Argentina"
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Groenlândia é maior que a Austrália.",
+      "explicacao": "No mapa ela parece enorme, mas a Austrália tem mais de três vezes a área da Groenlândia.",
+      "fonte": "CIA World Factbook: áreas dos países",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital de Portugal?",
+      "fonte": "CIA World Factbook: Portugal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Lisboa",
+          "certa": true
+        },
+        {
+          "texto": "Porto",
+          "certa": false
+        },
+        {
+          "texto": "Coimbra",
+          "certa": false
+        },
+        {
+          "texto": "Braga",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país ficam as ruínas de Petra?",
+      "fonte": "UNESCO: Petra",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jordânia",
+          "certa": true
+        },
+        {
+          "texto": "Egito",
+          "certa": false
+        },
+        {
+          "texto": "Turquia",
+          "certa": false
+        },
+        {
+          "texto": "Grécia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cidade é chamada de \"Cidade Luz\"?",
+      "fonte": "Wikipédia: Paris",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Paris",
+          "certa": true
+        },
+        {
+          "texto": "Roma",
+          "certa": false
+        },
+        {
+          "texto": "Londres",
+          "certa": false
+        },
+        {
+          "texto": "Viena",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes países ficam na África?",
+      "fonte": "CIA World Factbook: países da África",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Quênia",
+          "certa": true
+        },
+        {
+          "texto": "Nigéria",
+          "certa": true
+        },
+        {
+          "texto": "Marrocos",
+          "certa": true
+        },
+        {
+          "texto": "Turquia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital dos Estados Unidos?",
+      "fonte": "CIA World Factbook: Estados Unidos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Washington",
+          "certa": true
+        },
+        {
+          "texto": "Nova York",
+          "certa": false
+        },
+        {
+          "texto": "Los Angeles",
+          "certa": false
+        },
+        {
+          "texto": "Chicago",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos fusos horários oficiais tem o Brasil?",
+      "fonte": "Observatório Nacional: hora legal brasileira",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1,
+      "max": 10,
+      "certo": 4,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual país é famoso pelos moinhos de vento e pelas tulipas?",
+      "fonte": "Governo dos Países Baixos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Países Baixos (Holanda)",
+          "certa": true
+        },
+        {
+          "texto": "Bélgica",
+          "certa": false
+        },
+        {
+          "texto": "Suíça",
+          "certa": false
+        },
+        {
+          "texto": "Dinamarca",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Por que o Mar Morto é famoso?",
+      "fonte": "Encyclopaedia Britannica: Dead Sea",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "É tão salgado que a gente boia",
+          "certa": true
+        },
+        {
+          "texto": "É o mais fundo do mundo",
+          "certa": false
+        },
+        {
+          "texto": "É de água doce",
+          "certa": false
+        },
+        {
+          "texto": "Tem a água mais fria",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital da Alemanha?",
+      "fonte": "Lei Fundamental da Alemanha, artigo 22",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Berlim",
+          "certa": true
+        },
+        {
+          "texto": "Munique",
+          "certa": false
+        },
+        {
+          "texto": "Hamburgo",
+          "certa": false
+        },
+        {
+          "texto": "Frankfurt",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do Chile?",
+      "fonte": "Governo do Chile",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Santiago",
+          "certa": true
+        },
+        {
+          "texto": "Valparaíso",
+          "certa": false
+        },
+        {
+          "texto": "Lima",
+          "certa": false
+        },
+        {
+          "texto": "Montevidéu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país fica o Monte Fuji?",
+      "fonte": "UNESCO: Fujisan, lugar sagrado e fonte de inspiração artística",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Japão",
+          "certa": true
+        },
+        {
+          "texto": "China",
+          "certa": false
+        },
+        {
+          "texto": "Coreia do Sul",
+          "certa": false
+        },
+        {
+          "texto": "Nepal",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital da Rússia?",
+      "fonte": "Constituição da Federação Russa, artigo 70",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Moscou",
+          "certa": true
+        },
+        {
+          "texto": "São Petersburgo",
+          "certa": false
+        },
+        {
+          "texto": "Kiev",
+          "certa": false
+        },
+        {
+          "texto": "Minsk",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior país da África em área?",
+      "fonte": "CIA World Factbook: Algeria",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Argélia",
+          "certa": true
+        },
+        {
+          "texto": "Egito",
+          "certa": false
+        },
+        {
+          "texto": "Nigéria",
+          "certa": false
+        },
+        {
+          "texto": "África do Sul",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do México?",
+      "fonte": "Constituição dos Estados Unidos Mexicanos, artigo 44",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cidade do México",
+          "certa": true
+        },
+        {
+          "texto": "Cancún",
+          "certa": false
+        },
+        {
+          "texto": "Guadalajara",
+          "certa": false
+        },
+        {
+          "texto": "Monterrey",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais oceanos o Canal do Panamá liga?",
+      "fonte": "Autoridade do Canal do Panamá",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Atlântico e Pacífico",
+          "certa": true
+        },
+        {
+          "texto": "Atlântico e Índico",
+          "certa": false
+        },
+        {
+          "texto": "Pacífico e Índico",
+          "certa": false
+        },
+        {
+          "texto": "Ártico e Atlântico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "A Nova Zelândia fica em qual continente?",
+      "fonte": "IBGE: Atlas Geográfico Escolar",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Oceania",
+          "certa": true
+        },
+        {
+          "texto": "Ásia",
+          "certa": false
+        },
+        {
+          "texto": "Europa",
+          "certa": false
+        },
+        {
+          "texto": "América",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 30
+}

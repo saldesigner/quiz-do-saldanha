@@ -1,0 +1,1166 @@
+{
+  "titulo": "Filmes e desenhos",
+  "descricao": "Animações, heróis e personagens queridos.",
+  "emoji": "🎬",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do boneco caubói de \"Toy Story\"?",
+      "fonte": "Pixar: Toy Story (1995)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Woody",
+          "certa": true
+        },
+        {
+          "texto": "Buzz",
+          "certa": false
+        },
+        {
+          "texto": "Andy",
+          "certa": false
+        },
+        {
+          "texto": "Rex",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Procurando Nemo\", que tipo de peixe é o Nemo?",
+      "fonte": "Pixar: Procurando Nemo (2003)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Peixe-palhaço",
+          "certa": true
+        },
+        {
+          "texto": "Peixe-cirurgião",
+          "certa": false
+        },
+        {
+          "texto": "Baiacu",
+          "certa": false
+        },
+        {
+          "texto": "Tubarão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o nome da rainha que cria gelo em \"Frozen\"?",
+      "fonte": "Disney: Frozen (2013)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Elsa"
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Shrek é um ogro.",
+      "fonte": "DreamWorks: Shrek (2001)",
+      "tempo": 10,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem diz \"Ao infinito e além!\"?",
+      "fonte": "Pixar: Toy Story (1995)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Buzz Lightyear",
+          "certa": true
+        },
+        {
+          "texto": "Woody",
+          "certa": false
+        },
+        {
+          "texto": "Mike Wazowski",
+          "certa": false
+        },
+        {
+          "texto": "Relâmpago McQueen",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"O Rei Leão\", como se chama o pai de Simba?",
+      "fonte": "Disney: O Rei Leão (1994)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mufasa",
+          "certa": true
+        },
+        {
+          "texto": "Scar",
+          "certa": false
+        },
+        {
+          "texto": "Rafiki",
+          "certa": false
+        },
+        {
+          "texto": "Pumba",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do lançamento mais antigo ao mais recente",
+      "explicacao": "1937, 1994, 1995 e 2013.",
+      "fonte": "IMDb (datas de lançamento)",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Branca de Neve e os Sete Anões",
+        "O Rei Leão",
+        "Toy Story",
+        "Frozen"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual personagem da Turma da Mônica troca o R pelo L?",
+      "fonte": "Mauricio de Sousa Produções",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cebolinha",
+          "certa": true
+        },
+        {
+          "texto": "Cascão",
+          "certa": false
+        },
+        {
+          "texto": "Magali",
+          "certa": false
+        },
+        {
+          "texto": "Chico Bento",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos anões acompanham a Branca de Neve?",
+      "fonte": "Disney: Branca de Neve e os Sete Anões (1937)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1,
+      "max": 15,
+      "certo": 7,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes filmes são da Pixar?",
+      "explicacao": "Shrek é da DreamWorks.",
+      "fonte": "Pixar Animation Studios: filmografia",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Toy Story",
+          "certa": true
+        },
+        {
+          "texto": "Up: Altas Aventuras",
+          "certa": true
+        },
+        {
+          "texto": "Divertida Mente",
+          "certa": true
+        },
+        {
+          "texto": "Shrek",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é o Bob Esponja?",
+      "fonte": "Nickelodeon: Bob Esponja Calça Quadrada",
+      "tempo": 10,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amarelo",
+          "certa": true
+        },
+        {
+          "texto": "Rosa",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Qual é o melhor filme de animação?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Toy Story"
+        },
+        {
+          "texto": "O Rei Leão"
+        },
+        {
+          "texto": "Frozen"
+        },
+        {
+          "texto": "Shrek"
+        },
+        {
+          "texto": "Divertida Mente"
+        },
+        {
+          "texto": "Moana"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome da peixinha azul que ajuda a procurar o Nemo?",
+      "fonte": "Pixar: Procurando Nemo (2003)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dory",
+          "certa": true
+        },
+        {
+          "texto": "Marlin",
+          "certa": false
+        },
+        {
+          "texto": "Bruce",
+          "certa": false
+        },
+        {
+          "texto": "Gill",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Shrek\", qual animal é o melhor amigo do ogro?",
+      "fonte": "DreamWorks: Shrek (2001)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Burro",
+          "certa": true
+        },
+        {
+          "texto": "Gato",
+          "certa": false
+        },
+        {
+          "texto": "Dragão",
+          "certa": false
+        },
+        {
+          "texto": "Cavalo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do boneco de neve de \"Frozen\"?",
+      "fonte": "Disney: Frozen (2013)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Olaf",
+          "certa": true
+        },
+        {
+          "texto": "Sven",
+          "certa": false
+        },
+        {
+          "texto": "Kristoff",
+          "certa": false
+        },
+        {
+          "texto": "Hans",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Toy Story\", quem é o dono dos brinquedos?",
+      "fonte": "Pixar: Toy Story (1995)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Andy",
+          "certa": true
+        },
+        {
+          "texto": "Sid",
+          "certa": false
+        },
+        {
+          "texto": "Bonnie",
+          "certa": false
+        },
+        {
+          "texto": "Al",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do leão vilão de \"O Rei Leão\"?",
+      "fonte": "Disney: O Rei Leão (1994)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Scar",
+          "certa": true
+        },
+        {
+          "texto": "Mufasa",
+          "certa": false
+        },
+        {
+          "texto": "Nala",
+          "certa": false
+        },
+        {
+          "texto": "Zazu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Divertida Mente\", qual emoção é azul?",
+      "fonte": "Pixar: Divertida Mente (2015)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tristeza",
+          "certa": true
+        },
+        {
+          "texto": "Alegria",
+          "certa": false
+        },
+        {
+          "texto": "Raiva",
+          "certa": false
+        },
+        {
+          "texto": "Medo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Up: Altas Aventuras\", o que faz a casa voar?",
+      "fonte": "Pixar: Up (2009)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Balões",
+          "certa": true
+        },
+        {
+          "texto": "Foguetes",
+          "certa": false
+        },
+        {
+          "texto": "Asas",
+          "certa": false
+        },
+        {
+          "texto": "Um tornado",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do carro de corrida vermelho de \"Carros\"?",
+      "fonte": "Pixar: Carros (2006)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Relâmpago McQueen",
+          "certa": true
+        },
+        {
+          "texto": "Mate",
+          "certa": false
+        },
+        {
+          "texto": "Doc Hudson",
+          "certa": false
+        },
+        {
+          "texto": "Sally",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual princesa perde um sapatinho de cristal?",
+      "fonte": "Disney: Cinderela (1950)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cinderela",
+          "certa": true
+        },
+        {
+          "texto": "Branca de Neve",
+          "certa": false
+        },
+        {
+          "texto": "Aurora",
+          "certa": false
+        },
+        {
+          "texto": "Bela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem canta \"Hakuna Matata\" com o Pumba?",
+      "fonte": "Disney: O Rei Leão (1994)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Timão",
+          "certa": true
+        },
+        {
+          "texto": "Simba",
+          "certa": false
+        },
+        {
+          "texto": "Rafiki",
+          "certa": false
+        },
+        {
+          "texto": "Zazu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Moana\", qual é o nome do semideus que a acompanha?",
+      "fonte": "Disney: Moana (2016)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maui",
+          "certa": true
+        },
+        {
+          "texto": "Hércules",
+          "certa": false
+        },
+        {
+          "texto": "Tamatoa",
+          "certa": false
+        },
+        {
+          "texto": "Heihei",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem criou a Turma da Mônica?",
+      "fonte": "Mauricio de Sousa Produções",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mauricio de Sousa",
+          "certa": true
+        },
+        {
+          "texto": "Ziraldo",
+          "certa": false
+        },
+        {
+          "texto": "Monteiro Lobato",
+          "certa": false
+        },
+        {
+          "texto": "Walt Disney",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem criou \"O Menino Maluquinho\"?",
+      "fonte": "Wikipédia: O Menino Maluquinho",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ziraldo",
+          "certa": true
+        },
+        {
+          "texto": "Mauricio de Sousa",
+          "certa": false
+        },
+        {
+          "texto": "Monteiro Lobato",
+          "certa": false
+        },
+        {
+          "texto": "Ruth Rocha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em qual obra de Monteiro Lobato aparece a boneca Emília?",
+      "fonte": "Wikipédia: Sítio do Picapau Amarelo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sítio do Picapau Amarelo",
+          "certa": true
+        },
+        {
+          "texto": "O Menino Maluquinho",
+          "certa": false
+        },
+        {
+          "texto": "Turma da Mônica",
+          "certa": false
+        },
+        {
+          "texto": "Castelo Rá-Tim-Bum",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a cor da pele do Hulk?",
+      "fonte": "Marvel: Hulk",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Verde",
+          "certa": true
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Vermelha",
+          "certa": false
+        },
+        {
+          "texto": "Roxa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em qual cidade vive o Batman?",
+      "fonte": "DC Comics: Batman",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gotham",
+          "certa": true
+        },
+        {
+          "texto": "Metrópolis",
+          "certa": false
+        },
+        {
+          "texto": "Nova York",
+          "certa": false
+        },
+        {
+          "texto": "Springfield",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual super-herói ganha poderes depois da picada de uma aranha?",
+      "fonte": "Marvel: Homem-Aranha",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Homem-Aranha",
+          "certa": true
+        },
+        {
+          "texto": "Homem de Ferro",
+          "certa": false
+        },
+        {
+          "texto": "Capitão América",
+          "certa": false
+        },
+        {
+          "texto": "Thor",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Harry Potter\", qual é o nome da escola de magia?",
+      "fonte": "J. K. Rowling, \"Harry Potter e a Pedra Filosofal\" (1997)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Hogwarts",
+          "certa": true
+        },
+        {
+          "texto": "Nárnia",
+          "certa": false
+        },
+        {
+          "texto": "Valfenda",
+          "certa": false
+        },
+        {
+          "texto": "Gotham",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome da coruja de Harry Potter?",
+      "fonte": "J. K. Rowling, \"Harry Potter e a Pedra Filosofal\" (1997)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Edwiges",
+          "certa": true
+        },
+        {
+          "texto": "Bichento",
+          "certa": false
+        },
+        {
+          "texto": "Perebas",
+          "certa": false
+        },
+        {
+          "texto": "Fawkes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Coloque estes filmes na ordem de lançamento",
+      "explicacao": "1994, 2001, 2013 e 2016.",
+      "fonte": "IMDb (datas de lançamento)",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "O Rei Leão",
+        "Shrek",
+        "Frozen",
+        "Moana"
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Mickey Mouse foi criado por Walt Disney.",
+      "explicacao": "Criado com Ub Iwerks, apareceu em \"O Vapor Willie\", em 1928.",
+      "fonte": "The Walt Disney Company: história do Mickey",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do cachorro do Charlie Brown?",
+      "fonte": "Charles M. Schulz, tirinhas \"Peanuts\"",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Snoopy",
+          "certa": true
+        },
+        {
+          "texto": "Pluto",
+          "certa": false
+        },
+        {
+          "texto": "Scooby-Doo",
+          "certa": false
+        },
+        {
+          "texto": "Bidu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o cachorro verde e peludo do Cebolinha?",
+      "fonte": "Mauricio de Sousa Produções",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Floquinho",
+          "certa": true
+        },
+        {
+          "texto": "Bidu",
+          "certa": false
+        },
+        {
+          "texto": "Pluto",
+          "certa": false
+        },
+        {
+          "texto": "Snoopy",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Os Incríveis\", qual é o poder do Flecha?",
+      "fonte": "Pixar: Os Incríveis (2004)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Supervelocidade",
+          "certa": true
+        },
+        {
+          "texto": "Invisibilidade",
+          "certa": false
+        },
+        {
+          "texto": "Superforça",
+          "certa": false
+        },
+        {
+          "texto": "Voar",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do robozinho que limpa a Terra num filme da Pixar?",
+      "fonte": "Pixar: WALL-E (2008)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "WALL-E",
+          "certa": true
+        },
+        {
+          "texto": "EVA",
+          "certa": false
+        },
+        {
+          "texto": "R2-D2",
+          "certa": false
+        },
+        {
+          "texto": "Baymax",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Star Wars\", quem é o pai de Luke Skywalker?",
+      "fonte": "Lucasfilm: Star Wars",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Darth Vader",
+          "certa": true
+        },
+        {
+          "texto": "Obi-Wan Kenobi",
+          "certa": false
+        },
+        {
+          "texto": "Yoda",
+          "certa": false
+        },
+        {
+          "texto": "Han Solo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome do dinossauro roxo de um famoso programa infantil?",
+      "fonte": "Wikipédia: Barney e Seus Amigos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Barney",
+          "certa": true
+        },
+        {
+          "texto": "Rex",
+          "certa": false
+        },
+        {
+          "texto": "Dino",
+          "certa": false
+        },
+        {
+          "texto": "Yoshi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que espécie é o Blu, da animação \"Rio\" (2011)?",
+      "fonte": "Blue Sky Studios: Rio (2011)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ararinha-azul",
+          "certa": true
+        },
+        {
+          "texto": "Arara-vermelha",
+          "certa": false
+        },
+        {
+          "texto": "Papagaio",
+          "certa": false
+        },
+        {
+          "texto": "Tucano",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro dirigiu a animação \"Rio\" (2011)?",
+      "fonte": "IMDb: Rio (2011)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Carlos Saldanha",
+          "certa": true
+        },
+        {
+          "texto": "Fernando Meirelles",
+          "certa": false
+        },
+        {
+          "texto": "Walter Salles",
+          "certa": false
+        },
+        {
+          "texto": "José Padilha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Em que ano foi lançado o primeiro \"Toy Story\"?",
+      "fonte": "IMDb: Toy Story (1995)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1985,
+      "max": 2005,
+      "certo": 1995,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o ratinho cozinheiro de \"Ratatouille\"?",
+      "fonte": "Pixar: Ratatouille (2007)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Remy",
+          "certa": true
+        },
+        {
+          "texto": "Linguini",
+          "certa": false
+        },
+        {
+          "texto": "Émile",
+          "certa": false
+        },
+        {
+          "texto": "Gusteau",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Aladdin\", como se chama o macaquinho do herói?",
+      "fonte": "Disney: Aladdin (1992)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Abu",
+          "certa": true
+        },
+        {
+          "texto": "Iago",
+          "certa": false
+        },
+        {
+          "texto": "Rajah",
+          "certa": false
+        },
+        {
+          "texto": "Pascal",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual princesa tem cabelos enormes e vive presa numa torre?",
+      "fonte": "Disney: Enrolados (2010)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rapunzel",
+          "certa": true
+        },
+        {
+          "texto": "Bela",
+          "certa": false
+        },
+        {
+          "texto": "Ariel",
+          "certa": false
+        },
+        {
+          "texto": "Aurora",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a fadinha do Peter Pan?",
+      "fonte": "Disney: Peter Pan (1953)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sininho",
+          "certa": true
+        },
+        {
+          "texto": "Fada Madrinha",
+          "certa": false
+        },
+        {
+          "texto": "Fauna",
+          "certa": false
+        },
+        {
+          "texto": "Flora",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Monstros S.A.\", como se chama o monstro grande, azul e peludo?",
+      "fonte": "Pixar: Monstros S.A. (2001)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sulley",
+          "certa": true
+        },
+        {
+          "texto": "Mike",
+          "certa": false
+        },
+        {
+          "texto": "Randall",
+          "certa": false
+        },
+        {
+          "texto": "Boo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o vilão de \"Vingadores: Guerra Infinita\"?",
+      "fonte": "Marvel Studios: Vingadores: Guerra Infinita (2018)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Thanos",
+          "certa": true
+        },
+        {
+          "texto": "Loki",
+          "certa": false
+        },
+        {
+          "texto": "Ultron",
+          "certa": false
+        },
+        {
+          "texto": "Coringa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Encanto\" (2021), qual é o sobrenome da família?",
+      "fonte": "Disney: Encanto (2021)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Madrigal",
+          "certa": true
+        },
+        {
+          "texto": "Rivera",
+          "certa": false
+        },
+        {
+          "texto": "García",
+          "certa": false
+        },
+        {
+          "texto": "Montoya",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Madagascar\", como se chama o leão?",
+      "fonte": "DreamWorks: Madagascar (2005)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Alex",
+          "certa": true
+        },
+        {
+          "texto": "Marty",
+          "certa": false
+        },
+        {
+          "texto": "Melman",
+          "certa": false
+        },
+        {
+          "texto": "Julien",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 70
+}

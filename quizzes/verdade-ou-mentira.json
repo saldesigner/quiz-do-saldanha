@@ -1,0 +1,439 @@
+{
+  "titulo": "Verdade ou mentira?",
+  "descricao": "Curiosidades que parecem inventadas, e mitos que todo mundo acredita.",
+  "emoji": "🤔",
+  "perguntas": [
+    {
+      "tipo": "vf",
+      "texto": "A Muralha da China pode ser vista da Lua a olho nu.",
+      "explicacao": "É comprida, mas estreita demais para ser vista de tão longe.",
+      "fonte": "NASA: a Muralha da China vista do espaço",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os flamingos são cor-de-rosa por causa do que comem.",
+      "explicacao": "Os pigmentos de algas e camarõezinhos tingem as penas.",
+      "fonte": "National Geographic: flamingos",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Vênus demora mais para girar em torno de si mesmo do que para dar uma volta no Sol.",
+      "explicacao": "Uma volta em torno de si leva 243 dias terrestres; a volta no Sol, 225.",
+      "fonte": "NASA: Vênus",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O peixinho-dourado só tem 3 segundos de memória.",
+      "explicacao": "Experimentos mostram que eles lembram de coisas por meses.",
+      "fonte": "Encyclopaedia Britannica: goldfish",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A banana é levemente radioativa.",
+      "explicacao": "Por causa do potássio. Seria preciso comer milhões para fazer mal.",
+      "fonte": "Encyclopaedia Britannica: radioactivity",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Um raio nunca cai duas vezes no mesmo lugar.",
+      "explicacao": "Prédios altos levam vários raios por ano.",
+      "fonte": "NOAA: mitos sobre raios",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O mel pode durar milhares de anos sem estragar.",
+      "fonte": "Smithsonian Magazine: por que o mel não estraga",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O avestruz enterra a cabeça na areia quando tem medo.",
+      "explicacao": "Ele abaixa a cabeça para cuidar dos ovos no ninho, que fica no chão.",
+      "fonte": "National Geographic: avestruz",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A girafa tem o mesmo número de vértebras no pescoço que a gente.",
+      "explicacao": "São 7, só que bem maiores.",
+      "fonte": "National Geographic: girafa",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O camelo guarda água nas corcovas.",
+      "explicacao": "As corcovas guardam gordura, que vira energia.",
+      "fonte": "National Geographic: camelo",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Torre Eiffel fica um pouco mais alta no verão.",
+      "explicacao": "O ferro dilata com o calor e ela cresce alguns centímetros.",
+      "fonte": "Site oficial da Torre Eiffel",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Brasil é o maior país da América do Sul.",
+      "fonte": "IBGE: Brasil em síntese",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O polvo tem sangue azul.",
+      "explicacao": "O sangue dele usa cobre, e não ferro, para levar oxigênio.",
+      "fonte": "National Geographic: polvos",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Nós usamos só 10% do cérebro.",
+      "explicacao": "Exames mostram atividade em praticamente todo o cérebro.",
+      "fonte": "Scientific American: o mito dos 10% do cérebro",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os morcegos são cegos.",
+      "explicacao": "Eles enxergam, e muitos também se guiam pelo eco dos sons.",
+      "fonte": "Encyclopaedia Britannica: bat",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A água do mar é salgada principalmente por causa do cloreto de sódio, o sal de cozinha.",
+      "fonte": "NOAA: por que o oceano é salgado?",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os cachorros só enxergam em preto e branco.",
+      "explicacao": "Eles veem cores, principalmente azul e amarelo.",
+      "fonte": "American Kennel Club: como os cães enxergam",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Monte Everest cresce alguns milímetros por ano.",
+      "explicacao": "É o efeito do choque entre as placas da Índia e da Ásia.",
+      "fonte": "National Geographic: Everest",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Um raio é mais quente que a superfície do Sol.",
+      "explicacao": "Um raio chega a uns 30 mil graus; a superfície do Sol tem uns 5.500.",
+      "fonte": "NOAA: segurança contra raios",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Na natureza, a cenoura é o alimento principal dos coelhos.",
+      "explicacao": "Coelhos comem principalmente capim e folhas.",
+      "fonte": "Encyclopaedia Britannica: rabbit",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os elefantes conseguem pular.",
+      "fonte": "National Geographic: elefantes",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Sol é uma estrela de tamanho médio.",
+      "fonte": "NASA: o Sol",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "As unhas e o cabelo continuam crescendo depois que a pessoa morre.",
+      "explicacao": "A pele seca e se retrai, o que dá a impressão de crescimento.",
+      "fonte": "Scientific American: mitos sobre o corpo",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Terra é perfeitamente redonda.",
+      "explicacao": "Ela é um pouco achatada nos polos.",
+      "fonte": "NASA: a forma da Terra",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Brasil já sediou os Jogos Olímpicos.",
+      "fonte": "Comitê Olímpico Internacional: Rio 2016",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O vidro antigo é mais grosso embaixo porque escorre com o tempo.",
+      "explicacao": "As diferenças vêm do modo como o vidro era fabricado.",
+      "fonte": "Scientific American: o vidro escorre?",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O tomate já foi considerado venenoso por muitos europeus.",
+      "fonte": "Smithsonian Magazine: a história do tomate",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os pinguins vivem no Polo Norte.",
+      "explicacao": "Quase todos vivem no hemisfério sul.",
+      "fonte": "National Geographic: pinguins",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "Por baixo dos pelos brancos, o urso-polar tem a pele preta.",
+      "fonte": "Polar Bears International",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "No cavalo-marinho, é o macho que fica \"grávido\".",
+      "explicacao": "A fêmea põe os ovos na bolsa do macho.",
+      "fonte": "National Geographic: cavalo-marinho",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O som viaja mais rápido na água do que no ar.",
+      "explicacao": "Na água ele é mais de quatro vezes mais rápido.",
+      "fonte": "NOAA: o som no oceano",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Lua mostra sempre o mesmo lado para a Terra.",
+      "fonte": "NASA: a Lua",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os seres humanos conviveram com os dinossauros.",
+      "explicacao": "Os grandes dinossauros sumiram há 66 milhões de anos, muito antes de existirem humanos.",
+      "fonte": "Museu Nacional (UFRJ): paleontologia",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os estudos mostram que açúcar deixa as crianças agitadas.",
+      "fonte": "JAMA (1995): revisão sobre açúcar e comportamento infantil",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O ouro puro é tão mole que dá para marcá-lo com os dentes.",
+      "fonte": "Encyclopaedia Britannica: gold",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O coração da baleia-azul é do tamanho de uma bola de futebol.",
+      "explicacao": "Ele pesa perto de 180 quilos.",
+      "fonte": "National Geographic: baleia-azul",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O mel é feito a partir do néctar das flores.",
+      "fonte": "Embrapa: apicultura",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Raios nunca caem no mar.",
+      "fonte": "NOAA: mitos sobre raios",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Antártida é o continente mais seco do mundo.",
+      "explicacao": "Chove ou neva muito pouco por lá.",
+      "fonte": "British Antarctic Survey",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Chiclete engolido fica sete anos no estômago.",
+      "explicacao": "Ele passa pelo corpo em poucos dias.",
+      "fonte": "Scientific American: o mito do chiclete",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Estátua da Liberdade foi um presente da França para os Estados Unidos.",
+      "fonte": "National Park Service: Estátua da Liberdade",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O coração do camarão fica na cabeça.",
+      "explicacao": "Fica no cefalotórax, a parte da frente do corpo.",
+      "fonte": "Encyclopaedia Britannica: shrimp",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O coração de um adulto bate cerca de 100 mil vezes por dia.",
+      "explicacao": "De 60 a 100 batidas por minuto dão de 86 mil a 144 mil por dia.",
+      "fonte": "American Heart Association: frequência cardíaca",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os tubarões existem há mais tempo que as árvores.",
+      "fonte": "Natural History Museum (Londres): tubarões têm mais de 400 milhões de anos",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Todos os peixes-palhaço nascem machos.",
+      "explicacao": "O maior do grupo pode virar fêmea quando a fêmea some.",
+      "fonte": "Encyclopaedia Britannica: clownfish",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Torre de Pisa foi construída torta de propósito.",
+      "fonte": "Opera della Primaziale Pisana: a torre inclinou por causa do solo mole",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Brasil é o maior produtor de café do mundo.",
+      "fonte": "Embrapa Café: o Brasil lidera a produção mundial",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O cabelo cresce cerca de 1 centímetro por mês.",
+      "fonte": "American Academy of Dermatology: crescimento do cabelo",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "O sangue que corre nas veias é azul.",
+      "explicacao": "O sangue é sempre vermelho; as veias só parecem azuis através da pele.",
+      "fonte": "Encyclopaedia Britannica: blood",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "Um dia em Marte dura quase o mesmo que um dia na Terra.",
+      "fonte": "NASA: Mars Facts (cerca de 24 horas e 37 minutos)",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    }
+  ],
+  "ordem": 120
+}

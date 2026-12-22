@@ -1,0 +1,1063 @@
+{
+  "titulo": "Contas rápidas",
+  "descricao": "Cálculo mental contra o relógio.",
+  "emoji": "➗",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 7 × 8?",
+      "fonte": "Tabuada do 7: 7 × 8 = 56",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "56",
+          "certa": true
+        },
+        {
+          "texto": "54",
+          "certa": false
+        },
+        {
+          "texto": "64",
+          "certa": false
+        },
+        {
+          "texto": "48",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 15 + 27?",
+      "fonte": "Soma: 15 + 27 = 42",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "42"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é a metade de 50?",
+      "fonte": "Metade: 50 ÷ 2 = 25",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "25",
+          "certa": true
+        },
+        {
+          "texto": "20",
+          "certa": false
+        },
+        {
+          "texto": "30",
+          "certa": false
+        },
+        {
+          "texto": "15",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 100 − 37?",
+      "fonte": "Subtração: 100 − 37 = 63",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "63",
+          "certa": true
+        },
+        {
+          "texto": "73",
+          "certa": false
+        },
+        {
+          "texto": "67",
+          "certa": false
+        },
+        {
+          "texto": "53",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quanto é 12 × 12?",
+      "fonte": "Multiplicação: 12 × 12 = 144",
+      "tempo": 30,
+      "pontos": 1,
+      "min": 100,
+      "max": 200,
+      "certo": 144,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "vf",
+      "texto": "9 × 9 = 81",
+      "fonte": "Tabuada do 9: 9 × 9 = 81",
+      "tempo": 10,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do menor para o maior",
+      "fonte": "Em decimais: 0,5 < 0,75 < 1,2 < 2",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "0,5",
+        "3/4",
+        "1,2",
+        "2"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos minutos há em 2 horas?",
+      "fonte": "1 hora = 60 minutos; 2 × 60 = 120",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "120",
+          "certa": true
+        },
+        {
+          "texto": "100",
+          "certa": false
+        },
+        {
+          "texto": "60",
+          "certa": false
+        },
+        {
+          "texto": "200",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o próximo número: 2, 4, 8, 16…?",
+      "fonte": "Cada número é o dobro do anterior: 16 × 2 = 32",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "32",
+          "certa": true
+        },
+        {
+          "texto": "24",
+          "certa": false
+        },
+        {
+          "texto": "18",
+          "certa": false
+        },
+        {
+          "texto": "20",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 1000 ÷ 4?",
+      "fonte": "Divisão: 1.000 ÷ 4 = 250",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "250"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes números são pares?",
+      "fonte": "Números pares terminam em 0, 2, 4, 6 ou 8",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "14",
+          "certa": true
+        },
+        {
+          "texto": "28",
+          "certa": true
+        },
+        {
+          "texto": "100",
+          "certa": true
+        },
+        {
+          "texto": "33",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos segundos há em um minuto e meio?",
+      "fonte": "1 minuto = 60 segundos; 60 + 30 = 90",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "90",
+          "certa": true
+        },
+        {
+          "texto": "150",
+          "certa": false
+        },
+        {
+          "texto": "60",
+          "certa": false
+        },
+        {
+          "texto": "100",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 6 × 7?",
+      "fonte": "Tabuada do 6: 6 × 7 = 42",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "42",
+          "certa": true
+        },
+        {
+          "texto": "36",
+          "certa": false
+        },
+        {
+          "texto": "48",
+          "certa": false
+        },
+        {
+          "texto": "40",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 9 × 6?",
+      "fonte": "Tabuada do 9: 9 × 6 = 54",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "54",
+          "certa": true
+        },
+        {
+          "texto": "56",
+          "certa": false
+        },
+        {
+          "texto": "45",
+          "certa": false
+        },
+        {
+          "texto": "63",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 25 + 25?",
+      "fonte": "Soma: 25 + 25 = 50",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "50",
+        "cinquenta"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 81 ÷ 9?",
+      "fonte": "Divisão: 81 ÷ 9 = 9, porque 9 × 9 = 81",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "9",
+          "certa": true
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "11",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é o dobro de 35?",
+      "fonte": "Dobro: 35 × 2 = 70",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "70",
+          "certa": true
+        },
+        {
+          "texto": "60",
+          "certa": false
+        },
+        {
+          "texto": "75",
+          "certa": false
+        },
+        {
+          "texto": "65",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é a metade de 18?",
+      "fonte": "Metade: 18 ÷ 2 = 9",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "9",
+          "certa": true
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 15% de 200?",
+      "fonte": "Porcentagem: 200 × 15 ÷ 100 = 30",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "30",
+          "certa": true
+        },
+        {
+          "texto": "15",
+          "certa": false
+        },
+        {
+          "texto": "20",
+          "certa": false
+        },
+        {
+          "texto": "35",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 10% de 450?",
+      "fonte": "Porcentagem: 10% é dividir por 10, e 450 ÷ 10 = 45",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "45",
+          "certa": true
+        },
+        {
+          "texto": "4,5",
+          "certa": false
+        },
+        {
+          "texto": "40",
+          "certa": false
+        },
+        {
+          "texto": "50",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quanto é 13 × 7?",
+      "fonte": "Multiplicação: 13 × 7 = 70 + 21 = 91",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 50,
+      "max": 150,
+      "certo": 91,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a raiz quadrada de 64?",
+      "fonte": "Raiz quadrada: 8 × 8 = 64",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "8",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "16",
+          "certa": false
+        },
+        {
+          "texto": "32",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 2 elevado a 5?",
+      "fonte": "Potência: 2 × 2 × 2 × 2 × 2 = 32",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "32",
+          "certa": true
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "25",
+          "certa": false
+        },
+        {
+          "texto": "16",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "7 × 8 = 54",
+      "fonte": "Tabuada do 7: 7 × 8 = 56",
+      "tempo": 10,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "vf",
+      "texto": "100 ÷ 4 = 25",
+      "fonte": "Divisão: 4 × 25 = 100",
+      "tempo": 10,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos minutos há em 3 horas e meia?",
+      "fonte": "3 × 60 = 180 minutos, mais 30 = 210",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "210",
+          "certa": true
+        },
+        {
+          "texto": "180",
+          "certa": false
+        },
+        {
+          "texto": "230",
+          "certa": false
+        },
+        {
+          "texto": "200",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos lados têm, somados, um triângulo e um quadrado?",
+      "fonte": "Geometria: 3 lados + 4 lados = 7",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 1.000 − 1?",
+      "fonte": "Subtração: 1.000 − 1 = 999",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "999"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual número continua a sequência 1, 3, 5, 7…?",
+      "fonte": "Números ímpares: soma-se 2 a cada passo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "9",
+          "certa": true
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "11",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual número continua a sequência 1, 1, 2, 3, 5, 8…?",
+      "explicacao": "Cada número é a soma dos dois anteriores.",
+      "fonte": "Sequência de Fibonacci: 5 + 8 = 13",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "13",
+          "certa": true
+        },
+        {
+          "texto": "11",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "16",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Ponha estes números em ordem, do menor para o maior",
+      "fonte": "Reta numérica: negativos vêm antes do zero",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "−5",
+        "0",
+        "1/2",
+        "3"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 3/4 de 100?",
+      "fonte": "Fração: 100 ÷ 4 = 25, e 25 × 3 = 75",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "75",
+          "certa": true
+        },
+        {
+          "texto": "34",
+          "certa": false
+        },
+        {
+          "texto": "50",
+          "certa": false
+        },
+        {
+          "texto": "25",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Uma pizza tem 8 fatias. Você come 2. Que fração sobrou?",
+      "fonte": "Frações: sobraram 6 de 8, e 6/8 = 3/4",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3/4",
+          "certa": true
+        },
+        {
+          "texto": "1/4",
+          "certa": false
+        },
+        {
+          "texto": "1/2",
+          "certa": false
+        },
+        {
+          "texto": "2/3",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos centavos há em R$ 2,50?",
+      "fonte": "Dinheiro: R$ 1 = 100 centavos; 2 × 100 + 50 = 250",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "250",
+          "certa": true
+        },
+        {
+          "texto": "25",
+          "certa": false
+        },
+        {
+          "texto": "2.500",
+          "certa": false
+        },
+        {
+          "texto": "205",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quanto é 144 ÷ 12?",
+      "fonte": "Divisão: 12 × 12 = 144",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 0,
+      "max": 30,
+      "certo": 12,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 11 × 11?",
+      "fonte": "Multiplicação: 11 × 11 = 110 + 11 = 121",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "121",
+          "certa": true
+        },
+        {
+          "texto": "111",
+          "certa": false
+        },
+        {
+          "texto": "122",
+          "certa": false
+        },
+        {
+          "texto": "112",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes números são múltiplos de 3?",
+      "fonte": "Múltiplos de 3: a soma dos algarismos é divisível por 3",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "9",
+          "certa": true
+        },
+        {
+          "texto": "12",
+          "certa": true
+        },
+        {
+          "texto": "27",
+          "certa": true
+        },
+        {
+          "texto": "14",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos segundos tem uma hora?",
+      "fonte": "Tempo: 60 minutos × 60 segundos = 3.600",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3.600",
+          "certa": true
+        },
+        {
+          "texto": "360",
+          "certa": false
+        },
+        {
+          "texto": "6.000",
+          "certa": false
+        },
+        {
+          "texto": "1.200",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o resultado de 2 + 2 × 3?",
+      "explicacao": "A multiplicação vem antes da soma.",
+      "fonte": "Ordem das operações: primeiro 2 × 3 = 6, depois 6 + 2 = 8",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "8",
+          "certa": true
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Todo número par pode ser dividido por 2 sem sobrar resto.",
+      "fonte": "Definição de número par",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos dias a mais tem um ano bissexto em relação a um ano comum?",
+      "fonte": "Calendário: 366 − 365 = 1, o 29 de fevereiro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "0",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior número de dois algarismos?",
+      "fonte": "Sistema decimal: 100 já tem três algarismos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "99",
+          "certa": true
+        },
+        {
+          "texto": "90",
+          "certa": false
+        },
+        {
+          "texto": "100",
+          "certa": false
+        },
+        {
+          "texto": "98",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 8 × 9?",
+      "fonte": "Tabuada do 8: 8 × 9 = 72",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "72",
+          "certa": true
+        },
+        {
+          "texto": "64",
+          "certa": false
+        },
+        {
+          "texto": "81",
+          "certa": false
+        },
+        {
+          "texto": "63",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 45 + 38?",
+      "fonte": "Soma: 45 + 38 = 83",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "83",
+          "certa": true
+        },
+        {
+          "texto": "73",
+          "certa": false
+        },
+        {
+          "texto": "84",
+          "certa": false
+        },
+        {
+          "texto": "93",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 25% de 80?",
+      "fonte": "Porcentagem: 25% é um quarto, e 80 ÷ 4 = 20",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "20",
+          "certa": true
+        },
+        {
+          "texto": "25",
+          "certa": false
+        },
+        {
+          "texto": "40",
+          "certa": false
+        },
+        {
+          "texto": "16",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é um terço de 90?",
+      "fonte": "Fração: 90 ÷ 3 = 30",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "30",
+          "certa": true
+        },
+        {
+          "texto": "45",
+          "certa": false
+        },
+        {
+          "texto": "33",
+          "certa": false
+        },
+        {
+          "texto": "27",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Quanto é 7 × 7?",
+      "fonte": "Tabuada do 7: 7 × 7 = 49",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "49",
+        "quarenta e nove"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o próximo número: 5, 10, 20, 40…?",
+      "fonte": "Cada número é o dobro do anterior: 40 × 2 = 80",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "80",
+          "certa": true
+        },
+        {
+          "texto": "50",
+          "certa": false
+        },
+        {
+          "texto": "60",
+          "certa": false
+        },
+        {
+          "texto": "45",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto é 3 elevado ao cubo?",
+      "fonte": "Potência: 3 × 3 × 3 = 27",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "27",
+          "certa": true
+        },
+        {
+          "texto": "9",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "81",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos milímetros há em um metro?",
+      "fonte": "Sistema Internacional: 1 m = 100 cm = 1.000 mm",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1.000",
+          "certa": true
+        },
+        {
+          "texto": "100",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "10.000",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 130
+}

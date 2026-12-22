@@ -1,0 +1,1114 @@
+{
+  "titulo": "Brasil de ponta a ponta",
+  "descricao": "História, geografia e símbolos do país.",
+  "emoji": "🦜",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do Brasil?",
+      "fonte": "Constituição Federal de 1988, art. 18",
+      "tempo": 15,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Brasília",
+          "certa": true
+        },
+        {
+          "texto": "Rio de Janeiro",
+          "certa": false
+        },
+        {
+          "texto": "São Paulo",
+          "certa": false
+        },
+        {
+          "texto": "Salvador",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos estados tem o Brasil, sem contar o Distrito Federal?",
+      "fonte": "IBGE: Divisão territorial",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 10,
+      "max": 40,
+      "certo": 26,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior bioma do Brasil?",
+      "explicacao": "A Amazônia cobre quase metade do território brasileiro.",
+      "fonte": "IBGE: Biomas do Brasil",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amazônia",
+          "certa": true
+        },
+        {
+          "texto": "Cerrado",
+          "certa": false
+        },
+        {
+          "texto": "Caatinga",
+          "certa": false
+        },
+        {
+          "texto": "Pampa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Brasil faz fronteira com todos os países da América do Sul.",
+      "explicacao": "Só não faz fronteira com o Chile e o Equador.",
+      "fonte": "IBGE: fronteiras do Brasil",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Da mais antiga para a mais recente",
+      "explicacao": "1500, 1822, 1888 e 1889.",
+      "fonte": "Arquivo Nacional",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Chegada de Cabral",
+        "Independência",
+        "Abolição da escravatura",
+        "Proclamação da República"
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Em que cidade fica o Cristo Redentor?",
+      "fonte": "IPHAN: Cristo Redentor",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Rio de Janeiro",
+        "Rio"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior rio do Brasil em volume de água?",
+      "fonte": "Agência Nacional de Águas (ANA)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amazonas",
+          "certa": true
+        },
+        {
+          "texto": "São Francisco",
+          "certa": false
+        },
+        {
+          "texto": "Paraná",
+          "certa": false
+        },
+        {
+          "texto": "Tietê",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual estado é famoso pelo chimarrão e pelo churrasco gaúcho?",
+      "fonte": "Wikipédia: Chimarrão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rio Grande do Sul",
+          "certa": true
+        },
+        {
+          "texto": "Bahia",
+          "certa": false
+        },
+        {
+          "texto": "Pará",
+          "certa": false
+        },
+        {
+          "texto": "Goiás",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ave é símbolo nacional do Brasil desde 2002?",
+      "fonte": "Decreto de 3 de outubro de 2002 (sabiá-laranjeira, ave símbolo)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sabiá-laranjeira",
+          "certa": true
+        },
+        {
+          "texto": "Tucano",
+          "certa": false
+        },
+        {
+          "texto": "Arara-azul",
+          "certa": false
+        },
+        {
+          "texto": "Bem-te-vi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destas cidades são capitais de estado?",
+      "fonte": "IBGE: capitais",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Manaus",
+          "certa": true
+        },
+        {
+          "texto": "Recife",
+          "certa": true
+        },
+        {
+          "texto": "Florianópolis",
+          "certa": true
+        },
+        {
+          "texto": "Campinas",
+          "certa": false
+        },
+        {
+          "texto": "Santos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Em que ano Brasília foi inaugurada?",
+      "fonte": "Arquivo Público do Distrito Federal",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1900,
+      "max": 2000,
+      "certo": 1960,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que cor é o losango da bandeira do Brasil?",
+      "fonte": "Lei nº 5.700/1971 (símbolos nacionais)",
+      "tempo": 15,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amarelo",
+          "certa": true
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Branco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que data se comemora a Independência do Brasil?",
+      "fonte": "Lei nº 662/1949 (feriados nacionais)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7 de setembro",
+          "certa": true
+        },
+        {
+          "texto": "15 de novembro",
+          "certa": false
+        },
+        {
+          "texto": "21 de abril",
+          "certa": false
+        },
+        {
+          "texto": "1º de janeiro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem proclamou a Independência do Brasil?",
+      "fonte": "Arquivo Nacional: Independência do Brasil",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dom Pedro I",
+          "certa": true
+        },
+        {
+          "texto": "Dom Pedro II",
+          "certa": false
+        },
+        {
+          "texto": "Tiradentes",
+          "certa": false
+        },
+        {
+          "texto": "Deodoro da Fonseca",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro presidente do Brasil?",
+      "fonte": "Biblioteca da Presidência da República",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Deodoro da Fonseca",
+          "certa": true
+        },
+        {
+          "texto": "Getúlio Vargas",
+          "certa": false
+        },
+        {
+          "texto": "Floriano Peixoto",
+          "certa": false
+        },
+        {
+          "texto": "Juscelino Kubitschek",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual presidente construiu Brasília?",
+      "fonte": "Biblioteca da Presidência da República",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Juscelino Kubitschek",
+          "certa": true
+        },
+        {
+          "texto": "Getúlio Vargas",
+          "certa": false
+        },
+        {
+          "texto": "Jânio Quadros",
+          "certa": false
+        },
+        {
+          "texto": "João Goulart",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior estado do Brasil em área?",
+      "fonte": "IBGE: área territorial oficial",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amazonas",
+          "certa": true
+        },
+        {
+          "texto": "Pará",
+          "certa": false
+        },
+        {
+          "texto": "Mato Grosso",
+          "certa": false
+        },
+        {
+          "texto": "Minas Gerais",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o menor estado do Brasil em área?",
+      "explicacao": "O Distrito Federal é menor, mas não é um estado.",
+      "fonte": "IBGE: área territorial oficial",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sergipe",
+          "certa": true
+        },
+        {
+          "texto": "Alagoas",
+          "certa": false
+        },
+        {
+          "texto": "Rio de Janeiro",
+          "certa": false
+        },
+        {
+          "texto": "Espírito Santo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a cidade mais populosa do Brasil?",
+      "fonte": "IBGE: Censo 2022",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "São Paulo",
+          "certa": true
+        },
+        {
+          "texto": "Rio de Janeiro",
+          "certa": false
+        },
+        {
+          "texto": "Brasília",
+          "certa": false
+        },
+        {
+          "texto": "Salvador",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi Tiradentes?",
+      "fonte": "Arquivo Nacional: Inconfidência Mineira",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Um líder da Inconfidência Mineira",
+          "certa": true
+        },
+        {
+          "texto": "O primeiro presidente",
+          "certa": false
+        },
+        {
+          "texto": "O descobridor do Brasil",
+          "certa": false
+        },
+        {
+          "texto": "O inventor do avião",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o ponto mais alto do Brasil?",
+      "explicacao": "Fica no Amazonas e tem cerca de 2.995 metros.",
+      "fonte": "IBGE: pontos culminantes",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pico da Neblina",
+          "certa": true
+        },
+        {
+          "texto": "Pico da Bandeira",
+          "certa": false
+        },
+        {
+          "texto": "Pão de Açúcar",
+          "certa": false
+        },
+        {
+          "texto": "Monte Roraima",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "As Cataratas do Iguaçu ficam na divisa entre o Brasil e a Argentina.",
+      "fonte": "UNESCO: Parque Nacional do Iguaçu",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que estado ficam os Lençóis Maranhenses?",
+      "fonte": "ICMBio: Parque Nacional dos Lençóis Maranhenses",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maranhão",
+          "certa": true
+        },
+        {
+          "texto": "Piauí",
+          "certa": false
+        },
+        {
+          "texto": "Ceará",
+          "certa": false
+        },
+        {
+          "texto": "Bahia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cidade foi a primeira capital do Brasil?",
+      "fonte": "IPHAN: Centro Histórico de Salvador",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Salvador",
+          "certa": true
+        },
+        {
+          "texto": "Rio de Janeiro",
+          "certa": false
+        },
+        {
+          "texto": "Recife",
+          "certa": false
+        },
+        {
+          "texto": "São Vicente",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "As capitais do Brasil, da primeira à atual",
+      "explicacao": "Salvador até 1763, Rio de Janeiro até 1960 e Brasília desde então.",
+      "fonte": "Arquivo Nacional",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Salvador",
+        "Rio de Janeiro",
+        "Brasília"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual floresta cobre boa parte do litoral brasileiro?",
+      "fonte": "Ministério do Meio Ambiente: Mata Atlântica",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mata Atlântica",
+          "certa": true
+        },
+        {
+          "texto": "Pantanal",
+          "certa": false
+        },
+        {
+          "texto": "Caatinga",
+          "certa": false
+        },
+        {
+          "texto": "Pampa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em quais estados fica o Pantanal brasileiro?",
+      "fonte": "Embrapa Pantanal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mato Grosso e Mato Grosso do Sul",
+          "certa": true
+        },
+        {
+          "texto": "Goiás e Tocantins",
+          "certa": false
+        },
+        {
+          "texto": "Pará e Amapá",
+          "certa": false
+        },
+        {
+          "texto": "Bahia e Sergipe",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior felino das Américas?",
+      "fonte": "ICMBio: onça-pintada",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Onça-pintada",
+          "certa": true
+        },
+        {
+          "texto": "Jaguatirica",
+          "certa": false
+        },
+        {
+          "texto": "Puma",
+          "certa": false
+        },
+        {
+          "texto": "Lince",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantas estrelas há na bandeira do Brasil?",
+      "explicacao": "Uma para cada estado e uma para o Distrito Federal.",
+      "fonte": "Lei nº 5.700/1971 (símbolos nacionais)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1,
+      "max": 40,
+      "certo": 27,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o lema escrito na bandeira do Brasil?",
+      "fonte": "Lei nº 5.700/1971 (símbolos nacionais)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Ordem e Progresso"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs a música do Hino Nacional Brasileiro?",
+      "explicacao": "A letra é de Joaquim Osório Duque-Estrada.",
+      "fonte": "Lei nº 5.700/1971 (símbolos nacionais)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Francisco Manuel da Silva",
+          "certa": true
+        },
+        {
+          "texto": "Carlos Gomes",
+          "certa": false
+        },
+        {
+          "texto": "Villa-Lobos",
+          "certa": false
+        },
+        {
+          "texto": "Osório Duque-Estrada",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano foi abolida a escravidão no Brasil?",
+      "fonte": "Lei Áurea (Lei nº 3.353, de 13 de maio de 1888)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1888",
+          "certa": true
+        },
+        {
+          "texto": "1822",
+          "certa": false
+        },
+        {
+          "texto": "1889",
+          "certa": false
+        },
+        {
+          "texto": "1850",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem assinou a Lei Áurea?",
+      "fonte": "Arquivo Nacional: Lei Áurea",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Princesa Isabel",
+          "certa": true
+        },
+        {
+          "texto": "Dom Pedro I",
+          "certa": false
+        },
+        {
+          "texto": "Dom João VI",
+          "certa": false
+        },
+        {
+          "texto": "Deodoro da Fonseca",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O Brasil é o país com mais falantes de português no mundo.",
+      "fonte": "Comunidade dos Países de Língua Portuguesa (CPLP)",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes estados NÃO fica na região Nordeste?",
+      "explicacao": "O Espírito Santo fica no Sudeste.",
+      "fonte": "IBGE: divisão regional",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Espírito Santo",
+          "certa": true
+        },
+        {
+          "texto": "Piauí",
+          "certa": false
+        },
+        {
+          "texto": "Alagoas",
+          "certa": false
+        },
+        {
+          "texto": "Paraíba",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas regiões tem o Brasil, segundo o IBGE?",
+      "explicacao": "Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+      "fonte": "IBGE: divisão regional",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes estados ficam na região Sul?",
+      "fonte": "IBGE: divisão regional",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Paraná",
+          "certa": true
+        },
+        {
+          "texto": "Santa Catarina",
+          "certa": true
+        },
+        {
+          "texto": "Rio Grande do Sul",
+          "certa": true
+        },
+        {
+          "texto": "São Paulo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual rio é chamado de \"Velho Chico\"?",
+      "fonte": "Agência Nacional de Águas: Rio São Francisco",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "São Francisco",
+          "certa": true
+        },
+        {
+          "texto": "Tietê",
+          "certa": false
+        },
+        {
+          "texto": "Paraná",
+          "certa": false
+        },
+        {
+          "texto": "Negro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O encontro das águas dos rios Negro e Solimões acontece perto de qual cidade?",
+      "fonte": "IPHAN: Encontro das Águas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Manaus",
+          "certa": true
+        },
+        {
+          "texto": "Belém",
+          "certa": false
+        },
+        {
+          "texto": "Porto Velho",
+          "certa": false
+        },
+        {
+          "texto": "Santarém",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual festa popular é famosa em Parintins, no Amazonas?",
+      "fonte": "IPHAN: Complexo Cultural do Boi Bumbá de Parintins",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Festival do Boi-Bumbá",
+          "certa": true
+        },
+        {
+          "texto": "Círio de Nazaré",
+          "certa": false
+        },
+        {
+          "texto": "Oktoberfest",
+          "certa": false
+        },
+        {
+          "texto": "Festa do Peão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade acontece o Círio de Nazaré?",
+      "fonte": "IPHAN: Círio de Nossa Senhora de Nazaré",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Belém",
+          "certa": true
+        },
+        {
+          "texto": "Manaus",
+          "certa": false
+        },
+        {
+          "texto": "São Luís",
+          "certa": false
+        },
+        {
+          "texto": "Fortaleza",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade fica o Pelourinho, centro histórico famoso?",
+      "fonte": "UNESCO: Centro Histórico de Salvador da Bahia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Salvador",
+          "certa": true
+        },
+        {
+          "texto": "Ouro Preto",
+          "certa": false
+        },
+        {
+          "texto": "Olinda",
+          "certa": false
+        },
+        {
+          "texto": "Paraty",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual estado brasileiro foi criado pela Constituição de 1988?",
+      "fonte": "Constituição Federal de 1988, Ato das Disposições Transitórias, artigo 13",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tocantins",
+          "certa": true
+        },
+        {
+          "texto": "Mato Grosso do Sul",
+          "certa": false
+        },
+        {
+          "texto": "Rondônia",
+          "certa": false
+        },
+        {
+          "texto": "Acre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a capital do Acre?",
+      "fonte": "IBGE: Cidades e Estados",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rio Branco",
+          "certa": true
+        },
+        {
+          "texto": "Porto Velho",
+          "certa": false
+        },
+        {
+          "texto": "Boa Vista",
+          "certa": false
+        },
+        {
+          "texto": "Macapá",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o estado mais populoso do Brasil?",
+      "fonte": "IBGE: Censo Demográfico 2022",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "São Paulo",
+          "certa": true
+        },
+        {
+          "texto": "Minas Gerais",
+          "certa": false
+        },
+        {
+          "texto": "Rio de Janeiro",
+          "certa": false
+        },
+        {
+          "texto": "Bahia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que estado fica o arquipélago de Fernando de Noronha?",
+      "fonte": "ICMBio: Parque Nacional Marinho de Fernando de Noronha",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pernambuco",
+          "certa": true
+        },
+        {
+          "texto": "Rio Grande do Norte",
+          "certa": false
+        },
+        {
+          "texto": "Bahia",
+          "certa": false
+        },
+        {
+          "texto": "Ceará",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que estado fica Bonito, famoso pelos rios de água cristalina?",
+      "fonte": "IBGE: Cidades, Bonito (MS)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mato Grosso do Sul",
+          "certa": true
+        },
+        {
+          "texto": "Goiás",
+          "certa": false
+        },
+        {
+          "texto": "Mato Grosso",
+          "certa": false
+        },
+        {
+          "texto": "Tocantins",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Desde que ano o real é a moeda do Brasil?",
+      "fonte": "Banco Central do Brasil: Plano Real",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1994",
+          "certa": true
+        },
+        {
+          "texto": "1986",
+          "certa": false
+        },
+        {
+          "texto": "1990",
+          "certa": false
+        },
+        {
+          "texto": "2000",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que estado fica a Chapada Diamantina?",
+      "fonte": "ICMBio: Parque Nacional da Chapada Diamantina",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bahia",
+          "certa": true
+        },
+        {
+          "texto": "Minas Gerais",
+          "certa": false
+        },
+        {
+          "texto": "Goiás",
+          "certa": false
+        },
+        {
+          "texto": "Piauí",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Algumas cidades do Sul do Brasil podem ter neve no inverno.",
+      "fonte": "Inmet: registros de neve na Serra Catarinense e na Serra Gaúcha",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    }
+  ],
+  "ordem": 20
+}

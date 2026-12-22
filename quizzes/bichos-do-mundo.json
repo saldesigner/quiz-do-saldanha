@@ -1,0 +1,1091 @@
+{
+  "titulo": "Bichos do mundo",
+  "descricao": "Da capivara à baleia-azul.",
+  "emoji": "🐾",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior animal do mundo?",
+      "fonte": "National Geographic: baleia-azul",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Baleia-azul",
+          "certa": true
+        },
+        {
+          "texto": "Elefante-africano",
+          "certa": false
+        },
+        {
+          "texto": "Tubarão-baleia",
+          "certa": false
+        },
+        {
+          "texto": "Girafa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O polvo tem três corações.",
+      "fonte": "Encyclopaedia Britannica: octopus",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes animais é um marsupial?",
+      "explicacao": "Marsupiais carregam os filhotes numa bolsa na barriga.",
+      "fonte": "Encyclopaedia Britannica: marsupial",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Canguru",
+          "certa": true
+        },
+        {
+          "texto": "Panda",
+          "certa": false
+        },
+        {
+          "texto": "Lhama",
+          "certa": false
+        },
+        {
+          "texto": "Tatu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Que animal é chamado de \"rei da selva\"?",
+      "fonte": "National Geographic: leão",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "leão",
+        "leao"
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantas patas tem uma aranha?",
+      "fonte": "Encyclopaedia Britannica: spider",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 2,
+      "max": 12,
+      "certo": 8,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "vf",
+      "texto": "Morcegos são aves.",
+      "explicacao": "Morcegos são mamíferos: os únicos que voam de verdade.",
+      "fonte": "Encyclopaedia Britannica: bat",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o animal terrestre mais rápido?",
+      "fonte": "National Geographic: guepardo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Guepardo",
+          "certa": true
+        },
+        {
+          "texto": "Leão",
+          "certa": false
+        },
+        {
+          "texto": "Cavalo",
+          "certa": false
+        },
+        {
+          "texto": "Avestruz",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais leve para o mais pesado",
+      "fonte": "National Geographic",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Beija-flor",
+        "Galinha",
+        "Labrador",
+        "Hipopótamo"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o filhote do cavalo?",
+      "fonte": "Dicionário Michaelis: potro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Potro",
+          "certa": true
+        },
+        {
+          "texto": "Bezerro",
+          "certa": false
+        },
+        {
+          "texto": "Cabrito",
+          "certa": false
+        },
+        {
+          "texto": "Leitão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes passam a vida inteira dentro da água?",
+      "fonte": "National Geographic",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Peixe-palhaço",
+          "certa": true
+        },
+        {
+          "texto": "Cavalo-marinho",
+          "certa": true
+        },
+        {
+          "texto": "Sapo",
+          "certa": false
+        },
+        {
+          "texto": "Pinguim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior roedor do mundo?",
+      "fonte": "ICMBio: capivara",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Capivara",
+          "certa": true
+        },
+        {
+          "texto": "Castor",
+          "certa": false
+        },
+        {
+          "texto": "Rato",
+          "certa": false
+        },
+        {
+          "texto": "Porco-espinho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a maior ave do mundo?",
+      "explicacao": "Ela não voa, mas corre a mais de 60 km/h.",
+      "fonte": "National Geographic: avestruz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Avestruz",
+          "certa": true
+        },
+        {
+          "texto": "Ema",
+          "certa": false
+        },
+        {
+          "texto": "Pinguim-imperador",
+          "certa": false
+        },
+        {
+          "texto": "Pavão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual animal tem o pescoço mais comprido?",
+      "fonte": "National Geographic: girafa",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Girafa",
+          "certa": true
+        },
+        {
+          "texto": "Avestruz",
+          "certa": false
+        },
+        {
+          "texto": "Camelo",
+          "certa": false
+        },
+        {
+          "texto": "Lhama",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas patas tem um inseto?",
+      "fonte": "Encyclopaedia Britannica: insect",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A aranha é um inseto.",
+      "explicacao": "Aranhas são aracnídeos e têm 8 patas; insetos têm 6.",
+      "fonte": "Encyclopaedia Britannica: arachnid",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o filhote da vaca?",
+      "fonte": "Dicionário Michaelis: bezerro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bezerro",
+          "certa": true
+        },
+        {
+          "texto": "Potro",
+          "certa": false
+        },
+        {
+          "texto": "Leitão",
+          "certa": false
+        },
+        {
+          "texto": "Cordeiro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes animais é um anfíbio?",
+      "explicacao": "Jacaré, cobra e tartaruga são répteis.",
+      "fonte": "Encyclopaedia Britannica: amphibian",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sapo",
+          "certa": true
+        },
+        {
+          "texto": "Jacaré",
+          "certa": false
+        },
+        {
+          "texto": "Cobra",
+          "certa": false
+        },
+        {
+          "texto": "Tartaruga",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal brasileiro passa o dia pendurado nas árvores e se move bem devagar?",
+      "fonte": "ICMBio: preguiça",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bicho-preguiça",
+          "certa": true
+        },
+        {
+          "texto": "Tamanduá",
+          "certa": false
+        },
+        {
+          "texto": "Tatu",
+          "certa": false
+        },
+        {
+          "texto": "Quati",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior peixe do mundo?",
+      "explicacao": "Apesar do tamanho, ele se alimenta de plâncton.",
+      "fonte": "National Geographic: tubarão-baleia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tubarão-baleia",
+          "certa": true
+        },
+        {
+          "texto": "Tubarão-branco",
+          "certa": false
+        },
+        {
+          "texto": "Pirarucu",
+          "certa": false
+        },
+        {
+          "texto": "Peixe-espada",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual peixe gigante de água doce vive na Amazônia?",
+      "fonte": "Embrapa: pirarucu",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pirarucu",
+          "certa": true
+        },
+        {
+          "texto": "Salmão",
+          "certa": false
+        },
+        {
+          "texto": "Bacalhau",
+          "certa": false
+        },
+        {
+          "texto": "Atum",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os golfinhos respiram com pulmões.",
+      "explicacao": "Eles são mamíferos e sobem à superfície para respirar.",
+      "fonte": "National Geographic: golfinhos",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que o panda-gigante come quase o tempo todo?",
+      "fonte": "WWF: panda-gigante",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bambu",
+          "certa": true
+        },
+        {
+          "texto": "Peixe",
+          "certa": false
+        },
+        {
+          "texto": "Frutas",
+          "certa": false
+        },
+        {
+          "texto": "Insetos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual animal é famoso por mudar de cor?",
+      "fonte": "National Geographic: camaleão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Camaleão",
+          "certa": true
+        },
+        {
+          "texto": "Iguana",
+          "certa": false
+        },
+        {
+          "texto": "Lagartixa",
+          "certa": false
+        },
+        {
+          "texto": "Sapo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos braços tem um polvo?",
+      "fonte": "Encyclopaedia Britannica: octopus",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "8",
+          "certa": true
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes mamíferos bota ovos?",
+      "fonte": "Encyclopaedia Britannica: platypus",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ornitorrinco",
+          "certa": true
+        },
+        {
+          "texto": "Morcego",
+          "certa": false
+        },
+        {
+          "texto": "Canguru",
+          "certa": false
+        },
+        {
+          "texto": "Golfinho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a casa das abelhas?",
+      "fonte": "Embrapa: apicultura",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Colmeia",
+          "certa": true
+        },
+        {
+          "texto": "Ninho",
+          "certa": false
+        },
+        {
+          "texto": "Toca",
+          "certa": false
+        },
+        {
+          "texto": "Formigueiro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ave brasileira tem um bico enorme e colorido?",
+      "fonte": "ICMBio: tucano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tucano",
+          "certa": true
+        },
+        {
+          "texto": "Sabiá",
+          "certa": false
+        },
+        {
+          "texto": "Beija-flor",
+          "certa": false
+        },
+        {
+          "texto": "Bem-te-vi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o único mamífero capaz de voar de verdade?",
+      "explicacao": "O esquilo-voador apenas plana.",
+      "fonte": "Encyclopaedia Britannica: bat",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Morcego",
+          "certa": true
+        },
+        {
+          "texto": "Esquilo-voador",
+          "certa": false
+        },
+        {
+          "texto": "Coruja",
+          "certa": false
+        },
+        {
+          "texto": "Pinguim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais rápido para o mais lento",
+      "explicacao": "O guepardo passa dos 100 km/h; a tartaruga terrestre anda menos de 1 km/h.",
+      "fonte": "National Geographic",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Guepardo",
+        "Cavalo",
+        "Ser humano",
+        "Tartaruga"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal aparece na expressão \"lágrimas de ...\" para falar de choro falso?",
+      "fonte": "Dicionário Michaelis: lágrimas de crocodilo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Crocodilo",
+          "certa": true
+        },
+        {
+          "texto": "Elefante",
+          "certa": false
+        },
+        {
+          "texto": "Gato",
+          "certa": false
+        },
+        {
+          "texto": "Peixe",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que o camaleão usa para pegar insetos?",
+      "fonte": "National Geographic: camaleão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "A língua",
+          "certa": true
+        },
+        {
+          "texto": "As patas",
+          "certa": false
+        },
+        {
+          "texto": "O rabo",
+          "certa": false
+        },
+        {
+          "texto": "Os chifres",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantas patas tem um caranguejo, contando as duas com pinças?",
+      "fonte": "Encyclopaedia Britannica: crab",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 2,
+      "max": 14,
+      "certo": 10,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "vf",
+      "texto": "O tubarão é um mamífero.",
+      "explicacao": "Tubarões são peixes.",
+      "fonte": "Encyclopaedia Britannica: shark",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes animais é herbívoro?",
+      "fonte": "ICMBio: capivara",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Capivara",
+          "certa": true
+        },
+        {
+          "texto": "Onça",
+          "certa": false
+        },
+        {
+          "texto": "Gavião",
+          "certa": false
+        },
+        {
+          "texto": "Jacaré",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual animal aparece na cédula de R$ 200?",
+      "fonte": "Banco Central do Brasil: cédula de R$ 200",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Lobo-guará",
+          "certa": true
+        },
+        {
+          "texto": "Onça-pintada",
+          "certa": false
+        },
+        {
+          "texto": "Arara",
+          "certa": false
+        },
+        {
+          "texto": "Garoupa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes animais aparecem nas cédulas do real?",
+      "explicacao": "Onça na de R$ 50, mico na de R$ 20 e tartaruga na de R$ 2.",
+      "fonte": "Banco Central do Brasil: cédulas do real",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Onça-pintada",
+          "certa": true
+        },
+        {
+          "texto": "Mico-leão-dourado",
+          "certa": true
+        },
+        {
+          "texto": "Tartaruga-marinha",
+          "certa": true
+        },
+        {
+          "texto": "Tucano",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual animal aparece na cédula de R$ 100?",
+      "fonte": "Banco Central do Brasil: cédulas do real",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Garoupa",
+          "certa": true
+        },
+        {
+          "texto": "Arara",
+          "certa": false
+        },
+        {
+          "texto": "Onça-pintada",
+          "certa": false
+        },
+        {
+          "texto": "Garça",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior réptil do mundo?",
+      "fonte": "National Geographic: crocodilo-de-água-salgada",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Crocodilo-de-água-salgada",
+          "certa": true
+        },
+        {
+          "texto": "Jacaré-açu",
+          "certa": false
+        },
+        {
+          "texto": "Sucuri",
+          "certa": false
+        },
+        {
+          "texto": "Dragão-de-komodo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que cobra brasileira está entre as maiores do mundo?",
+      "fonte": "ICMBio: sucuri",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sucuri",
+          "certa": true
+        },
+        {
+          "texto": "Coral",
+          "certa": false
+        },
+        {
+          "texto": "Jararaca",
+          "certa": false
+        },
+        {
+          "texto": "Cascavel",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O beija-flor consegue voar para trás.",
+      "fonte": "Encyclopaedia Britannica: hummingbird",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos compartimentos tem o estômago da vaca?",
+      "explicacao": "Rúmen, retículo, omaso e abomaso.",
+      "fonte": "Embrapa: digestão dos ruminantes",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "4",
+          "certa": true
+        },
+        {
+          "texto": "1",
+          "certa": false
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o filhote da ovelha?",
+      "fonte": "Dicionário Houaiss: cordeiro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cordeiro",
+          "certa": true
+        },
+        {
+          "texto": "Cabrito",
+          "certa": false
+        },
+        {
+          "texto": "Leitão",
+          "certa": false
+        },
+        {
+          "texto": "Potro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual animal da savana africana tem listras pretas e brancas?",
+      "fonte": "National Geographic: Zebras",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Zebra",
+          "certa": true
+        },
+        {
+          "texto": "Girafa",
+          "certa": false
+        },
+        {
+          "texto": "Hiena",
+          "certa": false
+        },
+        {
+          "texto": "Gnu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que o coala se alimenta quase só?",
+      "fonte": "Australian Koala Foundation",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Folhas de eucalipto",
+          "certa": true
+        },
+        {
+          "texto": "Bambu",
+          "certa": false
+        },
+        {
+          "texto": "Insetos",
+          "certa": false
+        },
+        {
+          "texto": "Frutas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior felino do mundo?",
+      "fonte": "WWF: Tiger",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tigre",
+          "certa": true
+        },
+        {
+          "texto": "Leão",
+          "certa": false
+        },
+        {
+          "texto": "Onça-pintada",
+          "certa": false
+        },
+        {
+          "texto": "Leopardo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ave não voa, nada muito bem e vive na Antártida?",
+      "fonte": "British Antarctic Survey: Emperor penguin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pinguim-imperador",
+          "certa": true
+        },
+        {
+          "texto": "Albatroz",
+          "certa": false
+        },
+        {
+          "texto": "Gaivota",
+          "certa": false
+        },
+        {
+          "texto": "Avestruz",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A baleia é um peixe.",
+      "explicacao": "A baleia é um mamífero: respira com pulmões e amamenta os filhotes.",
+      "fonte": "National Geographic: Whales",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a transformação da lagarta em borboleta?",
+      "fonte": "Encyclopaedia Britannica: metamorphosis",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Metamorfose",
+          "certa": true
+        },
+        {
+          "texto": "Fotossíntese",
+          "certa": false
+        },
+        {
+          "texto": "Hibernação",
+          "certa": false
+        },
+        {
+          "texto": "Migração",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos olhos tem uma abelha?",
+      "explicacao": "São dois olhos grandes, compostos, e três pequenos no alto da cabeça.",
+      "fonte": "Encyclopaedia Britannica: bee",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que animal produz o fio usado para fazer a seda?",
+      "fonte": "Encyclopaedia Britannica: silkworm",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bicho-da-seda",
+          "certa": true
+        },
+        {
+          "texto": "Aranha",
+          "certa": false
+        },
+        {
+          "texto": "Abelha",
+          "certa": false
+        },
+        {
+          "texto": "Bicho-preguiça",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 50
+}

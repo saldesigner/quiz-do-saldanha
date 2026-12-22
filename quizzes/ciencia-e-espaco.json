@@ -1,0 +1,1096 @@
+{
+  "titulo": "Ciência e espaço",
+  "descricao": "Planetas, corpo humano e experiências.",
+  "emoji": "🚀",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Qual planeta é conhecido como Planeta Vermelho?",
+      "fonte": "NASA: Marte",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Marte",
+          "certa": true
+        },
+        {
+          "texto": "Vênus",
+          "certa": false
+        },
+        {
+          "texto": "Júpiter",
+          "certa": false
+        },
+        {
+          "texto": "Mercúrio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual gás as plantas tiram do ar para fazer fotossíntese?",
+      "fonte": "Encyclopaedia Britannica: photosynthesis",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gás carbônico",
+          "certa": true
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Hélio",
+          "certa": false
+        },
+        {
+          "texto": "Nitrogênio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Lua tem luz própria.",
+      "explicacao": "A Lua só reflete a luz do Sol.",
+      "fonte": "NASA: a Lua",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é a fórmula química da água?",
+      "fonte": "Tabela periódica (IUPAC)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "H2O"
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos planetas tem o Sistema Solar?",
+      "explicacao": "Plutão foi reclassificado como planeta-anão em 2006.",
+      "fonte": "União Astronômica Internacional (2006)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1,
+      "max": 15,
+      "certo": 8,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais perto para o mais longe do Sol",
+      "fonte": "NASA: planetas",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Mercúrio",
+        "Vênus",
+        "Terra",
+        "Marte"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro ser humano a pisar na Lua?",
+      "explicacao": "Foi em 1969, na missão Apollo 11.",
+      "fonte": "NASA: Apollo 11",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Neil Armstrong",
+          "certa": true
+        },
+        {
+          "texto": "Buzz Aldrin",
+          "certa": false
+        },
+        {
+          "texto": "Yuri Gagarin",
+          "certa": false
+        },
+        {
+          "texto": "Marcos Pontes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O som viaja mais rápido que a luz.",
+      "explicacao": "Por isso vemos o relâmpago antes de ouvir o trovão.",
+      "fonte": "Encyclopaedia Britannica: speed of light",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o osso mais longo do corpo humano?",
+      "fonte": "Encyclopaedia Britannica: femur",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Fêmur",
+          "certa": true
+        },
+        {
+          "texto": "Tíbia",
+          "certa": false
+        },
+        {
+          "texto": "Úmero",
+          "certa": false
+        },
+        {
+          "texto": "Costela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são estados físicos da água?",
+      "fonte": "Encyclopaedia Britannica: states of matter",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sólido",
+          "certa": true
+        },
+        {
+          "texto": "Líquido",
+          "certa": true
+        },
+        {
+          "texto": "Gasoso",
+          "certa": true
+        },
+        {
+          "texto": "Elástico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos ossos tem o corpo de um adulto?",
+      "fonte": "Encyclopaedia Britannica: human skeleton",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 100,
+      "max": 300,
+      "certo": 206,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a estrela mais próxima da Terra?",
+      "fonte": "NASA: o Sol",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sol",
+          "certa": true
+        },
+        {
+          "texto": "Alfa Centauri",
+          "certa": false
+        },
+        {
+          "texto": "Sirius",
+          "certa": false
+        },
+        {
+          "texto": "Estrela Polar",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o planeta mais próximo do Sol?",
+      "fonte": "NASA: Mercúrio",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mercúrio",
+          "certa": true
+        },
+        {
+          "texto": "Vênus",
+          "certa": false
+        },
+        {
+          "texto": "Terra",
+          "certa": false
+        },
+        {
+          "texto": "Marte",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual planeta tem os anéis mais famosos?",
+      "fonte": "NASA: Saturno",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Saturno",
+          "certa": true
+        },
+        {
+          "texto": "Júpiter",
+          "certa": false
+        },
+        {
+          "texto": "Urano",
+          "certa": false
+        },
+        {
+          "texto": "Netuno",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que gás as plantas liberam na fotossíntese?",
+      "fonte": "Encyclopaedia Britannica: photosynthesis",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Oxigênio",
+          "certa": true
+        },
+        {
+          "texto": "Gás carbônico",
+          "certa": false
+        },
+        {
+          "texto": "Nitrogênio",
+          "certa": false
+        },
+        {
+          "texto": "Hélio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o gás mais abundante no ar que respiramos?",
+      "explicacao": "É cerca de 78% do ar.",
+      "fonte": "NASA: atmosfera da Terra",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Nitrogênio",
+          "certa": true
+        },
+        {
+          "texto": "Oxigênio",
+          "certa": false
+        },
+        {
+          "texto": "Gás carbônico",
+          "certa": false
+        },
+        {
+          "texto": "Argônio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos dentes tem um adulto com a dentição completa?",
+      "fonte": "Ministério da Saúde: saúde bucal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "32",
+          "certa": true
+        },
+        {
+          "texto": "28",
+          "certa": false
+        },
+        {
+          "texto": "30",
+          "certa": false
+        },
+        {
+          "texto": "36",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual órgão bombeia o sangue pelo corpo?",
+      "fonte": "MedlinePlus: coração",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Coração",
+          "certa": true
+        },
+        {
+          "texto": "Fígado",
+          "certa": false
+        },
+        {
+          "texto": "Pulmão",
+          "certa": false
+        },
+        {
+          "texto": "Estômago",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é, aproximadamente, a velocidade da luz no vácuo?",
+      "fonte": "Escritório Internacional de Pesos e Medidas (BIPM)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "300 mil km por segundo",
+          "certa": true
+        },
+        {
+          "texto": "300 km por hora",
+          "certa": false
+        },
+        {
+          "texto": "3 mil km por segundo",
+          "certa": false
+        },
+        {
+          "texto": "30 mil km por hora",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem formulou a teoria da relatividade?",
+      "fonte": "Encyclopaedia Britannica: Albert Einstein",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Albert Einstein",
+          "certa": true
+        },
+        {
+          "texto": "Isaac Newton",
+          "certa": false
+        },
+        {
+          "texto": "Galileu Galilei",
+          "certa": false
+        },
+        {
+          "texto": "Marie Curie",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem descobriu a penicilina?",
+      "explicacao": "A descoberta foi em 1928.",
+      "fonte": "Fundação Nobel: Alexander Fleming",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Alexander Fleming",
+          "certa": true
+        },
+        {
+          "texto": "Louis Pasteur",
+          "certa": false
+        },
+        {
+          "texto": "Oswaldo Cruz",
+          "certa": false
+        },
+        {
+          "texto": "Albert Sabin",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cientista é lembrado pela história da maçã e da gravidade?",
+      "fonte": "Encyclopaedia Britannica: Isaac Newton",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Isaac Newton",
+          "certa": true
+        },
+        {
+          "texto": "Albert Einstein",
+          "certa": false
+        },
+        {
+          "texto": "Charles Darwin",
+          "certa": false
+        },
+        {
+          "texto": "Galileu Galilei",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem propôs a teoria da evolução por seleção natural?",
+      "fonte": "Encyclopaedia Britannica: Charles Darwin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Charles Darwin",
+          "certa": true
+        },
+        {
+          "texto": "Gregor Mendel",
+          "certa": false
+        },
+        {
+          "texto": "Isaac Newton",
+          "certa": false
+        },
+        {
+          "texto": "Louis Pasteur",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A Terra é o terceiro planeta a partir do Sol.",
+      "fonte": "NASA: a Terra",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto tempo a luz do Sol leva para chegar à Terra?",
+      "fonte": "NASA: o Sol",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cerca de 8 minutos",
+          "certa": true
+        },
+        {
+          "texto": "Na mesma hora",
+          "certa": false
+        },
+        {
+          "texto": "Cerca de 1 dia",
+          "certa": false
+        },
+        {
+          "texto": "Cerca de 1 hora",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual planeta gira \"deitado\", com o eixo quase de lado?",
+      "explicacao": "O eixo dele é inclinado em quase 98 graus.",
+      "fonte": "NASA: Urano",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Urano",
+          "certa": true
+        },
+        {
+          "texto": "Netuno",
+          "certa": false
+        },
+        {
+          "texto": "Marte",
+          "certa": false
+        },
+        {
+          "texto": "Júpiter",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual elemento químico tem o símbolo O?",
+      "fonte": "Tabela periódica (IUPAC)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Oxigênio",
+          "certa": true
+        },
+        {
+          "texto": "Ouro",
+          "certa": false
+        },
+        {
+          "texto": "Ósmio",
+          "certa": false
+        },
+        {
+          "texto": "Ozônio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o símbolo químico do ferro?",
+      "explicacao": "Vem do latim \"ferrum\".",
+      "fonte": "Tabela periódica (IUPAC)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Fe"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a menor unidade que forma um ser vivo?",
+      "fonte": "Encyclopaedia Britannica: cell",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Célula",
+          "certa": true
+        },
+        {
+          "texto": "Átomo",
+          "certa": false
+        },
+        {
+          "texto": "Órgão",
+          "certa": false
+        },
+        {
+          "texto": "Tecido",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Onde fica guardada a maior parte do DNA nas nossas células?",
+      "fonte": "National Human Genome Research Institute: DNA",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "No núcleo",
+          "certa": true
+        },
+        {
+          "texto": "Na membrana",
+          "certa": false
+        },
+        {
+          "texto": "No sangue",
+          "certa": false
+        },
+        {
+          "texto": "Nos ossos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos cromossomos tem uma célula humana comum?",
+      "explicacao": "São 23 pares.",
+      "fonte": "National Human Genome Research Institute: cromossomos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "46",
+          "certa": true
+        },
+        {
+          "texto": "23",
+          "certa": false
+        },
+        {
+          "texto": "48",
+          "certa": false
+        },
+        {
+          "texto": "64",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O som não se propaga no vácuo.",
+      "explicacao": "O som precisa de ar, água ou outro meio para viajar.",
+      "fonte": "NASA: o som no espaço",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro foi ao espaço em 2006?",
+      "fonte": "Agência Espacial Brasileira",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Marcos Pontes",
+          "certa": true
+        },
+        {
+          "texto": "Santos Dumont",
+          "certa": false
+        },
+        {
+          "texto": "César Lattes",
+          "certa": false
+        },
+        {
+          "texto": "Ayrton Senna",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro ser humano a ir ao espaço?",
+      "explicacao": "Foi em 12 de abril de 1961.",
+      "fonte": "Encyclopaedia Britannica: Yuri Gagarin",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Yuri Gagarin",
+          "certa": true
+        },
+        {
+          "texto": "Neil Armstrong",
+          "certa": false
+        },
+        {
+          "texto": "Buzz Aldrin",
+          "certa": false
+        },
+        {
+          "texto": "John Glenn",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do menor para o maior",
+      "fonte": "Encyclopaedia Britannica",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Átomo",
+        "Célula",
+        "Formiga",
+        "Elefante"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o nome da nossa galáxia?",
+      "fonte": "NASA: Via Láctea",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Via Láctea",
+          "certa": true
+        },
+        {
+          "texto": "Andrômeda",
+          "certa": false
+        },
+        {
+          "texto": "Nuvem de Magalhães",
+          "certa": false
+        },
+        {
+          "texto": "Sombrero",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Qual é, aproximadamente, a temperatura normal do corpo humano?",
+      "explicacao": "Fica normalmente entre 36 e 37 graus.",
+      "fonte": "Ministério da Saúde",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 30,
+      "max": 45,
+      "certo": 36.5,
+      "passo": 0.5,
+      "margem": "baixa",
+      "unidade": "°C"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que energia é captada pelos painéis em cima dos telhados?",
+      "fonte": "Ministério de Minas e Energia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Solar",
+          "certa": true
+        },
+        {
+          "texto": "Eólica",
+          "certa": false
+        },
+        {
+          "texto": "Nuclear",
+          "certa": false
+        },
+        {
+          "texto": "Geotérmica",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que move as turbinas de uma usina eólica?",
+      "fonte": "Ministério de Minas e Energia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O vento",
+          "certa": true
+        },
+        {
+          "texto": "A água",
+          "certa": false
+        },
+        {
+          "texto": "O carvão",
+          "certa": false
+        },
+        {
+          "texto": "O gás",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são planetas gasosos?",
+      "explicacao": "Marte é rochoso, como a Terra.",
+      "fonte": "NASA: planetas",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Júpiter",
+          "certa": true
+        },
+        {
+          "texto": "Saturno",
+          "certa": true
+        },
+        {
+          "texto": "Netuno",
+          "certa": true
+        },
+        {
+          "texto": "Marte",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que a escala Richter mede?",
+      "fonte": "Serviço Geológico dos EUA (USGS)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Terremotos",
+          "certa": true
+        },
+        {
+          "texto": "Furacões",
+          "certa": false
+        },
+        {
+          "texto": "Temperatura",
+          "certa": false
+        },
+        {
+          "texto": "Chuva",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o maior órgão interno do corpo humano?",
+      "fonte": "Encyclopaedia Britannica: liver",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Fígado",
+          "certa": true
+        },
+        {
+          "texto": "Pulmão",
+          "certa": false
+        },
+        {
+          "texto": "Coração",
+          "certa": false
+        },
+        {
+          "texto": "Estômago",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual planeta tem a Grande Mancha Vermelha, uma tempestade gigante?",
+      "fonte": "NASA: Jupiter's Great Red Spot",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Júpiter",
+          "certa": true
+        },
+        {
+          "texto": "Marte",
+          "certa": false
+        },
+        {
+          "texto": "Saturno",
+          "certa": false
+        },
+        {
+          "texto": "Netuno",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas luas tem Marte?",
+      "fonte": "NASA: Mars Moons (Fobos e Deimos)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "2",
+          "certa": true
+        },
+        {
+          "texto": "0",
+          "certa": false
+        },
+        {
+          "texto": "1",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que órgãos filtram o sangue e produzem a urina?",
+      "fonte": "Encyclopaedia Britannica: kidney",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Os rins",
+          "certa": true
+        },
+        {
+          "texto": "O fígado",
+          "certa": false
+        },
+        {
+          "texto": "Os pulmões",
+          "certa": false
+        },
+        {
+          "texto": "O baço",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que força mantém os planetas girando em volta do Sol?",
+      "fonte": "NASA: Gravity",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gravidade",
+          "certa": true
+        },
+        {
+          "texto": "Magnetismo",
+          "certa": false
+        },
+        {
+          "texto": "Atrito",
+          "certa": false
+        },
+        {
+          "texto": "Eletricidade",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que unidade se mede a corrente elétrica?",
+      "fonte": "Inmetro: Sistema Internacional de Unidades",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ampère",
+          "certa": true
+        },
+        {
+          "texto": "Volt",
+          "certa": false
+        },
+        {
+          "texto": "Watt",
+          "certa": false
+        },
+        {
+          "texto": "Ohm",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual vitamina o corpo produz com a luz do sol na pele?",
+      "fonte": "Ministério da Saúde: vitamina D",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vitamina D",
+          "certa": true
+        },
+        {
+          "texto": "Vitamina C",
+          "certa": false
+        },
+        {
+          "texto": "Vitamina A",
+          "certa": false
+        },
+        {
+          "texto": "Vitamina B12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual telescópio espacial foi lançado em dezembro de 2021?",
+      "fonte": "NASA: James Webb Space Telescope",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "James Webb",
+          "certa": true
+        },
+        {
+          "texto": "Hubble",
+          "certa": false
+        },
+        {
+          "texto": "Kepler",
+          "certa": false
+        },
+        {
+          "texto": "Spitzer",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Desde 2006, Plutão é classificado como planeta anão.",
+      "fonte": "União Astronômica Internacional: resolução de 2006",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    }
+  ],
+  "ordem": 40
+}

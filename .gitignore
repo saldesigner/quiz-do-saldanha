@@ -1,0 +1,6 @@
+node_modules/
+imagens/
+quizzes/lixeira/
+*.log
+.DS_Store
+Thumbs.db

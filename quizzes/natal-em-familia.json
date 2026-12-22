@@ -1,0 +1,1103 @@
+{
+  "titulo": "Natal em família",
+  "descricao": "Ceia, renas, filmes e tradições de fim de ano.",
+  "emoji": "🎄",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Em que dia se comemora o Natal?",
+      "fonte": "Lei nº 662/1949 (feriados nacionais)",
+      "tempo": 15,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "25 de dezembro",
+          "certa": true
+        },
+        {
+          "texto": "24 de dezembro",
+          "certa": false
+        },
+        {
+          "texto": "31 de dezembro",
+          "certa": false
+        },
+        {
+          "texto": "6 de janeiro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O costume de enfeitar pinheiros no Natal se popularizou na Alemanha.",
+      "explicacao": "Os pinheiros decorados viraram tradição na Alemanha entre os séculos XVI e XVII e depois se espalharam pelo mundo.",
+      "fonte": "Encyclopaedia Britannica: Christmas tree",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Contando com o Rudolph, quantas renas puxam o trenó do Papai Noel na história clássica?",
+      "explicacao": "O poema de 1823 cita 8 renas; o Rudolph chegou em 1939 e virou a nona.",
+      "fonte": "Clement C. Moore, \"A Visit from St. Nicholas\" (1823), e Robert L. May, \"Rudolph\" (1939)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "9",
+          "certa": true
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o pão doce italiano com frutas cristalizadas, típico do Natal?",
+      "fonte": "Wikipédia: Panetone",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Panetone",
+          "certa": true
+        },
+        {
+          "texto": "Colomba",
+          "certa": false
+        },
+        {
+          "texto": "Brioche",
+          "certa": false
+        },
+        {
+          "texto": "Sonho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o nome da rena de nariz vermelho?",
+      "fonte": "Robert L. May, \"Rudolph, the Red-Nosed Reindeer\" (1939)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Rudolph",
+        "Rudolf",
+        "Rodolfo"
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Coloque estas datas na ordem em que chegam, a partir de outubro",
+      "explicacao": "12 de outubro, 25 de dezembro, 31 de dezembro e 6 de janeiro.",
+      "fonte": "Calendário oficial brasileiro",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Dia das Crianças",
+        "Natal",
+        "Réveillon",
+        "Dia de Reis"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Esqueceram de Mim\", como se chama o menino deixado sozinho em casa?",
+      "fonte": "Filme \"Esqueceram de Mim\" (1990), de Chris Columbus",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Kevin",
+          "certa": true
+        },
+        {
+          "texto": "Buddy",
+          "certa": false
+        },
+        {
+          "texto": "Tommy",
+          "certa": false
+        },
+        {
+          "texto": "Charlie",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Na Austrália, o Natal acontece no verão.",
+      "explicacao": "Lá é hemisfério sul, como aqui: tem ceia com praia e muito calor.",
+      "fonte": "Wikipédia: Hemisfério Sul",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Em que ano foi lançado o filme \"Esqueceram de Mim\"?",
+      "fonte": "IMDb: Home Alone (1990)",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1980,
+      "max": 2000,
+      "certo": 1990,
+      "passo": 1,
+      "margem": "media",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são personagens de histórias de Natal?",
+      "fonte": "Dr. Seuss, \"O Grinch\" (1957), e Charles Dickens, \"Um Conto de Natal\" (1843)",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Grinch",
+          "certa": true
+        },
+        {
+          "texto": "Rudolph",
+          "certa": true
+        },
+        {
+          "texto": "Ebenezer Scrooge",
+          "certa": true
+        },
+        {
+          "texto": "Saci",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Qual é o melhor prato da ceia?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Peru"
+        },
+        {
+          "texto": "Chester"
+        },
+        {
+          "texto": "Bacalhau"
+        },
+        {
+          "texto": "Farofa"
+        },
+        {
+          "texto": "Salpicão"
+        },
+        {
+          "texto": "Rabanada"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destas músicas é uma canção de Natal?",
+      "explicacao": "Foi composta na Áustria em 1818, com música de Franz Gruber e letra de Joseph Mohr.",
+      "fonte": "Wikipédia: Noite Feliz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Noite Feliz",
+          "certa": true
+        },
+        {
+          "texto": "Asa Branca",
+          "certa": false
+        },
+        {
+          "texto": "Garota de Ipanema",
+          "certa": false
+        },
+        {
+          "texto": "Aquarela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país nasceu o panetone?",
+      "explicacao": "A receita é tradicional de Milão.",
+      "fonte": "Wikipédia: Panetone",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Itália",
+          "certa": true
+        },
+        {
+          "texto": "França",
+          "certa": false
+        },
+        {
+          "texto": "Portugal",
+          "certa": false
+        },
+        {
+          "texto": "Alemanha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como o Papai Noel é chamado em Portugal?",
+      "fonte": "Wikipédia: Pai Natal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pai Natal",
+          "certa": true
+        },
+        {
+          "texto": "Bom Velhinho",
+          "certa": false
+        },
+        {
+          "texto": "Rei Mago",
+          "certa": false
+        },
+        {
+          "texto": "Velho Inverno",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De qual santo surgiu a lenda do Papai Noel?",
+      "explicacao": "São Nicolau foi um bispo do século IV, na atual Turquia, famoso por dar presentes às escondidas.",
+      "fonte": "Encyclopaedia Britannica: Saint Nicholas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "São Nicolau",
+          "certa": true
+        },
+        {
+          "texto": "São Jorge",
+          "certa": false
+        },
+        {
+          "texto": "São Francisco",
+          "certa": false
+        },
+        {
+          "texto": "Santo Antônio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "A tradição do presépio é atribuída a São Francisco de Assis.",
+      "explicacao": "Em 1223, em Greccio, na Itália, ele montou uma cena viva do nascimento de Jesus.",
+      "fonte": "Encyclopaedia Britannica: crèche",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Segundo a tradição cristã, em que cidade Jesus nasceu?",
+      "fonte": "Bíblia, Evangelho de Mateus 2:1",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Belém",
+          "certa": true
+        },
+        {
+          "texto": "Nazaré",
+          "certa": false
+        },
+        {
+          "texto": "Jerusalém",
+          "certa": false
+        },
+        {
+          "texto": "Roma",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos são os Reis Magos na tradição popular?",
+      "explicacao": "Os nomes populares são Belchior, Gaspar e Baltasar.",
+      "fonte": "Wikipédia: Reis Magos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais presentes os Reis Magos levaram ao menino Jesus?",
+      "fonte": "Bíblia, Evangelho de Mateus 2:11",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ouro",
+          "certa": true
+        },
+        {
+          "texto": "Incenso",
+          "certa": true
+        },
+        {
+          "texto": "Mirra",
+          "certa": true
+        },
+        {
+          "texto": "Prata",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes doces é tradicional na ceia de Natal brasileira?",
+      "explicacao": "Pé de moleque, curau e canjica são mais comuns nas festas juninas.",
+      "fonte": "Wikipédia: Rabanada",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rabanada",
+          "certa": true
+        },
+        {
+          "texto": "Pé de moleque",
+          "certa": false
+        },
+        {
+          "texto": "Curau",
+          "certa": false
+        },
+        {
+          "texto": "Canjica",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "No Brasil, o dia 25 de dezembro é feriado nacional.",
+      "fonte": "Lei nº 662/1949 (feriados nacionais)",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos domingos tem o Advento, o período de preparação para o Natal?",
+      "fonte": "Wikipédia: Advento",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "4",
+          "certa": true
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual planta de folhas vermelhas é chamada de \"flor do Natal\"?",
+      "explicacao": "Também é conhecida como poinsétia.",
+      "fonte": "Wikipédia: Poinsétia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Bico-de-papagaio",
+          "certa": true
+        },
+        {
+          "texto": "Girassol",
+          "certa": false
+        },
+        {
+          "texto": "Orquídea",
+          "certa": false
+        },
+        {
+          "texto": "Margarida",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual é o nome do personagem verde que odeia o Natal, criado pelo Dr. Seuss?",
+      "fonte": "Dr. Seuss, \"How the Grinch Stole Christmas!\" (1957)",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Grinch",
+        "O Grinch"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Um Conto de Natal\", de Charles Dickens, como se chama o velho avarento?",
+      "fonte": "Charles Dickens, \"Um Conto de Natal\" (1843)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ebenezer Scrooge",
+          "certa": true
+        },
+        {
+          "texto": "Jacob Marley",
+          "certa": false
+        },
+        {
+          "texto": "Tiny Tim",
+          "certa": false
+        },
+        {
+          "texto": "Bob Cratchit",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Contando com Marley, quantos fantasmas visitam Scrooge em \"Um Conto de Natal\"?",
+      "explicacao": "Marley e os espíritos do Natal passado, do Natal presente e do Natal futuro.",
+      "fonte": "Charles Dickens, \"Um Conto de Natal\" (1843)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "4",
+          "certa": true
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual canção de Natal fala de sinos tocando enquanto o trenó desliza na neve?",
+      "fonte": "Wikipédia: Jingle Bells",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jingle Bells",
+          "certa": true
+        },
+        {
+          "texto": "Noite Feliz",
+          "certa": false
+        },
+        {
+          "texto": "Ave Maria",
+          "certa": false
+        },
+        {
+          "texto": "Adeste Fideles",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Segundo as histórias, onde o Papai Noel mora?",
+      "fonte": "Wikipédia: Papai Noel",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Polo Norte",
+          "certa": true
+        },
+        {
+          "texto": "Polo Sul",
+          "certa": false
+        },
+        {
+          "texto": "Deserto do Saara",
+          "certa": false
+        },
+        {
+          "texto": "Ilha de Páscoa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chamam os ajudantes que fabricam os brinquedos do Papai Noel?",
+      "fonte": "Wikipédia: Papai Noel",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Duendes",
+          "certa": true
+        },
+        {
+          "texto": "Sacis",
+          "certa": false
+        },
+        {
+          "texto": "Sereias",
+          "certa": false
+        },
+        {
+          "texto": "Gigantes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos dias vão do Natal até o Dia de Reis, em 6 de janeiro?",
+      "explicacao": "São os \"doze dias de Natal\" da canção tradicional.",
+      "fonte": "Calendário gregoriano",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1,
+      "max": 20,
+      "certo": 12,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem interpreta o Grinch no filme de 2000?",
+      "fonte": "IMDb: How the Grinch Stole Christmas (2000)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jim Carrey",
+          "certa": true
+        },
+        {
+          "texto": "Will Ferrell",
+          "certa": false
+        },
+        {
+          "texto": "Adam Sandler",
+          "certa": false
+        },
+        {
+          "texto": "Eddie Murphy",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"Um Duende em Nova York\", quem interpreta Buddy?",
+      "fonte": "IMDb: Elf (2003)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Will Ferrell",
+          "certa": true
+        },
+        {
+          "texto": "Jim Carrey",
+          "certa": false
+        },
+        {
+          "texto": "Tom Hanks",
+          "certa": false
+        },
+        {
+          "texto": "Adam Sandler",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em \"O Expresso Polar\", para onde o trem leva as crianças?",
+      "fonte": "IMDb: The Polar Express (2004)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Polo Norte",
+          "certa": true
+        },
+        {
+          "texto": "Lua",
+          "certa": false
+        },
+        {
+          "texto": "Japão",
+          "certa": false
+        },
+        {
+          "texto": "Fundo do mar",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Em vários países da Europa, as crianças deixam sapatos na janela para ganhar presentes de São Nicolau, no começo de deze",
+      "explicacao": "A data costuma ser 5 ou 6 de dezembro, conforme o país.",
+      "fonte": "Encyclopaedia Britannica: Saint Nicholas",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O bacalhau, tão comum na ceia de Natal, é um tipo de quê?",
+      "explicacao": "O nome vem do peixe salgado e seco, tradição trazida pelos portugueses.",
+      "fonte": "Wikipédia: Bacalhau",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Peixe",
+          "certa": true
+        },
+        {
+          "texto": "Carne de porco",
+          "certa": false
+        },
+        {
+          "texto": "Ave",
+          "certa": false
+        },
+        {
+          "texto": "Molusco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país surgiu o calendário do Advento com portinhas?",
+      "fonte": "Wikipédia: Calendário do Advento",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Alemanha",
+          "certa": true
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        },
+        {
+          "texto": "Estados Unidos",
+          "certa": false
+        },
+        {
+          "texto": "Japão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes são símbolos do Natal?",
+      "explicacao": "O ovo de chocolate é símbolo da Páscoa.",
+      "fonte": "Wikipédia: Natal",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Árvore enfeitada",
+          "certa": true
+        },
+        {
+          "texto": "Estrela",
+          "certa": true
+        },
+        {
+          "texto": "Presépio",
+          "certa": true
+        },
+        {
+          "texto": "Ovo de chocolate",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama a missa celebrada na noite de 24 de dezembro?",
+      "fonte": "Wikipédia: Missa do Galo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Missa do Galo",
+          "certa": true
+        },
+        {
+          "texto": "Missa do Sino",
+          "certa": false
+        },
+        {
+          "texto": "Missa da Estrela",
+          "certa": false
+        },
+        {
+          "texto": "Missa do Peru",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Na ordem em que acontecem no fim do ano",
+      "explicacao": "O Advento começa no fim de novembro ou início de dezembro.",
+      "fonte": "Calendário litúrgico católico",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Primeiro domingo do Advento",
+        "Véspera de Natal",
+        "Natal",
+        "Réveillon"
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Como se diz \"Feliz Natal\" em inglês?",
+      "fonte": "Cambridge Dictionary: Merry Christmas",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Merry Christmas"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se diz \"Feliz Natal\" em espanhol?",
+      "explicacao": "As outras são em francês, italiano e alemão.",
+      "fonte": "Dicionário da Real Academia Espanhola: Navidad",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Feliz Navidad",
+          "certa": true
+        },
+        {
+          "texto": "Joyeux Noël",
+          "certa": false
+        },
+        {
+          "texto": "Buon Natale",
+          "certa": false
+        },
+        {
+          "texto": "Frohe Weihnachten",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual foi o primeiro filme da série \"Esqueceram de Mim\" a se passar em Nova York?",
+      "fonte": "IMDb: Home Alone 2: Lost in New York (1992)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Esqueceram de Mim 2",
+          "certa": true
+        },
+        {
+          "texto": "Esqueceram de Mim",
+          "certa": false
+        },
+        {
+          "texto": "Esqueceram de Mim 3",
+          "certa": false
+        },
+        {
+          "texto": "Nenhum",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a cor tradicional da roupa do Papai Noel?",
+      "fonte": "Wikipédia: Papai Noel",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vermelha",
+          "certa": true
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Amarela",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chama o enfeite em forma de anel, de folhas, pendurado na porta no Natal?",
+      "fonte": "Wikipédia: Guirlanda",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Guirlanda",
+          "certa": true
+        },
+        {
+          "texto": "Presépio",
+          "certa": false
+        },
+        {
+          "texto": "Pisca-pisca",
+          "certa": false
+        },
+        {
+          "texto": "Bengala",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que filme de 1993 Jack Esqueleto descobre a Cidade do Natal?",
+      "fonte": "Wikipédia: O Estranho Mundo de Jack",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O Estranho Mundo de Jack",
+          "certa": true
+        },
+        {
+          "texto": "A Noiva-Cadáver",
+          "certa": false
+        },
+        {
+          "texto": "Coraline",
+          "certa": false
+        },
+        {
+          "texto": "Frankenweenie",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs a música de \"Noite Feliz\", em 1818?",
+      "explicacao": "A letra é do padre Joseph Mohr. A canção foi cantada pela primeira vez na Áustria.",
+      "fonte": "Wikipédia: Noite Feliz",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Franz Xaver Gruber",
+          "certa": true
+        },
+        {
+          "texto": "Wolfgang Amadeus Mozart",
+          "certa": false
+        },
+        {
+          "texto": "Johann Sebastian Bach",
+          "certa": false
+        },
+        {
+          "texto": "Ludwig van Beethoven",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ave costuma ser o prato principal da ceia em muitas casas brasileiras?",
+      "fonte": "Wikipédia: Ceia de Natal",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Peru",
+          "certa": true
+        },
+        {
+          "texto": "Pato",
+          "certa": false
+        },
+        {
+          "texto": "Galinha-d'angola",
+          "certa": false
+        },
+        {
+          "texto": "Codorna",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual balé de Tchaikovsky é apresentado todo Natal em vários países?",
+      "fonte": "Wikipédia: O Quebra-Nozes (estreou em 1892)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O Quebra-Nozes",
+          "certa": true
+        },
+        {
+          "texto": "O Lago dos Cisnes",
+          "certa": false
+        },
+        {
+          "texto": "A Bela Adormecida",
+          "certa": false
+        },
+        {
+          "texto": "Giselle",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem gravou \"All I Want for Christmas Is You\", em 1994?",
+      "fonte": "Wikipédia: All I Want for Christmas Is You",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mariah Carey",
+          "certa": true
+        },
+        {
+          "texto": "Whitney Houston",
+          "certa": false
+        },
+        {
+          "texto": "Celine Dion",
+          "certa": false
+        },
+        {
+          "texto": "Madonna",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "No primeiro \"Esqueceram de Mim\", para que cidade a família de Kevin viaja?",
+      "fonte": "Wikipédia: Esqueceram de Mim",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Paris",
+          "certa": true
+        },
+        {
+          "texto": "Nova York",
+          "certa": false
+        },
+        {
+          "texto": "Londres",
+          "certa": false
+        },
+        {
+          "texto": "Roma",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 140
+}

@@ -1,0 +1,1134 @@
+{
+  "titulo": "Bíblia",
+  "descricao": "Histórias e passagens da Bíblia, das mais fáceis às mais difíceis.",
+  "emoji": "📖",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Quem construiu uma arca para salvar sua família e os animais do dilúvio?",
+      "fonte": "Bíblia, Gênesis 6:13-22",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Noé",
+          "certa": true
+        },
+        {
+          "texto": "Moisés",
+          "certa": false
+        },
+        {
+          "texto": "Abraão",
+          "certa": false
+        },
+        {
+          "texto": "Davi",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi engolido por um grande peixe e ficou três dias dentro dele?",
+      "fonte": "Bíblia, Jonas 1:17",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jonas",
+          "certa": true
+        },
+        {
+          "texto": "Pedro",
+          "certa": false
+        },
+        {
+          "texto": "Elias",
+          "certa": false
+        },
+        {
+          "texto": "Daniel",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Segundo Gênesis, em quantos dias Deus fez a criação antes de descansar?",
+      "explicacao": "Deus criou tudo em seis dias e descansou no sétimo.",
+      "fonte": "Bíblia, Gênesis 1:31 a 2:2",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "6",
+          "certa": true
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro homem, segundo a Bíblia?",
+      "fonte": "Bíblia, Gênesis 2:7 e 5:1",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Adão",
+          "certa": true
+        },
+        {
+          "texto": "Abel",
+          "certa": false
+        },
+        {
+          "texto": "Caim",
+          "certa": false
+        },
+        {
+          "texto": "Noé",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chamava a primeira mulher?",
+      "fonte": "Bíblia, Gênesis 3:20",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Eva",
+          "certa": true
+        },
+        {
+          "texto": "Sara",
+          "certa": false
+        },
+        {
+          "texto": "Raquel",
+          "certa": false
+        },
+        {
+          "texto": "Maria",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Como se chamava o jardim onde Adão e Eva viviam?",
+      "fonte": "Bíblia, Gênesis 2:8",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Éden",
+        "jardim do Éden",
+        "paraíso"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem venceu o gigante Golias?",
+      "fonte": "Bíblia, 1 Samuel 17:49-50",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Davi",
+          "certa": true
+        },
+        {
+          "texto": "Saul",
+          "certa": false
+        },
+        {
+          "texto": "Sansão",
+          "certa": false
+        },
+        {
+          "texto": "Josué",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi colocado num cesto no rio Nilo quando era bebê?",
+      "fonte": "Bíblia, Êxodo 2:3-10",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Moisés",
+          "certa": true
+        },
+        {
+          "texto": "José",
+          "certa": false
+        },
+        {
+          "texto": "Samuel",
+          "certa": false
+        },
+        {
+          "texto": "Isaque",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem estendeu a mão sobre o Mar Vermelho para as águas se abrirem?",
+      "fonte": "Bíblia, Êxodo 14:21-22",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Moisés",
+          "certa": true
+        },
+        {
+          "texto": "Arão",
+          "certa": false
+        },
+        {
+          "texto": "Josué",
+          "certa": false
+        },
+        {
+          "texto": "Elias",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que sinal Deus pôs no céu como promessa depois do dilúvio?",
+      "fonte": "Bíblia, Gênesis 9:13",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "O arco-íris",
+          "certa": true
+        },
+        {
+          "texto": "Uma estrela",
+          "certa": false
+        },
+        {
+          "texto": "Um cometa",
+          "certa": false
+        },
+        {
+          "texto": "Um eclipse",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o primeiro livro da Bíblia?",
+      "fonte": "Bíblia: lista dos livros do Antigo Testamento",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gênesis",
+          "certa": true
+        },
+        {
+          "texto": "Êxodo",
+          "certa": false
+        },
+        {
+          "texto": "Salmos",
+          "certa": false
+        },
+        {
+          "texto": "Mateus",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o último livro da Bíblia?",
+      "fonte": "Bíblia: lista dos livros do Novo Testamento",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Apocalipse",
+          "certa": true
+        },
+        {
+          "texto": "Atos",
+          "certa": false
+        },
+        {
+          "texto": "Malaquias",
+          "certa": false
+        },
+        {
+          "texto": "Judas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos apóstolos Jesus escolheu?",
+      "fonte": "Bíblia, Mateus 10:1-4",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "12",
+          "certa": true
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "40",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Jesus transformou água em vinho numa festa de casamento.",
+      "explicacao": "Foi nas bodas de Caná, na Galileia, o primeiro sinal de Jesus no Evangelho de João.",
+      "fonte": "Bíblia, João 2:1-11",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem traiu Jesus por trinta moedas de prata?",
+      "fonte": "Bíblia, Mateus 26:14-16",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Judas Iscariotes",
+          "certa": true
+        },
+        {
+          "texto": "Pedro",
+          "certa": false
+        },
+        {
+          "texto": "Tomé",
+          "certa": false
+        },
+        {
+          "texto": "Barrabás",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem negou Jesus três vezes antes de o galo cantar?",
+      "fonte": "Bíblia, Mateus 26:69-75",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pedro",
+          "certa": true
+        },
+        {
+          "texto": "Judas",
+          "certa": false
+        },
+        {
+          "texto": "João",
+          "certa": false
+        },
+        {
+          "texto": "Tomé",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Daniel foi jogado na cova dos leões e saiu sem nenhum ferimento.",
+      "fonte": "Bíblia, Daniel 6:16-23",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Por quantos dias e noites choveu no dilúvio?",
+      "fonte": "Bíblia, Gênesis 7:12",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "40",
+          "certa": true
+        },
+        {
+          "texto": "7",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        },
+        {
+          "texto": "100",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Com o que Davi derrubou Golias?",
+      "fonte": "Bíblia, 1 Samuel 17:49",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Uma pedra atirada com a funda",
+          "certa": true
+        },
+        {
+          "texto": "Uma espada",
+          "certa": false
+        },
+        {
+          "texto": "Uma lança",
+          "certa": false
+        },
+        {
+          "texto": "Um arco e flecha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem batizou Jesus?",
+      "fonte": "Bíblia, Mateus 3:13-17",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "João Batista",
+          "certa": true
+        },
+        {
+          "texto": "Pedro",
+          "certa": false
+        },
+        {
+          "texto": "Paulo",
+          "certa": false
+        },
+        {
+          "texto": "André",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que rio Jesus foi batizado?",
+      "fonte": "Bíblia, Mateus 3:13",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jordão",
+          "certa": true
+        },
+        {
+          "texto": "Nilo",
+          "certa": false
+        },
+        {
+          "texto": "Eufrates",
+          "certa": false
+        },
+        {
+          "texto": "Tigre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que monte Moisés recebeu as tábuas dos Dez Mandamentos?",
+      "explicacao": "Em Deuteronômio, o mesmo monte é chamado de Horebe.",
+      "fonte": "Bíblia, Êxodo 19:20 e 31:18",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sinai",
+          "certa": true
+        },
+        {
+          "texto": "Carmelo",
+          "certa": false
+        },
+        {
+          "texto": "Sião",
+          "certa": false
+        },
+        {
+          "texto": "Monte das Oliveiras",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem interpretou os sonhos do faraó das sete vacas gordas e sete magras?",
+      "fonte": "Bíblia, Gênesis 41:1-32",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "José",
+          "certa": true
+        },
+        {
+          "texto": "Daniel",
+          "certa": false
+        },
+        {
+          "texto": "Moisés",
+          "certa": false
+        },
+        {
+          "texto": "Jacó",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que rei pediu sabedoria a Deus e ficou famoso por ela?",
+      "fonte": "Bíblia, 1 Reis 3:9-12",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Salomão",
+          "certa": true
+        },
+        {
+          "texto": "Saul",
+          "certa": false
+        },
+        {
+          "texto": "Davi",
+          "certa": false
+        },
+        {
+          "texto": "Herodes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que cidade teve as muralhas derrubadas depois que o povo marchou ao redor dela?",
+      "fonte": "Bíblia, Josué 6:20",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jericó",
+          "certa": true
+        },
+        {
+          "texto": "Jerusalém",
+          "certa": false
+        },
+        {
+          "texto": "Babilônia",
+          "certa": false
+        },
+        {
+          "texto": "Nínive",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como se chamava a esposa de Abraão?",
+      "fonte": "Bíblia, Gênesis 17:15",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sara",
+          "certa": true
+        },
+        {
+          "texto": "Rebeca",
+          "certa": false
+        },
+        {
+          "texto": "Raquel",
+          "certa": false
+        },
+        {
+          "texto": "Lia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem enganou Sansão para descobrir o segredo da sua força?",
+      "fonte": "Bíblia, Juízes 16:4-19",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dalila",
+          "certa": true
+        },
+        {
+          "texto": "Rute",
+          "certa": false
+        },
+        {
+          "texto": "Jezabel",
+          "certa": false
+        },
+        {
+          "texto": "Ester",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "\"O bom samaritano\" é uma parábola contada por Jesus.",
+      "fonte": "Bíblia, Lucas 10:30-37",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos homens, sem contar mulheres e crianças, comeram dos cinco pães e dois peixes?",
+      "fonte": "Bíblia, Mateus 14:17-21",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cerca de 5 mil",
+          "certa": true
+        },
+        {
+          "texto": "Cerca de 500",
+          "certa": false
+        },
+        {
+          "texto": "Cerca de 1 mil",
+          "certa": false
+        },
+        {
+          "texto": "Cerca de 12 mil",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que cobrador de impostos, de baixa estatura, subiu numa árvore para ver Jesus?",
+      "fonte": "Bíblia, Lucas 19:1-4",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Zaqueu",
+          "certa": true
+        },
+        {
+          "texto": "Mateus",
+          "certa": false
+        },
+        {
+          "texto": "Nicodemos",
+          "certa": false
+        },
+        {
+          "texto": "Lázaro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem Jesus ressuscitou depois de quatro dias no túmulo?",
+      "fonte": "Bíblia, João 11:17-44",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Lázaro",
+          "certa": true
+        },
+        {
+          "texto": "Jairo",
+          "certa": false
+        },
+        {
+          "texto": "Zaqueu",
+          "certa": false
+        },
+        {
+          "texto": "Bartimeu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual apóstolo só acreditou na ressurreição depois de ver as marcas dos pregos?",
+      "fonte": "Bíblia, João 20:24-29",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tomé",
+          "certa": true
+        },
+        {
+          "texto": "Filipe",
+          "certa": false
+        },
+        {
+          "texto": "Pedro",
+          "certa": false
+        },
+        {
+          "texto": "Tiago",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes livros são Evangelhos?",
+      "fonte": "Bíblia: os Evangelhos são Mateus, Marcos, Lucas e João",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Marcos",
+          "certa": true
+        },
+        {
+          "texto": "Lucas",
+          "certa": true
+        },
+        {
+          "texto": "João",
+          "certa": true
+        },
+        {
+          "texto": "Atos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Na ordem em que acontecem na Bíblia",
+      "fonte": "Bíblia, Gênesis 2, 7 e 12; Êxodo 12-14",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "A criação de Adão",
+        "O dilúvio",
+        "O chamado de Abraão",
+        "A saída do Egito"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Por quantas moedas de prata José foi vendido pelos irmãos?",
+      "fonte": "Bíblia, Gênesis 37:28",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "20",
+          "certa": true
+        },
+        {
+          "texto": "30",
+          "certa": false
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "50",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos anos Abraão tinha quando seu filho Isaque nasceu?",
+      "fonte": "Bíblia, Gênesis 21:5",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 50,
+      "max": 150,
+      "certo": 100,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": "anos"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos livros tem o Novo Testamento?",
+      "fonte": "Bíblia: cânon do Novo Testamento, igual para católicos e protestantes",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "27",
+          "certa": true
+        },
+        {
+          "texto": "39",
+          "certa": false
+        },
+        {
+          "texto": "30",
+          "certa": false
+        },
+        {
+          "texto": "21",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "A caminho de que cidade Saulo (o apóstolo Paulo) teve a visão que mudou sua vida?",
+      "fonte": "Bíblia, Atos 9:3-6",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Damasco",
+          "certa": true
+        },
+        {
+          "texto": "Jericó",
+          "certa": false
+        },
+        {
+          "texto": "Emaús",
+          "certa": false
+        },
+        {
+          "texto": "Roma",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Os primeiros livros da Bíblia, na ordem",
+      "fonte": "Bíblia: os cinco primeiros livros formam o Pentateuco, com Deuteronômio",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Gênesis",
+        "Êxodo",
+        "Levítico",
+        "Números"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem eram os pais de João Batista?",
+      "fonte": "Bíblia, Lucas 1:5-13",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Zacarias e Isabel",
+          "certa": true
+        },
+        {
+          "texto": "José e Maria",
+          "certa": false
+        },
+        {
+          "texto": "Abraão e Sara",
+          "certa": false
+        },
+        {
+          "texto": "Elcana e Ana",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro mártir cristão, apedrejado em Jerusalém?",
+      "fonte": "Bíblia, Atos 7:58-60",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Estêvão",
+          "certa": true
+        },
+        {
+          "texto": "Tiago",
+          "certa": false
+        },
+        {
+          "texto": "Pedro",
+          "certa": false
+        },
+        {
+          "texto": "Filipe",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual profeta foi levado ao céu num redemoinho, com um carro de fogo?",
+      "fonte": "Bíblia, 2 Reis 2:11",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Elias",
+          "certa": true
+        },
+        {
+          "texto": "Eliseu",
+          "certa": false
+        },
+        {
+          "texto": "Isaías",
+          "certa": false
+        },
+        {
+          "texto": "Jeremias",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que rainha arriscou a vida diante do rei Assuero para salvar seu povo?",
+      "fonte": "Bíblia, Ester 4:16 e 5:1-3",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ester",
+          "certa": true
+        },
+        {
+          "texto": "Vasti",
+          "certa": false
+        },
+        {
+          "texto": "Jezabel",
+          "certa": false
+        },
+        {
+          "texto": "Rainha de Sabá",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "De que povo era Rute, a nora de Noemi?",
+      "fonte": "Bíblia, Rute 1:4 e 1:22",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Moabita",
+          "certa": true
+        },
+        {
+          "texto": "Edomita",
+          "certa": false
+        },
+        {
+          "texto": "Egípcia",
+          "certa": false
+        },
+        {
+          "texto": "Filisteia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem era o pai do rei Davi?",
+      "explicacao": "Boaz e Rute foram bisavós de Davi; Obede foi o avô.",
+      "fonte": "Bíblia, 1 Samuel 16:1-13",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jessé",
+          "certa": true
+        },
+        {
+          "texto": "Boaz",
+          "certa": false
+        },
+        {
+          "texto": "Obede",
+          "certa": false
+        },
+        {
+          "texto": "Saul",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual livro da Bíblia tem mais capítulos?",
+      "fonte": "Bíblia: Salmos tem 150 capítulos; Isaías, 66; Jeremias, 52; Gênesis, 50",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Salmos",
+          "certa": true
+        },
+        {
+          "texto": "Isaías",
+          "certa": false
+        },
+        {
+          "texto": "Gênesis",
+          "certa": false
+        },
+        {
+          "texto": "Jeremias",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos anos viveu Matusalém, o homem mais velho citado na Bíblia?",
+      "fonte": "Bíblia, Gênesis 5:27",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 800,
+      "max": 1000,
+      "certo": 969,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": "anos"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que rei da Babilônia viu uma mão escrevendo na parede durante um banquete?",
+      "fonte": "Bíblia, Daniel 5:1-5",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Belsazar",
+          "certa": true
+        },
+        {
+          "texto": "Nabucodonosor",
+          "certa": false
+        },
+        {
+          "texto": "Ciro",
+          "certa": false
+        },
+        {
+          "texto": "Dario",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ilha João recebeu as visões do Apocalipse?",
+      "fonte": "Bíblia, Apocalipse 1:9",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Patmos",
+          "certa": true
+        },
+        {
+          "texto": "Creta",
+          "certa": false
+        },
+        {
+          "texto": "Chipre",
+          "certa": false
+        },
+        {
+          "texto": "Malta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Todos os salmos foram escritos pelo rei Davi.",
+      "explicacao": "Muitos são de Davi, mas há salmos atribuídos a Asafe, aos filhos de Corá, a Salomão e a Moisés.",
+      "fonte": "Bíblia, títulos dos Salmos 50, 72 e 90",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    }
+  ],
+  "ordem": 100
+}

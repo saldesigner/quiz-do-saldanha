@@ -1,0 +1,1194 @@
+{
+  "titulo": "História",
+  "descricao": "Grandes impérios, guerras, invenções e os momentos que mudaram o Brasil e o mundo.",
+  "emoji": "🏛️",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano a frota de Pedro Álvares Cabral chegou ao Brasil?",
+      "fonte": "Carta de Pero Vaz de Caminha, 1500",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1500",
+          "certa": true
+        },
+        {
+          "texto": "1492",
+          "certa": false
+        },
+        {
+          "texto": "1530",
+          "certa": false
+        },
+        {
+          "texto": "1808",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano Cristóvão Colombo chegou à América?",
+      "fonte": "Encyclopaedia Britannica: Christopher Columbus",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1492",
+          "certa": true
+        },
+        {
+          "texto": "1500",
+          "certa": false
+        },
+        {
+          "texto": "1453",
+          "certa": false
+        },
+        {
+          "texto": "1519",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que tratado de 1494 dividiu as terras do Novo Mundo entre Portugal e Espanha?",
+      "fonte": "Arquivo Nacional da Torre do Tombo: Tratado de Tordesilhas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tratado de Tordesilhas",
+          "certa": true
+        },
+        {
+          "texto": "Tratado de Madri",
+          "certa": false
+        },
+        {
+          "texto": "Tratado de Versalhes",
+          "certa": false
+        },
+        {
+          "texto": "Tratado de Paris",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano a família real portuguesa chegou ao Brasil?",
+      "fonte": "Arquivo Nacional: a chegada da Corte, 1808",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1808",
+          "certa": true
+        },
+        {
+          "texto": "1822",
+          "certa": false
+        },
+        {
+          "texto": "1750",
+          "certa": false
+        },
+        {
+          "texto": "1889",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o último imperador do Brasil?",
+      "fonte": "Museu Imperial de Petrópolis",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Dom Pedro II",
+          "certa": true
+        },
+        {
+          "texto": "Dom Pedro I",
+          "certa": false
+        },
+        {
+          "texto": "Dom João VI",
+          "certa": false
+        },
+        {
+          "texto": "Princesa Isabel",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano foi proclamada a República no Brasil?",
+      "fonte": "Arquivo Nacional: Proclamação da República, 15 de novembro de 1889",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1889",
+          "certa": true
+        },
+        {
+          "texto": "1822",
+          "certa": false
+        },
+        {
+          "texto": "1888",
+          "certa": false
+        },
+        {
+          "texto": "1891",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais antigo para o mais recente, no Brasil",
+      "fonte": "Arquivo Nacional: 1500, 1808, 1822 e 1889",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Chegada de Cabral",
+        "Chegada da família real",
+        "Independência",
+        "Proclamação da República"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem governou o Brasil durante o Estado Novo, de 1937 a 1945?",
+      "fonte": "FGV CPDOC: Estado Novo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Getúlio Vargas",
+          "certa": true
+        },
+        {
+          "texto": "Juscelino Kubitschek",
+          "certa": false
+        },
+        {
+          "texto": "Eurico Dutra",
+          "certa": false
+        },
+        {
+          "texto": "Washington Luís",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano começou o regime militar no Brasil?",
+      "fonte": "FGV CPDOC: o golpe de 1964",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1964",
+          "certa": true
+        },
+        {
+          "texto": "1954",
+          "certa": false
+        },
+        {
+          "texto": "1968",
+          "certa": false
+        },
+        {
+          "texto": "1985",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que movimento de 1983 e 1984 pediu eleições diretas para presidente?",
+      "fonte": "FGV CPDOC: Diretas Já",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Diretas Já",
+          "certa": true
+        },
+        {
+          "texto": "Caras-pintadas",
+          "certa": false
+        },
+        {
+          "texto": "Tenentismo",
+          "certa": false
+        },
+        {
+          "texto": "Inconfidência",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano foi promulgada a atual Constituição do Brasil?",
+      "fonte": "Constituição da República Federativa do Brasil, 5 de outubro de 1988",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1988",
+          "certa": true
+        },
+        {
+          "texto": "1985",
+          "certa": false
+        },
+        {
+          "texto": "1946",
+          "certa": false
+        },
+        {
+          "texto": "1992",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o líder mais conhecido do Quilombo dos Palmares?",
+      "explicacao": "O dia da morte de Zumbi, 20 de novembro, é o Dia Nacional de Zumbi e da Consciência Negra.",
+      "fonte": "Fundação Cultural Palmares",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Zumbi",
+          "certa": true
+        },
+        {
+          "texto": "Ganga Zumba",
+          "certa": false
+        },
+        {
+          "texto": "Chico Rei",
+          "certa": false
+        },
+        {
+          "texto": "João Cândido",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano começou a Primeira Guerra Mundial?",
+      "fonte": "Encyclopaedia Britannica: World War I",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1914",
+          "certa": true
+        },
+        {
+          "texto": "1918",
+          "certa": false
+        },
+        {
+          "texto": "1939",
+          "certa": false
+        },
+        {
+          "texto": "1905",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano começou a Segunda Guerra Mundial?",
+      "fonte": "Encyclopaedia Britannica: World War II",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1939",
+          "certa": true
+        },
+        {
+          "texto": "1914",
+          "certa": false
+        },
+        {
+          "texto": "1941",
+          "certa": false
+        },
+        {
+          "texto": "1945",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano terminou a Segunda Guerra Mundial?",
+      "fonte": "Encyclopaedia Britannica: World War II",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1945",
+          "certa": true
+        },
+        {
+          "texto": "1944",
+          "certa": false
+        },
+        {
+          "texto": "1918",
+          "certa": false
+        },
+        {
+          "texto": "1950",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cidade foi atingida pela primeira bomba atômica usada numa guerra?",
+      "fonte": "Encyclopaedia Britannica: atomic bombings of Hiroshima and Nagasaki, 1945",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Hiroshima",
+          "certa": true
+        },
+        {
+          "texto": "Nagasaki",
+          "certa": false
+        },
+        {
+          "texto": "Tóquio",
+          "certa": false
+        },
+        {
+          "texto": "Osaka",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano caiu o Muro de Berlim?",
+      "fonte": "Bundesregierung (governo alemão): a queda do Muro, 9 de novembro de 1989",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1989",
+          "certa": true
+        },
+        {
+          "texto": "1991",
+          "certa": false
+        },
+        {
+          "texto": "1961",
+          "certa": false
+        },
+        {
+          "texto": "1975",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como ficou conhecida a disputa entre Estados Unidos e União Soviética depois de 1945?",
+      "fonte": "Encyclopaedia Britannica: Cold War",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Guerra Fria",
+          "certa": true
+        },
+        {
+          "texto": "Guerra dos Cem Anos",
+          "certa": false
+        },
+        {
+          "texto": "Guerra do Golfo",
+          "certa": false
+        },
+        {
+          "texto": "Guerra de Secessão",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual foi o primeiro satélite artificial, lançado pela União Soviética em 1957?",
+      "fonte": "NASA: Sputnik and the dawn of the Space Age",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sputnik 1",
+          "certa": true
+        },
+        {
+          "texto": "Apollo 11",
+          "certa": false
+        },
+        {
+          "texto": "Vostok 1",
+          "certa": false
+        },
+        {
+          "texto": "Explorer 1",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano começou a Revolução Russa?",
+      "fonte": "Encyclopaedia Britannica: Russian Revolution",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1917",
+          "certa": true
+        },
+        {
+          "texto": "1905",
+          "certa": false
+        },
+        {
+          "texto": "1922",
+          "certa": false
+        },
+        {
+          "texto": "1945",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que acontecimento de 14 de julho de 1789 é o símbolo da Revolução Francesa?",
+      "fonte": "Encyclopaedia Britannica: Storming of the Bastille",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "A Tomada da Bastilha",
+          "certa": true
+        },
+        {
+          "texto": "A coroação de Napoleão",
+          "certa": false
+        },
+        {
+          "texto": "A Batalha de Waterloo",
+          "certa": false
+        },
+        {
+          "texto": "A queda de Constantinopla",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual imperador francês foi derrotado na Batalha de Waterloo, em 1815?",
+      "fonte": "Encyclopaedia Britannica: Battle of Waterloo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Napoleão Bonaparte",
+          "certa": true
+        },
+        {
+          "texto": "Luís XVI",
+          "certa": false
+        },
+        {
+          "texto": "Carlos Magno",
+          "certa": false
+        },
+        {
+          "texto": "Luís XIV",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Napoleão era muito mais baixo que os homens da sua época.",
+      "explicacao": "Ele tinha cerca de 1,69 m, altura comum na época. A fama veio da propaganda inglesa e da confusão entre polegadas francesas e inglesas.",
+      "fonte": "Encyclopaedia Britannica: Was Napoleon short?",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro presidente dos Estados Unidos?",
+      "fonte": "The White House: George Washington",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "George Washington",
+          "certa": true
+        },
+        {
+          "texto": "Abraham Lincoln",
+          "certa": false
+        },
+        {
+          "texto": "Thomas Jefferson",
+          "certa": false
+        },
+        {
+          "texto": "John Adams",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que ano foi declarada a independência dos Estados Unidos?",
+      "fonte": "National Archives (EUA): Declaração de Independência",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1776",
+          "certa": true
+        },
+        {
+          "texto": "1789",
+          "certa": false
+        },
+        {
+          "texto": "1812",
+          "certa": false
+        },
+        {
+          "texto": "1492",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem liderou a luta pacífica pela independência da Índia?",
+      "fonte": "Encyclopaedia Britannica: Mahatma Gandhi",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mahatma Gandhi",
+          "certa": true
+        },
+        {
+          "texto": "Jawaharlal Nehru",
+          "certa": false
+        },
+        {
+          "texto": "Buda",
+          "certa": false
+        },
+        {
+          "texto": "Dalai Lama",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro presidente negro da África do Sul, eleito em 1994?",
+      "fonte": "Nelson Mandela Foundation",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Nelson Mandela",
+          "certa": true
+        },
+        {
+          "texto": "Desmond Tutu",
+          "certa": false
+        },
+        {
+          "texto": "Thabo Mbeki",
+          "certa": false
+        },
+        {
+          "texto": "Kofi Annan",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos anos Nelson Mandela passou preso?",
+      "fonte": "Nelson Mandela Foundation: de 1962 a 1990",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1,
+      "max": 40,
+      "certo": 27,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": "anos"
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual líder americano dos direitos civis fez o discurso \"Eu tenho um sonho\", em 1963?",
+      "fonte": "The King Center: \"I Have a Dream\", 1963",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Martin Luther King Jr.",
+          "certa": true
+        },
+        {
+          "texto": "Malcolm X",
+          "certa": false
+        },
+        {
+          "texto": "Barack Obama",
+          "certa": false
+        },
+        {
+          "texto": "Frederick Douglass",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o primeiro imperador de Roma?",
+      "explicacao": "Júlio César foi ditador, mas nunca imperador. Augusto governou a partir de 27 a.C.",
+      "fonte": "Encyclopaedia Britannica: Augustus",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Augusto",
+          "certa": true
+        },
+        {
+          "texto": "Júlio César",
+          "certa": false
+        },
+        {
+          "texto": "Nero",
+          "certa": false
+        },
+        {
+          "texto": "Constantino",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que cidade romana foi soterrada pela erupção do Vesúvio em 79 d.C.?",
+      "fonte": "Parque Arqueológico de Pompeia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pompeia",
+          "certa": true
+        },
+        {
+          "texto": "Roma",
+          "certa": false
+        },
+        {
+          "texto": "Veneza",
+          "certa": false
+        },
+        {
+          "texto": "Florença",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual era a língua dos antigos romanos?",
+      "fonte": "Encyclopaedia Britannica: Latin language",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Latim",
+          "certa": true
+        },
+        {
+          "texto": "Grego",
+          "certa": false
+        },
+        {
+          "texto": "Italiano",
+          "certa": false
+        },
+        {
+          "texto": "Aramaico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cidade grega é considerada o berço da democracia?",
+      "fonte": "Encyclopaedia Britannica: Athenian democracy",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Atenas",
+          "certa": true
+        },
+        {
+          "texto": "Esparta",
+          "certa": false
+        },
+        {
+          "texto": "Troia",
+          "certa": false
+        },
+        {
+          "texto": "Tebas",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cidade grega era famosa pelos guerreiros treinados desde a infância?",
+      "fonte": "Encyclopaedia Britannica: Sparta",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Esparta",
+          "certa": true
+        },
+        {
+          "texto": "Atenas",
+          "certa": false
+        },
+        {
+          "texto": "Corinto",
+          "certa": false
+        },
+        {
+          "texto": "Delfos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual filósofo grego foi professor de Alexandre, o Grande?",
+      "fonte": "Encyclopaedia Britannica: Aristotle",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Aristóteles",
+          "certa": true
+        },
+        {
+          "texto": "Sócrates",
+          "certa": false
+        },
+        {
+          "texto": "Platão",
+          "certa": false
+        },
+        {
+          "texto": "Pitágoras",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi Cleópatra?",
+      "fonte": "Encyclopaedia Britannica: Cleopatra",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "A última rainha do Egito antigo",
+          "certa": true
+        },
+        {
+          "texto": "Uma imperatriz romana",
+          "certa": false
+        },
+        {
+          "texto": "Uma deusa grega",
+          "certa": false
+        },
+        {
+          "texto": "Uma rainha da Pérsia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual povo construiu a cidade de Machu Picchu?",
+      "fonte": "UNESCO: Santuário Histórico de Machu Picchu",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Os incas",
+          "certa": true
+        },
+        {
+          "texto": "Os astecas",
+          "certa": false
+        },
+        {
+          "texto": "Os maias",
+          "certa": false
+        },
+        {
+          "texto": "Os guaranis",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual era a capital do Império Asteca?",
+      "explicacao": "No mesmo lugar fica hoje a Cidade do México.",
+      "fonte": "Encyclopaedia Britannica: Tenochtitlán",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tenochtitlán",
+          "certa": true
+        },
+        {
+          "texto": "Cusco",
+          "certa": false
+        },
+        {
+          "texto": "Chichén Itzá",
+          "certa": false
+        },
+        {
+          "texto": "Teotihuacán",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que navegador português chegou à Índia por mar em 1498?",
+      "fonte": "Encyclopaedia Britannica: Vasco da Gama",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vasco da Gama",
+          "certa": true
+        },
+        {
+          "texto": "Bartolomeu Dias",
+          "certa": false
+        },
+        {
+          "texto": "Pedro Álvares Cabral",
+          "certa": false
+        },
+        {
+          "texto": "Fernão de Magalhães",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que navegador comandou a expedição que fez a primeira volta ao mundo?",
+      "explicacao": "Magalhães morreu no caminho, em 1521. Juan Sebastián Elcano completou a viagem em 1522.",
+      "fonte": "Encyclopaedia Britannica: Ferdinand Magellan",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Fernão de Magalhães",
+          "certa": true
+        },
+        {
+          "texto": "Cristóvão Colombo",
+          "certa": false
+        },
+        {
+          "texto": "Vasco da Gama",
+          "certa": false
+        },
+        {
+          "texto": "Américo Vespúcio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que invenção de Gutenberg, por volta de 1450, espalhou os livros pela Europa?",
+      "fonte": "Encyclopaedia Britannica: Johannes Gutenberg",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "A prensa de tipos móveis",
+          "certa": true
+        },
+        {
+          "texto": "O papel",
+          "certa": false
+        },
+        {
+          "texto": "A caneta-tinteiro",
+          "certa": false
+        },
+        {
+          "texto": "A máquina de escrever",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que movimento cultural teve Leonardo da Vinci e Michelangelo como grandes nomes?",
+      "fonte": "Encyclopaedia Britannica: Renaissance",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Renascimento",
+          "certa": true
+        },
+        {
+          "texto": "Barroco",
+          "certa": false
+        },
+        {
+          "texto": "Iluminismo",
+          "certa": false
+        },
+        {
+          "texto": "Romantismo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem começou a Reforma Protestante, em 1517?",
+      "fonte": "Encyclopaedia Britannica: Martin Luther, as 95 teses",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Martinho Lutero",
+          "certa": true
+        },
+        {
+          "texto": "João Calvino",
+          "certa": false
+        },
+        {
+          "texto": "Henrique VIII",
+          "certa": false
+        },
+        {
+          "texto": "Erasmo de Roterdã",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país começou a Revolução Industrial, no século XVIII?",
+      "fonte": "Encyclopaedia Britannica: Industrial Revolution",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Inglaterra",
+          "certa": true
+        },
+        {
+          "texto": "França",
+          "certa": false
+        },
+        {
+          "texto": "Estados Unidos",
+          "certa": false
+        },
+        {
+          "texto": "Alemanha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que máquina é o grande símbolo da Revolução Industrial?",
+      "fonte": "Encyclopaedia Britannica: steam engine",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "A máquina a vapor",
+          "certa": true
+        },
+        {
+          "texto": "O motor elétrico",
+          "certa": false
+        },
+        {
+          "texto": "O computador",
+          "certa": false
+        },
+        {
+          "texto": "O motor a diesel",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que navio afundou em 1912, na primeira viagem, depois de bater num iceberg?",
+      "fonte": "Encyclopaedia Britannica: Titanic",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Titanic",
+          "certa": true
+        },
+        {
+          "texto": "Lusitania",
+          "certa": false
+        },
+        {
+          "texto": "Britannic",
+          "certa": false
+        },
+        {
+          "texto": "Queen Mary",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que período costuma ir da queda de Roma, em 476, até a tomada de Constantinopla, em 1453?",
+      "fonte": "Encyclopaedia Britannica: Middle Ages",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Idade Média",
+          "certa": true
+        },
+        {
+          "texto": "Idade Antiga",
+          "certa": false
+        },
+        {
+          "texto": "Idade Moderna",
+          "certa": false
+        },
+        {
+          "texto": "Idade Contemporânea",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Os vikings usavam capacetes com chifres nas batalhas.",
+      "explicacao": "Os chifres foram uma invenção de figurinos do século XIX, como os das óperas de Wagner.",
+      "fonte": "Museu Nacional da Dinamarca: os vikings e os capacetes",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": false
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes acontecimentos são do século XX?",
+      "fonte": "Encyclopaedia Britannica: 1914, 1989, 1969 e 1789",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Primeira Guerra Mundial",
+          "certa": true
+        },
+        {
+          "texto": "Queda do Muro de Berlim",
+          "certa": true
+        },
+        {
+          "texto": "Chegada à Lua",
+          "certa": true
+        },
+        {
+          "texto": "Revolução Francesa",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Do mais antigo para o mais recente",
+      "fonte": "Encyclopaedia Britannica: 476, 1492, 1789 e 1914",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Queda do Império Romano do Ocidente",
+        "Chegada de Colombo à América",
+        "Revolução Francesa",
+        "Primeira Guerra Mundial"
+      ]
+    }
+  ],
+  "ordem": 25
+}

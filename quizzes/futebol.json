@@ -1,0 +1,1136 @@
+{
+  "titulo": "Futebol",
+  "descricao": "Copas, craques e regras do jogo.",
+  "emoji": "⚽",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Até a Copa de 2022, quantas Copas do Mundo o Brasil tinha ganhado?",
+      "explicacao": "1958, 1962, 1970, 1994 e 2002.",
+      "fonte": "FIFA: campeões da Copa do Mundo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantos jogadores cada time tem em campo?",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 15,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "11",
+          "certa": true
+        },
+        {
+          "texto": "10",
+          "certa": false
+        },
+        {
+          "texto": "9",
+          "certa": false
+        },
+        {
+          "texto": "12",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro é chamado de \"Rei do Futebol\"?",
+      "fonte": "FIFA: Pelé",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pelé",
+          "certa": true
+        },
+        {
+          "texto": "Garrincha",
+          "certa": false
+        },
+        {
+          "texto": "Zico",
+          "certa": false
+        },
+        {
+          "texto": "Ronaldinho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Uma partida de futebol tem dois tempos de 45 minutos.",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Em que país foi disputada a Copa do Mundo de 2014?",
+      "fonte": "FIFA: Copa de 2014",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "Brasil"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual seleção ganhou a Copa do Mundo de 2022?",
+      "fonte": "FIFA: Copa de 2022",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Argentina",
+          "certa": true
+        },
+        {
+          "texto": "França",
+          "certa": false
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        },
+        {
+          "texto": "Croácia",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Em que ano o Brasil ganhou sua primeira Copa do Mundo?",
+      "fonte": "FIFA: Copa de 1958",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1950,
+      "max": 2010,
+      "certo": 1958,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Na ordem em que aconteceram",
+      "explicacao": "1950, 1970, 1994 e 2002.",
+      "fonte": "FIFA: histórico das Copas",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Copa no Brasil com o Maracanazo",
+        "Tri no México",
+        "Tetra nos Estados Unidos",
+        "Penta no Japão e Coreia"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cartão expulsa um jogador de campo?",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 10,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Vermelho",
+          "certa": true
+        },
+        {
+          "texto": "Amarelo",
+          "certa": false
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes craques já foram eleitos melhores do mundo pela FIFA?",
+      "explicacao": "Marta ganhou o prêmio seis vezes.",
+      "fonte": "FIFA: prêmios de melhor do mundo",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ronaldinho",
+          "certa": true
+        },
+        {
+          "texto": "Kaká",
+          "certa": true
+        },
+        {
+          "texto": "Marta",
+          "certa": true
+        },
+        {
+          "texto": "Neymar",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "nuvem",
+      "texto": "Qual é o seu time do coração?",
+      "tempo": 30
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país surgiu o futebol moderno?",
+      "explicacao": "As primeiras regras foram escritas em Londres, em 1863.",
+      "fonte": "FIFA: história do futebol",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Inglaterra",
+          "certa": true
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        },
+        {
+          "texto": "China",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Até 2022, qual seleção tinha mais títulos de Copa do Mundo?",
+      "fonte": "FIFA: campeões da Copa do Mundo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Brasil",
+          "certa": true
+        },
+        {
+          "texto": "Alemanha",
+          "certa": false
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        },
+        {
+          "texto": "Argentina",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quanto tempo dura a prorrogação de um jogo de futebol?",
+      "explicacao": "São dois tempos de 15 minutos.",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "30 minutos",
+          "certa": true
+        },
+        {
+          "texto": "15 minutos",
+          "certa": false
+        },
+        {
+          "texto": "20 minutos",
+          "certa": false
+        },
+        {
+          "texto": "45 minutos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é o apelido do Estádio Jornalista Mário Filho, no Rio?",
+      "fonte": "Wikipédia: Estádio do Maracanã",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maracanã",
+          "certa": true
+        },
+        {
+          "texto": "Mineirão",
+          "certa": false
+        },
+        {
+          "texto": "Morumbi",
+          "certa": false
+        },
+        {
+          "texto": "Pacaembu",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade fica o Mineirão?",
+      "fonte": "Wikipédia: Mineirão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Belo Horizonte",
+          "certa": true
+        },
+        {
+          "texto": "Rio de Janeiro",
+          "certa": false
+        },
+        {
+          "texto": "São Paulo",
+          "certa": false
+        },
+        {
+          "texto": "Porto Alegre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual jogador brasileiro é conhecido como \"Fenômeno\"?",
+      "fonte": "FIFA: Ronaldo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ronaldo",
+          "certa": true
+        },
+        {
+          "texto": "Romário",
+          "certa": false
+        },
+        {
+          "texto": "Rivaldo",
+          "certa": false
+        },
+        {
+          "texto": "Adriano",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual país sediou a primeira Copa do Mundo, em 1930?",
+      "fonte": "FIFA: Copa de 1930",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Uruguai",
+          "certa": true
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        },
+        {
+          "texto": "França",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem venceu a primeira Copa do Mundo, em 1930?",
+      "fonte": "FIFA: Copa de 1930",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Uruguai",
+          "certa": true
+        },
+        {
+          "texto": "Argentina",
+          "certa": false
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que Copa aconteceu o \"Maracanazo\", quando o Uruguai venceu o Brasil no jogo decisivo?",
+      "fonte": "FIFA: Copa de 1950",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1950",
+          "certa": true
+        },
+        {
+          "texto": "1958",
+          "certa": false
+        },
+        {
+          "texto": "1970",
+          "certa": false
+        },
+        {
+          "texto": "1962",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual foi o placar de Brasil x Alemanha na semifinal da Copa de 2014?",
+      "fonte": "FIFA: Copa de 2014",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "1 a 7",
+          "certa": true
+        },
+        {
+          "texto": "0 a 3",
+          "certa": false
+        },
+        {
+          "texto": "2 a 4",
+          "certa": false
+        },
+        {
+          "texto": "1 a 5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual jogador argentino ficou famoso pelo gol de \"mão de Deus\"?",
+      "fonte": "FIFA: Copa de 1986",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maradona",
+          "certa": true
+        },
+        {
+          "texto": "Messi",
+          "certa": false
+        },
+        {
+          "texto": "Batistuta",
+          "certa": false
+        },
+        {
+          "texto": "Kempes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem foi o capitão do Brasil no penta, em 2002?",
+      "fonte": "FIFA: Copa de 2002",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cafu",
+          "certa": true
+        },
+        {
+          "texto": "Ronaldo",
+          "certa": false
+        },
+        {
+          "texto": "Roberto Carlos",
+          "certa": false
+        },
+        {
+          "texto": "Rivaldo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem marcou os dois gols do Brasil na final da Copa de 2002?",
+      "explicacao": "Brasil 2 x 0 Alemanha.",
+      "fonte": "FIFA: final da Copa de 2002",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Ronaldo",
+          "certa": true
+        },
+        {
+          "texto": "Rivaldo",
+          "certa": false
+        },
+        {
+          "texto": "Ronaldinho",
+          "certa": false
+        },
+        {
+          "texto": "Kaká",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual goleiro foi titular do Brasil no tetra, em 1994?",
+      "fonte": "FIFA: Copa de 1994",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Taffarel",
+          "certa": true
+        },
+        {
+          "texto": "Dida",
+          "certa": false
+        },
+        {
+          "texto": "Marcos",
+          "certa": false
+        },
+        {
+          "texto": "Júlio César",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Como foi decidida a final da Copa de 1994?",
+      "explicacao": "Depois de 0 a 0 contra a Itália.",
+      "fonte": "FIFA: final da Copa de 1994",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Nos pênaltis",
+          "certa": true
+        },
+        {
+          "texto": "Na prorrogação",
+          "certa": false
+        },
+        {
+          "texto": "No tempo normal",
+          "certa": false
+        },
+        {
+          "texto": "Por sorteio",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas vezes o Brasil sediou a Copa do Mundo masculina?",
+      "explicacao": "Em 1950 e em 2014.",
+      "fonte": "FIFA: histórico das Copas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "2",
+          "certa": true
+        },
+        {
+          "texto": "1",
+          "certa": false
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que cor de cartão o árbitro mostra para advertir um jogador?",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Amarelo",
+          "certa": true
+        },
+        {
+          "texto": "Vermelho",
+          "certa": false
+        },
+        {
+          "texto": "Azul",
+          "certa": false
+        },
+        {
+          "texto": "Verde",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "Na cobrança de lateral, o jogador usa as mãos.",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "vf",
+      "texto": "Um gol pode ser marcado direto de um tiro de meta.",
+      "explicacao": "Vale só se a bola entrar no gol do time adversário.",
+      "fonte": "IFAB: Regras do Jogo (Regra 16)",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual é a distância da marca do pênalti até a linha do gol?",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "11 metros",
+          "certa": true
+        },
+        {
+          "texto": "9 metros",
+          "certa": false
+        },
+        {
+          "texto": "16 metros",
+          "certa": false
+        },
+        {
+          "texto": "5 metros",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual jogadora brasileira foi eleita seis vezes a melhor do mundo pela FIFA?",
+      "fonte": "FIFA: Marta",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Marta",
+          "certa": true
+        },
+        {
+          "texto": "Formiga",
+          "certa": false
+        },
+        {
+          "texto": "Cristiane",
+          "certa": false
+        },
+        {
+          "texto": "Debinha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual clube é conhecido como \"Timão\"?",
+      "fonte": "Sport Club Corinthians Paulista",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Corinthians",
+          "certa": true
+        },
+        {
+          "texto": "Palmeiras",
+          "certa": false
+        },
+        {
+          "texto": "Santos",
+          "certa": false
+        },
+        {
+          "texto": "São Paulo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em qual clube Pelé jogou a maior parte da carreira?",
+      "fonte": "Santos FC: Pelé",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Santos",
+          "certa": true
+        },
+        {
+          "texto": "Flamengo",
+          "certa": false
+        },
+        {
+          "texto": "New York Cosmos",
+          "certa": false
+        },
+        {
+          "texto": "Botafogo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual clube é chamado de \"Mengão\"?",
+      "fonte": "Clube de Regatas do Flamengo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Flamengo",
+          "certa": true
+        },
+        {
+          "texto": "Fluminense",
+          "certa": false
+        },
+        {
+          "texto": "Vasco",
+          "certa": false
+        },
+        {
+          "texto": "Botafogo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas Copas do Mundo Pelé ganhou como jogador?",
+      "explicacao": "1958, 1962 e 1970.",
+      "fonte": "FIFA: Pelé",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "3",
+          "certa": true
+        },
+        {
+          "texto": "2",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Na ordem em que o Brasil foi campeão, pelo país-sede",
+      "explicacao": "1958, 1962, 1970 e 1994.",
+      "fonte": "FIFA: histórico das Copas",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "Suécia",
+        "Chile",
+        "México",
+        "Estados Unidos"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes países já ganharam a Copa do Mundo masculina?",
+      "explicacao": "A Holanda foi vice três vezes, mas nunca campeã.",
+      "fonte": "FIFA: campeões da Copa do Mundo",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Espanha",
+          "certa": true
+        },
+        {
+          "texto": "Inglaterra",
+          "certa": true
+        },
+        {
+          "texto": "França",
+          "certa": true
+        },
+        {
+          "texto": "Holanda",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual seleção venceu a Copa de 2018?",
+      "fonte": "FIFA: Copa de 2018",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "França",
+          "certa": true
+        },
+        {
+          "texto": "Croácia",
+          "certa": false
+        },
+        {
+          "texto": "Bélgica",
+          "certa": false
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Quantos minutos dura um jogo de futebol, sem contar os acréscimos?",
+      "fonte": "IFAB: Regras do Jogo",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 60,
+      "max": 120,
+      "certo": 90,
+      "passo": 1,
+      "margem": "nenhuma",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual brasileiro ganhou a Bola de Ouro em 2007, jogando pelo Milan?",
+      "fonte": "France Football: Bola de Ouro 2007",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Kaká",
+          "certa": true
+        },
+        {
+          "texto": "Ronaldinho",
+          "certa": false
+        },
+        {
+          "texto": "Ronaldo",
+          "certa": false
+        },
+        {
+          "texto": "Neymar",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quantas substituições cada time pode fazer numa partida oficial, sem prorrogação?",
+      "fonte": "IFAB: Regras do Jogo, regra 3",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "5",
+          "certa": true
+        },
+        {
+          "texto": "3",
+          "certa": false
+        },
+        {
+          "texto": "4",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O que se marca quando a bola sai pela linha de fundo tocada por último por um defensor?",
+      "fonte": "IFAB: Regras do Jogo, regra 17",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Escanteio",
+          "certa": true
+        },
+        {
+          "texto": "Tiro de meta",
+          "certa": false
+        },
+        {
+          "texto": "Lateral",
+          "certa": false
+        },
+        {
+          "texto": "Pênalti",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual seleção venceu a Copa do Mundo de 2010?",
+      "fonte": "FIFA: Copa do Mundo da África do Sul 2010",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Espanha",
+          "certa": true
+        },
+        {
+          "texto": "Holanda",
+          "certa": false
+        },
+        {
+          "texto": "Alemanha",
+          "certa": false
+        },
+        {
+          "texto": "Itália",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que país foi disputada a Copa do Mundo de 2022?",
+      "fonte": "FIFA: Copa do Mundo do Catar 2022",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Catar",
+          "certa": true
+        },
+        {
+          "texto": "Rússia",
+          "certa": false
+        },
+        {
+          "texto": "Emirados Árabes",
+          "certa": false
+        },
+        {
+          "texto": "Arábia Saudita",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é o maior artilheiro da história das Copas do Mundo?",
+      "fonte": "FIFA: Klose marcou 16 gols em Copas",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Miroslav Klose",
+          "certa": true
+        },
+        {
+          "texto": "Ronaldo",
+          "certa": false
+        },
+        {
+          "texto": "Pelé",
+          "certa": false
+        },
+        {
+          "texto": "Gerd Müller",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Até 2023, quantas Bolas de Ouro Lionel Messi tinha ganhado?",
+      "fonte": "France Football: Ballon d'Or 2023",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "8",
+          "certa": true
+        },
+        {
+          "texto": "5",
+          "certa": false
+        },
+        {
+          "texto": "6",
+          "certa": false
+        },
+        {
+          "texto": "7",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais países sediaram juntos a Copa do Mundo de 2026?",
+      "fonte": "FIFA: Copa do Mundo de 2026",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Estados Unidos",
+          "certa": true
+        },
+        {
+          "texto": "Canadá",
+          "certa": true
+        },
+        {
+          "texto": "México",
+          "certa": true
+        },
+        {
+          "texto": "Brasil",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Com quantos jogadores, no mínimo, um time precisa ficar para o jogo continuar?",
+      "fonte": "IFAB: Regras do Jogo, regra 3",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "7",
+          "certa": true
+        },
+        {
+          "texto": "9",
+          "certa": false
+        },
+        {
+          "texto": "8",
+          "certa": false
+        },
+        {
+          "texto": "5",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual clube é chamado de \"Verdão\"?",
+      "fonte": "Sociedade Esportiva Palmeiras",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Palmeiras",
+          "certa": true
+        },
+        {
+          "texto": "Coritiba",
+          "certa": false
+        },
+        {
+          "texto": "Goiás",
+          "certa": false
+        },
+        {
+          "texto": "Chapecoense",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 95
+}

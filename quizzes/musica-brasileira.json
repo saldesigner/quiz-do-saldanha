@@ -1,0 +1,1172 @@
+{
+  "titulo": "Música brasileira",
+  "descricao": "Samba, forró, bossa e companhia.",
+  "emoji": "🎶",
+  "perguntas": [
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"Garota de Ipanema\" junto com Vinicius de Moraes?",
+      "fonte": "Wikipédia: Garota de Ipanema",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Tom Jobim",
+          "certa": true
+        },
+        {
+          "texto": "Chico Buarque",
+          "certa": false
+        },
+        {
+          "texto": "Caetano Veloso",
+          "certa": false
+        },
+        {
+          "texto": "Roberto Carlos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ritmo se toca com sanfona, zabumba e triângulo?",
+      "fonte": "Wikipédia: Forró",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Forró",
+          "certa": true
+        },
+        {
+          "texto": "Samba-enredo",
+          "certa": false
+        },
+        {
+          "texto": "Bossa nova",
+          "certa": false
+        },
+        {
+          "texto": "Axé",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é conhecido como \"o Rei\" da música brasileira?",
+      "fonte": "Wikipédia: Roberto Carlos",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Roberto Carlos",
+          "certa": true
+        },
+        {
+          "texto": "Gilberto Gil",
+          "certa": false
+        },
+        {
+          "texto": "Tim Maia",
+          "certa": false
+        },
+        {
+          "texto": "Milton Nascimento",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O frevo é um ritmo típico de Pernambuco.",
+      "fonte": "IPHAN: Frevo",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "digitar",
+      "texto": "Qual instrumento de 4 cordas não pode faltar numa roda de samba?",
+      "fonte": "Wikipédia: Cavaquinho",
+      "tempo": 30,
+      "pontos": 1,
+      "aceitas": [
+        "cavaquinho",
+        "cavaco"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes instrumentos é usado na capoeira?",
+      "fonte": "IPHAN: Roda de Capoeira",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Berimbau",
+          "certa": true
+        },
+        {
+          "texto": "Gaita de foles",
+          "certa": false
+        },
+        {
+          "texto": "Harpa",
+          "certa": false
+        },
+        {
+          "texto": "Violino",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "As notas musicais em ordem",
+      "fonte": "Bohumil Med, \"Teoria da Música\"",
+      "tempo": 20,
+      "pontos": 1,
+      "itens": [
+        "Dó",
+        "Ré",
+        "Mi",
+        "Fá"
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "\"Asa Branca\" é uma música de qual artista?",
+      "explicacao": "Luiz Gonzaga compôs com Humberto Teixeira, em 1947.",
+      "fonte": "Wikipédia: Asa Branca (canção)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Luiz Gonzaga",
+          "certa": true
+        },
+        {
+          "texto": "Djavan",
+          "certa": false
+        },
+        {
+          "texto": "Cazuza",
+          "certa": false
+        },
+        {
+          "texto": "Ivete Sangalo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantora ficou conhecida como \"a Pequena Notável\"?",
+      "fonte": "Wikipédia: Carmen Miranda",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Carmen Miranda",
+          "certa": true
+        },
+        {
+          "texto": "Elis Regina",
+          "certa": false
+        },
+        {
+          "texto": "Gal Costa",
+          "certa": false
+        },
+        {
+          "texto": "Rita Lee",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quais destes artistas fizeram parte da Tropicália?",
+      "explicacao": "Roberto Carlos foi da Jovem Guarda.",
+      "fonte": "Wikipédia: Tropicália",
+      "tempo": 30,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Caetano Veloso",
+          "certa": true
+        },
+        {
+          "texto": "Gilberto Gil",
+          "certa": true
+        },
+        {
+          "texto": "Gal Costa",
+          "certa": true
+        },
+        {
+          "texto": "Roberto Carlos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Em que ano Ary Barroso compôs \"Aquarela do Brasil\"?",
+      "fonte": "Wikipédia: Aquarela do Brasil",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1920,
+      "max": 1980,
+      "certo": 1939,
+      "passo": 1,
+      "margem": "media",
+      "unidade": ""
+    },
+    {
+      "tipo": "enquete",
+      "texto": "Qual ritmo anima mais a festa?",
+      "tempo": 20,
+      "jogadores": false,
+      "opcoes": [
+        {
+          "texto": "Samba"
+        },
+        {
+          "texto": "Forró"
+        },
+        {
+          "texto": "Sertanejo"
+        },
+        {
+          "texto": "Funk"
+        },
+        {
+          "texto": "Pagode"
+        },
+        {
+          "texto": "MPB"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"Carinhoso\"?",
+      "explicacao": "A letra é de João de Barro, o Braguinha.",
+      "fonte": "Instituto Moreira Salles: Pixinguinha",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pixinguinha",
+          "certa": true
+        },
+        {
+          "texto": "Cartola",
+          "certa": false
+        },
+        {
+          "texto": "Noel Rosa",
+          "certa": false
+        },
+        {
+          "texto": "Tom Jobim",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem é chamado de \"Rei do Baião\"?",
+      "fonte": "Wikipédia: Luiz Gonzaga",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Luiz Gonzaga",
+          "certa": true
+        },
+        {
+          "texto": "Dominguinhos",
+          "certa": false
+        },
+        {
+          "texto": "Jackson do Pandeiro",
+          "certa": false
+        },
+        {
+          "texto": "Gilberto Gil",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem ficou conhecida como \"Rainha dos Baixinhos\"?",
+      "fonte": "Wikipédia: Xuxa",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Xuxa",
+          "certa": true
+        },
+        {
+          "texto": "Angélica",
+          "certa": false
+        },
+        {
+          "texto": "Eliana",
+          "certa": false
+        },
+        {
+          "texto": "Mara Maravilha",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Renato Russo foi vocalista de qual banda?",
+      "fonte": "Wikipédia: Legião Urbana",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Legião Urbana",
+          "certa": true
+        },
+        {
+          "texto": "Titãs",
+          "certa": false
+        },
+        {
+          "texto": "Paralamas do Sucesso",
+          "certa": false
+        },
+        {
+          "texto": "Barão Vermelho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Cazuza começou a carreira como vocalista de qual banda?",
+      "fonte": "Wikipédia: Barão Vermelho",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Barão Vermelho",
+          "certa": true
+        },
+        {
+          "texto": "Legião Urbana",
+          "certa": false
+        },
+        {
+          "texto": "Titãs",
+          "certa": false
+        },
+        {
+          "texto": "Ira!",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantora gravou \"O Bêbado e a Equilibrista\"?",
+      "explicacao": "A canção é de João Bosco e Aldir Blanc.",
+      "fonte": "Instituto Moreira Salles: Elis Regina",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Elis Regina",
+          "certa": true
+        },
+        {
+          "texto": "Gal Costa",
+          "certa": false
+        },
+        {
+          "texto": "Maria Bethânia",
+          "certa": false
+        },
+        {
+          "texto": "Marisa Monte",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"Construção\" (1971)?",
+      "fonte": "Wikipédia: Construção (canção)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Chico Buarque",
+          "certa": true
+        },
+        {
+          "texto": "Caetano Veloso",
+          "certa": false
+        },
+        {
+          "texto": "Milton Nascimento",
+          "certa": false
+        },
+        {
+          "texto": "Djavan",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual instrumento de fole e teclas é a cara do forró?",
+      "fonte": "Wikipédia: Acordeão",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Sanfona",
+          "certa": true
+        },
+        {
+          "texto": "Cavaquinho",
+          "certa": false
+        },
+        {
+          "texto": "Pandeiro",
+          "certa": false
+        },
+        {
+          "texto": "Flauta",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Em que cidade nasceu a bossa nova?",
+      "fonte": "Ruy Castro, \"Chega de Saudade\" (1990)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rio de Janeiro",
+          "certa": true
+        },
+        {
+          "texto": "Salvador",
+          "certa": false
+        },
+        {
+          "texto": "São Paulo",
+          "certa": false
+        },
+        {
+          "texto": "Recife",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual gravação de João Gilberto é considerada o marco da bossa nova?",
+      "explicacao": "Lançada em 1958.",
+      "fonte": "Ruy Castro, \"Chega de Saudade\" (1990)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "\"Chega de Saudade\"",
+          "certa": true
+        },
+        {
+          "texto": "\"Garota de Ipanema\"",
+          "certa": false
+        },
+        {
+          "texto": "\"Aquarela do Brasil\"",
+          "certa": false
+        },
+        {
+          "texto": "\"Asa Branca\"",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual ritmo pernambucano tem passistas com sombrinhas coloridas?",
+      "fonte": "IPHAN: Frevo",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Frevo",
+          "certa": true
+        },
+        {
+          "texto": "Axé",
+          "certa": false
+        },
+        {
+          "texto": "Samba de roda",
+          "certa": false
+        },
+        {
+          "texto": "Carimbó",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O carimbó é um ritmo típico de qual estado?",
+      "fonte": "IPHAN: Carimbó",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pará",
+          "certa": true
+        },
+        {
+          "texto": "Bahia",
+          "certa": false
+        },
+        {
+          "texto": "Rio Grande do Sul",
+          "certa": false
+        },
+        {
+          "texto": "Paraná",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual instrumento é tocado com as mãos e tem platinelas na borda?",
+      "fonte": "Wikipédia: Pandeiro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Pandeiro",
+          "certa": true
+        },
+        {
+          "texto": "Surdo",
+          "certa": false
+        },
+        {
+          "texto": "Tamborim",
+          "certa": false
+        },
+        {
+          "texto": "Cuíca",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual instrumento do samba faz um som parecido com um \"ronco\"?",
+      "fonte": "Wikipédia: Cuíca",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Cuíca",
+          "certa": true
+        },
+        {
+          "texto": "Agogô",
+          "certa": false
+        },
+        {
+          "texto": "Reco-reco",
+          "certa": false
+        },
+        {
+          "texto": "Chocalho",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"Mas que Nada\"?",
+      "explicacao": "Gravada por ele em 1963.",
+      "fonte": "Wikipédia: Mas que Nada",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jorge Ben Jor",
+          "certa": true
+        },
+        {
+          "texto": "Tim Maia",
+          "certa": false
+        },
+        {
+          "texto": "Wilson Simonal",
+          "certa": false
+        },
+        {
+          "texto": "Roberto Carlos",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Tim Maia é um dos maiores nomes de qual estilo?",
+      "fonte": "Wikipédia: Tim Maia",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Soul e funk",
+          "certa": true
+        },
+        {
+          "texto": "Sertanejo raiz",
+          "certa": false
+        },
+        {
+          "texto": "Bossa nova",
+          "certa": false
+        },
+        {
+          "texto": "Choro",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual dupla gravou \"É o Amor\"?",
+      "fonte": "Wikipédia: É o Amor",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Zezé Di Camargo & Luciano",
+          "certa": true
+        },
+        {
+          "texto": "Chitãozinho & Xororó",
+          "certa": false
+        },
+        {
+          "texto": "Leandro & Leonardo",
+          "certa": false
+        },
+        {
+          "texto": "Bruno & Marrone",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual dupla sertaneja gravou \"Evidências\"?",
+      "fonte": "Wikipédia: Evidências (canção)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Chitãozinho & Xororó",
+          "certa": true
+        },
+        {
+          "texto": "Zezé Di Camargo & Luciano",
+          "certa": false
+        },
+        {
+          "texto": "Victor & Leo",
+          "certa": false
+        },
+        {
+          "texto": "Milionário & José Rico",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem canta \"Andar com Fé\"?",
+      "fonte": "Wikipédia: Gilberto Gil",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Gilberto Gil",
+          "certa": true
+        },
+        {
+          "texto": "Caetano Veloso",
+          "certa": false
+        },
+        {
+          "texto": "Djavan",
+          "certa": false
+        },
+        {
+          "texto": "Milton Nascimento",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantor mineiro é a voz de \"Travessia\" e \"Maria, Maria\"?",
+      "fonte": "Wikipédia: Milton Nascimento",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Milton Nascimento",
+          "certa": true
+        },
+        {
+          "texto": "Djavan",
+          "certa": false
+        },
+        {
+          "texto": "Lô Borges",
+          "certa": false
+        },
+        {
+          "texto": "Beto Guedes",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Que movimento musical mineiro reuniu Milton Nascimento e Lô Borges nos anos 1970?",
+      "fonte": "Wikipédia: Clube da Esquina",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Clube da Esquina",
+          "certa": true
+        },
+        {
+          "texto": "Tropicália",
+          "certa": false
+        },
+        {
+          "texto": "Jovem Guarda",
+          "certa": false
+        },
+        {
+          "texto": "Manguebeat",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O manguebeat surgiu em qual cidade?",
+      "explicacao": "Liderado por Chico Science & Nação Zumbi.",
+      "fonte": "Wikipédia: Manguebeat",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Recife",
+          "certa": true
+        },
+        {
+          "texto": "Salvador",
+          "certa": false
+        },
+        {
+          "texto": "Belo Horizonte",
+          "certa": false
+        },
+        {
+          "texto": "Porto Alegre",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual movimento dos anos 1960 tinha Roberto Carlos, Erasmo Carlos e Wanderléa?",
+      "fonte": "Wikipédia: Jovem Guarda",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jovem Guarda",
+          "certa": true
+        },
+        {
+          "texto": "Tropicália",
+          "certa": false
+        },
+        {
+          "texto": "Bossa nova",
+          "certa": false
+        },
+        {
+          "texto": "Clube da Esquina",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "vf",
+      "texto": "O choro é um dos primeiros gêneros de música urbana do Brasil.",
+      "explicacao": "Surgiu no Rio de Janeiro no fim do século XIX.",
+      "fonte": "Wikipédia: Choro",
+      "tempo": 15,
+      "pontos": 1,
+      "resposta": true
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destes é um grande nome do choro?",
+      "fonte": "Instituto Moreira Salles: Jacob do Bandolim",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Jacob do Bandolim",
+          "certa": true
+        },
+        {
+          "texto": "Ivete Sangalo",
+          "certa": false
+        },
+        {
+          "texto": "Anitta",
+          "certa": false
+        },
+        {
+          "texto": "Luan Santana",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual escola de samba do Rio tem as cores verde e rosa?",
+      "fonte": "G.R.E.S. Estação Primeira de Mangueira",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mangueira",
+          "certa": true
+        },
+        {
+          "texto": "Portela",
+          "certa": false
+        },
+        {
+          "texto": "Salgueiro",
+          "certa": false
+        },
+        {
+          "texto": "Beija-Flor",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantora ficou conhecida como \"Rainha da Sofrência\"?",
+      "fonte": "Wikipédia: Marília Mendonça",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Marília Mendonça",
+          "certa": true
+        },
+        {
+          "texto": "Maiara",
+          "certa": false
+        },
+        {
+          "texto": "Simone",
+          "certa": false
+        },
+        {
+          "texto": "Naiara Azevedo",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "O samba-enredo é a música de qual evento?",
+      "fonte": "Liesa: Carnaval do Rio de Janeiro",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Desfile das escolas de samba",
+          "certa": true
+        },
+        {
+          "texto": "Festa junina",
+          "certa": false
+        },
+        {
+          "texto": "Rodeio",
+          "certa": false
+        },
+        {
+          "texto": "Círio de Nazaré",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "ordenar",
+      "texto": "Da mais antiga para a mais recente",
+      "explicacao": "1917, 1947, 1958 e 1971.",
+      "fonte": "Instituto Moreira Salles",
+      "tempo": 30,
+      "pontos": 1,
+      "itens": [
+        "\"Carinhoso\"",
+        "\"Asa Branca\"",
+        "\"Chega de Saudade\"",
+        "\"Construção\""
+      ]
+    },
+    {
+      "tipo": "deslizar",
+      "texto": "Em que ano Tom Jobim e Vinicius de Moraes compuseram \"Garota de Ipanema\"?",
+      "fonte": "Wikipédia: Garota de Ipanema",
+      "tempo": 25,
+      "pontos": 1,
+      "min": 1950,
+      "max": 1980,
+      "certo": 1962,
+      "passo": 1,
+      "margem": "baixa",
+      "unidade": ""
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem gravou \"Ai, Se Eu Te Pego\", sucesso de 2011?",
+      "fonte": "Wikipédia: Ai Se Eu Te Pego",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Michel Teló",
+          "certa": true
+        },
+        {
+          "texto": "Luan Santana",
+          "certa": false
+        },
+        {
+          "texto": "Gusttavo Lima",
+          "certa": false
+        },
+        {
+          "texto": "Lucas Lucco",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual banda dos anos 1990 gravou \"Pelados em Santos\"?",
+      "fonte": "Wikipédia: Mamonas Assassinas (1995)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Mamonas Assassinas",
+          "certa": true
+        },
+        {
+          "texto": "Raimundos",
+          "certa": false
+        },
+        {
+          "texto": "Skank",
+          "certa": false
+        },
+        {
+          "texto": "Charlie Brown Jr.",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Quem compôs \"Trem das Onze\"?",
+      "fonte": "Wikipédia: Trem das Onze (1964)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Adoniran Barbosa",
+          "certa": true
+        },
+        {
+          "texto": "Noel Rosa",
+          "certa": false
+        },
+        {
+          "texto": "Cartola",
+          "certa": false
+        },
+        {
+          "texto": "Paulinho da Viola",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual banda gravou \"Lanterna dos Afogados\"?",
+      "fonte": "Wikipédia: Lanterna dos Afogados (1989)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Os Paralamas do Sucesso",
+          "certa": true
+        },
+        {
+          "texto": "Titãs",
+          "certa": false
+        },
+        {
+          "texto": "Ultraje a Rigor",
+          "certa": false
+        },
+        {
+          "texto": "Capital Inicial",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantora brasileira gravou \"Envolver\" (2021)?",
+      "fonte": "Wikipédia: Envolver",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Anitta",
+          "certa": true
+        },
+        {
+          "texto": "Ludmilla",
+          "certa": false
+        },
+        {
+          "texto": "Pabllo Vittar",
+          "certa": false
+        },
+        {
+          "texto": "Iza",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual cantora ficou conhecida como \"Rainha do Rock\" brasileiro?",
+      "fonte": "Wikipédia: Rita Lee",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Rita Lee",
+          "certa": true
+        },
+        {
+          "texto": "Pitty",
+          "certa": false
+        },
+        {
+          "texto": "Cássia Eller",
+          "certa": false
+        },
+        {
+          "texto": "Marina Lima",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual destas músicas é de Raul Seixas?",
+      "fonte": "Wikipédia: Maluco Beleza (1977)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Maluco Beleza",
+          "certa": true
+        },
+        {
+          "texto": "Faroeste Caboclo",
+          "certa": false
+        },
+        {
+          "texto": "Aluga-se um Coração",
+          "certa": false
+        },
+        {
+          "texto": "Exagerado",
+          "certa": false
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "texto": "Qual grupo de pagode gravou \"Mineirinho\"?",
+      "fonte": "Wikipédia: Só Pra Contrariar (1997)",
+      "tempo": 20,
+      "pontos": 1,
+      "opcoes": [
+        {
+          "texto": "Só Pra Contrariar",
+          "certa": true
+        },
+        {
+          "texto": "Raça Negra",
+          "certa": false
+        },
+        {
+          "texto": "Exaltasamba",
+          "certa": false
+        },
+        {
+          "texto": "Molejo",
+          "certa": false
+        }
+      ]
+    }
+  ],
+  "ordem": 85
+}

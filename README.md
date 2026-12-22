@@ -1,0 +1,78 @@
+# Quiz do Tio Sal
+
+Quiz em família pela rede de casa. O computador mostra as perguntas na TV e cada pessoa responde pelo próprio celular, entrando pelo QR code. Não precisa de internet nem de instalar nada além do Node.js.
+
+Serve para qualquer dia: almoço de domingo, aniversário, viagem ou festa de fim de ano.
+
+## Instalar
+
+1. Instale o [Node.js](https://nodejs.org) (versão 20 ou mais nova).
+2. Baixe este projeto: no GitHub, clique em **Code** e depois em **Download ZIP**, e descompacte a pasta onde quiser.
+3. No Windows, dê dois cliques em **Iniciar Quiz do Tio Sal.bat**. Em outros sistemas, abra um terminal na pasta e rode `npm start`.
+
+Não é preciso rodar `npm install`: tudo o que o jogo usa já vem dentro da pasta.
+
+## Como jogar
+
+1. Dê dois cliques em **Iniciar Quiz do Tio Sal.bat**. A tela grande abre sozinha no navegador.
+2. Escolha um quiz, o jeito de jogar e clique em **Abrir a sala**.
+3. Cada pessoa aponta a câmera do celular para o QR code. Quem preferir pode digitar o endereço que aparece na tela (por exemplo `192.168.15.10:3456`) e o PIN.
+4. Cada um escolhe o nome e monta o boneco. Quando todos aparecerem na sala, clique em **Começar**.
+5. Para avançar, use o botão no canto de baixo ou a **barra de espaço**.
+
+Os celulares precisam estar no **mesmo Wi-Fi** do computador.
+
+## Jeitos de jogar
+
+| Modo | Como funciona |
+|---|---|
+| Clássico | Cada um por si. Quem acerta mais rápido ganha mais pontos (até 1.000 por pergunta). |
+| Equipes | Cada pessoa no seu celular, somando pela equipe. A pontuação é a média do time. |
+
+Antes de abrir a sala, escolha quantas perguntas a partida terá (10, 15, 20, 30 ou todas). As perguntas são sorteadas a cada partida e seguem a ordem do quiz. Por isso, no tema Música, elas continuam indo do básico ao avançado.
+
+## Temas
+
+São 19 temas, com 50 perguntas cada (950 no total):
+
+Conhecimentos gerais, Brasil de ponta a ponta, História, Mundo e geografia, Ciência e espaço, Química, Bichos do mundo, Comidas e sabores, Filmes e desenhos, Música (do básico ao avançado), Música brasileira, Esportes, Futebol, Bíblia (das passagens mais fáceis às mais difíceis), Pequenos gênios, Verdade ou mentira, Contas rápidas, Natal em família e Quem da família?.
+
+Enquanto a pergunta está na tela, aparecem só as quatro formas coloridas pulando. Assim nenhum desenho entrega a resposta.
+
+Depois de cada pergunta, a TV e os celulares mostram a **resposta certa**, uma curiosidade (quando houver) e a **fonte** da informação, para todo mundo aprender.
+
+## Tipos de pergunta
+
+Quiz (uma ou várias certas), verdadeiro ou falso, digitar a resposta, pôr em ordem, chute no número, enquete (que pode usar os nomes de quem está jogando), nuvem de palavras e slide.
+
+Na pergunta de digitar, o anfitrião pode aceitar na hora uma resposta que não estava prevista, com o botão **Aceitar como certa**.
+
+## Criar quizzes
+
+Na tela grande, clique em **Criar ou editar quizzes**. Dá para:
+
+- escrever perguntas de todos os tipos, com imagem e a fonte da resposta;
+- colar perguntas de uma planilha (colunas: pergunta, de 2 a 4 respostas, tempo e número da certa);
+- duplicar e apagar quizzes.
+
+Cada quiz fica num arquivo da pasta `quizzes`. Os apagados vão para `quizzes/lixeira`, de onde dá para recuperar.
+
+## Se o celular não conseguir entrar
+
+- Confira se o celular está no mesmo Wi-Fi que o computador, e não nos dados móveis.
+- Se o computador tiver mais de uma rede, abra a engrenagem na tela grande e escolha o endereço certo.
+- O Firewall do Windows pode bloquear a conexão. Na primeira vez que o jogo abrir, o Windows pode perguntar se permite o acesso: marque **Redes privadas** e clique em Permitir.
+
+## Segurança
+
+A tela grande e o editor só abrem no próprio computador. Assim ninguém pelo celular vê as respostas nem mexe nos quizzes. Para comandar a partida de outro aparelho, inicie com `node servidor.js --anfitriao-na-rede`.
+
+## Para quem mexe no código
+
+- `npm test` roda os testes. Eles jogam partidas inteiras com robôs nos dois modos.
+- `node servidor.js --porta 4000` troca a porta (o padrão é 3456).
+- As bibliotecas (`ws` e `qrcode-generator`) e as fontes ficam dentro da pasta, com as licenças. Por isso não é preciso rodar `npm install`.
+
+## Licença
+
+Código sob a licença MIT (arquivo `LICENSE`). As bibliotecas e as fontes incluídas mantêm as próprias licenças: `ws` (MIT), `qrcode-generator` (MIT), Familjen Grotesk e Shrikhand (SIL Open Font License).

@@ -1,0 +1,168 @@
+/* Celular de quem joga: botões grandes, dá para responder com o polegar. */
+
+body { min-height: 100dvh; font-size: 17px; overscroll-behavior: none; transition: background-color 0.3s; color: #fff;
+  background: radial-gradient(ellipse at 50% 0%, #6a35c4 0%, var(--roxo) 50%, var(--roxo-escuro) 100%) fixed; }
+body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
+#tela { min-height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; max-width: 34rem; margin: 0 auto; }
+#tela:has(> :only-child) { grid-template-rows: 1fr; }
+.corpo { display: flex; flex-direction: column; min-height: 0; }
+.corpo > * { flex: 1; }
+.grande { font-size: clamp(2rem, 9vw, 2.6rem); font-weight: 700; margin: 0; line-height: 1.1; }
+.dica { opacity: 0.8; margin: 0; text-align: center; }
+.link { background: none; border: 0; color: inherit; text-decoration: underline; padding: 0.6rem; font-weight: 600; }
+.botao.largo { width: 100%; min-height: 3.6rem; font-size: 1.2rem; }
+
+/* entrada */
+.entrada { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; padding: 2rem 1.2rem; }
+.entrada .marca { color: #fff; font-size: clamp(2.4rem, 11vw, 3.2rem); text-align: center; text-shadow: 0 4px 0 rgb(0 0 0 / 0.2); }
+.cartao { display: flex; flex-direction: column; gap: 0.9rem; width: 100%; background: #fff; color: var(--tinta); padding: 1.2rem; border-radius: 18px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.25); }
+.campo-pin, .campo-nome, .campo-texto {
+  width: 100%; padding: 0.8rem 1rem; border-radius: 14px; border: 2px solid var(--linha); background: #fff; color: var(--tinta);
+  font-size: 1.5rem; font-weight: 700; text-align: center;
+}
+.campo-pin { font-size: 2rem; letter-spacing: 0.2em; }
+.campo-pin:focus, .campo-nome:focus, .campo-texto:focus { outline: none; border-color: var(--roxo); }
+.quiz-nome { margin: 0; font-weight: 700; font-size: 1.3rem; text-align: center; }
+.voltar { background: var(--verde); box-shadow: 0 4px 0 #1a6008; }
+
+.boneco { display: grid; grid-template-columns: 8rem 1fr; gap: 0.4rem 1rem; align-items: center; }
+.boneco-grande { width: 8rem; height: 8rem; grid-row: span 2; }
+.boneco-partes { display: grid; gap: 0.3rem; }
+.parte { display: grid; grid-template-columns: 2.6rem 1fr 2.6rem; align-items: center; text-align: center; font-weight: 600; font-size: 0.95rem; }
+.seta { width: 2.6rem; height: 2.4rem; border: 0; border-radius: 14px; background: var(--cinza); color: var(--tinta); font-size: 1.3rem; font-weight: 700; }
+.seta:disabled { opacity: 0.3; }
+.boneco .link { grid-column: 2; justify-self: start; padding: 0.2rem 0; color: var(--roxo); }
+.sorteio { text-align: center; display: grid; gap: 0.4rem; justify-items: center; }
+.sorteio p { margin: 0; }
+.nome-sorteado { font-size: 1.8rem !important; font-weight: 700; color: var(--roxo); }
+
+/* topo e rodapé durante o jogo */
+.topo { display: flex; justify-content: space-between; padding: 0.6rem 1rem; background: rgb(255 255 255 / 0.95); color: var(--tinta); font-weight: 700; box-shadow: 0 2px 4px rgb(0 0 0 / 0.1); }
+.rodape { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 1rem; background: rgb(255 255 255 / 0.95); color: var(--tinta); box-shadow: 0 -2px 4px rgb(0 0 0 / 0.08); }
+.rodape-boneco { width: 2.4rem; height: 2.4rem; }
+.rodape-nome { font-weight: 700; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rodape-pontos { font-weight: 700; padding: 0.2rem 0.9rem; border-radius: 14px; background: var(--tinta); color: #fff; }
+
+.sala, .pronto, .leitura, .recado, .podio-cel, .resultado-cel, .aposta {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; padding: 1.5rem 1.2rem; text-align: center;
+}
+.sala p, .pronto p, .recado p, .podio-cel p, .resultado-cel p { margin: 0; }
+.boneco-sala { width: 9rem; height: 9rem; border-radius: 50%; box-shadow: 0 0 0 5px #fff, 0 10px 24px rgb(0 0 0 / 0.3); animation: balancar 3s ease-in-out infinite; }
+@keyframes balancar { 50% { transform: translateY(-6px); } }
+.sala .botao.secundario { color: var(--tinta); }
+.recado p { font-size: 1.3rem; }
+.ampulheta { font-size: 3.5rem; animation: girar 2s ease-in-out infinite; }
+@keyframes girar { 50% { transform: rotate(180deg); } }
+.dobro { color: var(--ouro); font-weight: 700; font-size: 1.3rem; }
+.pergunta-cel { font-size: 1.5rem; font-weight: 700; text-align: center; margin: 0; line-height: 1.2; }
+.pergunta-cel.pequena { font-size: 1.1rem; flex: 0 !important; }
+
+.escolha-equipe { display: grid; gap: 0.5rem; width: 100%; }
+.escolha-equipe p { font-weight: 700; }
+.equipe-op { display: grid; text-align: left; padding: 0.8rem 1rem; border-radius: 16px; border: 0; background: rgb(0 0 0 / 0.25); color: #fff; }
+.equipe-op[aria-pressed='true'] { background: #fff; color: var(--tinta); }
+.equipe-op small { opacity: 0.75; }
+
+.reacoes { display: flex; justify-content: center; gap: 0.3rem; flex-wrap: wrap; margin-top: auto; padding-top: 1rem; }
+.reacoes button { border: 0; background: rgb(0 0 0 / 0.2); font-size: 1.6rem; width: 3.2rem; height: 3.2rem; border-radius: 50%; }
+.reacoes button:active { transform: scale(1.25); }
+
+/* respostas */
+.resposta { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.6rem; }
+.resposta .dica { color: var(--suave); opacity: 1; flex: 0 !important; }
+.ladrilhos { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; min-height: 60dvh; }
+.ladrilhos.n2 { grid-template-columns: 1fr; }
+.ladrilho {
+  border: 0; border-radius: 14px; background: var(--cor); color: #fff; box-shadow: inset 0 -6px 0 var(--sombra);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.6rem; padding: 0.8rem;
+  font-weight: 700; font-size: 1.15rem; line-height: 1.15; text-shadow: 0 1px 2px rgb(0 0 0 / 0.25);
+}
+.ladrilho:active { transform: scale(0.97); }
+.ladrilho .simbolo { font-size: 5rem; filter: drop-shadow(0 3px 0 rgb(0 0 0 / 0.2)); }
+.ladrilhos[data-com-texto] .ladrilho .simbolo { font-size: 2.6rem; }
+.ladrilho[aria-pressed='true'] { box-shadow: inset 0 0 0 6px #fff, inset 0 0 0 9px var(--sombra); }
+.ladrilho[aria-pressed='true']::after { content: '✓'; font-size: 1.6rem; }
+.lista-pessoas { display: grid; gap: 0.5rem; }
+.pessoa-op { display: flex; align-items: center; gap: 0.8rem; padding: 0.5rem 1rem; border: 0; border-radius: 16px; background: #fff; color: var(--tinta); font-weight: 700; font-size: 1.2rem; text-align: left; box-shadow: 0 2px 0 var(--linha); }
+.pessoa-op-boneco { width: 3rem; height: 3rem; flex: none; }
+.resposta .cartao { flex: 0 !important; }
+.mostrador { font-size: 3rem; font-weight: 700; text-align: center; margin: 0.5rem 0 0; color: var(--roxo); flex: 0 !important; }
+.deslizador { width: 100%; accent-color: var(--roxo); height: 3rem; flex: 0 !important; }
+.limites { display: flex; justify-content: space-between; color: var(--suave); font-weight: 700; flex: 0 !important; }
+.ajuste { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; flex: 0 !important; }
+.ajuste .botao { font-size: 1.8rem; }
+.resposta > .botao.largo { flex: 0; }
+.ordenar { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; flex: 0 !important; }
+.ordenar li { display: flex; align-items: center; gap: 0.6rem; padding: 0.5rem 0.5rem 0.5rem 0.8rem; border-radius: 14px; background: var(--cor); color: #fff; font-weight: 700; }
+.ordenar li .simbolo { font-size: 1.6rem; }
+.ordenar-texto { flex: 1; text-align: left; }
+.ordenar-botoes { display: flex; gap: 0.3rem; }
+.ordenar .seta { background: rgb(0 0 0 / 0.22); color: #fff; }
+
+/* aposta do modo confiança */
+.botao-aposta { width: 100%; border: 0; border-radius: 18px; padding: 1.2rem; display: grid; gap: 0.3rem; font-size: 1.05rem; }
+.botao-aposta strong { font-size: 1.6rem; }
+.turbo { background: var(--laranja); color: var(--tinta); box-shadow: inset 0 -6px 0 #c76f00; }
+.seguro { background: #fff; color: var(--tinta); box-shadow: inset 0 -6px 0 var(--linha); }
+
+/* resultado: a tela inteira fica da cor do que aconteceu */
+body[data-resultado='certo'] { background: var(--verde); }
+body[data-resultado='errado'] { background: var(--vermelho); }
+body[data-resultado='sem-resposta'] { background: var(--azul); }
+.resultado-cel .grande { animation: aparecer 0.5s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes aparecer { from { transform: scale(0.5); opacity: 0; } }
+.selo {
+  display: grid; place-items: center; width: 7rem; height: 7rem; border-radius: 50%; background: #fff; font-size: 4rem; font-weight: 700;
+  box-shadow: 0 0 0 6px rgb(255 255 255 / 0.35); animation: aparecer 0.6s 0.1s cubic-bezier(.3, 1.6, .5, 1) both;
+}
+.certo .selo { color: var(--verde); }
+.errado .selo { color: var(--vermelho); }
+.sem-resposta .selo { color: var(--azul); }
+.neutro .selo { color: var(--roxo); }
+.sequencia { font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+.sequencia-numero { display: grid; place-items: center; min-width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--laranja); color: #fff; font-size: 1rem; }
+.ganho { width: 100%; max-width: 20rem; padding: 0.6rem 1rem; border-radius: 14px; background: rgb(0 0 0 / 0.3); font-size: 2rem; font-weight: 700; }
+.bonus { font-weight: 700; font-size: 1.15rem; }
+.posicao p { font-weight: 700; font-size: 1.2rem; }
+.posicao .atras { font-weight: 600; font-size: 1rem; opacity: 0.9; margin-top: 0.2rem; }
+
+/* pódio no celular */
+.podio-nome { font-weight: 700; font-size: 1.2rem; }
+.podio-valor { color: var(--ouro); font-weight: 700; }
+.podio-retrato { position: relative; margin: 1rem 0 2rem; }
+.podio-retrato .boneco-sala { width: 11rem; height: 11rem; }
+.faixa {
+  position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%); width: 15rem; height: 3rem; display: grid; place-items: center;
+  background: var(--azul); clip-path: polygon(0 0, 100% 0, 92% 50%, 100% 100%, 0 100%, 8% 50%);
+}
+.faixa-texto { font-weight: 700; }
+.medalha-cel { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: 50%; font-weight: 700; font-size: 1.4rem; color: rgb(0 0 0 / 0.5); }
+.medalha-cel.ouro { background: var(--ouro); }
+.medalha-cel.prata { background: var(--prata); }
+.medalha-cel.bronze { background: var(--bronze); color: #fff; }
+
+.caixa { border: 0; border-radius: 20px; padding: 1.2rem; background: #fff; color: var(--tinta); width: min(92vw, 30rem); }
+.caixa::backdrop { background: rgb(20 10 40 / 0.6); }
+.caixa .boneco { margin-bottom: 1rem; }
+.podio-espera { display: flex; flex-direction: column; }
+.podio-espera > * { flex: 1; }
+.tambor { font-size: 3.5rem; animation: tremer 0.25s ease-in-out infinite alternate; }
+@keyframes tremer { from { transform: rotate(-8deg); } to { transform: rotate(8deg) translateY(-3px); } }
+
+/* ---------- cantos arredondados ---------- */
+.topo { margin: 0.6rem 0.6rem 0; border-radius: 999px; padding: 0.55rem 1.2rem; }
+.rodape { margin: 0 0.6rem 0.6rem; border-radius: 999px; padding: 0.4rem 0.6rem 0.4rem 0.4rem; }
+.rodape-pontos { border-radius: 999px; }
+.ladrilho { border-radius: 22px; }
+.cartao { border-radius: 24px; }
+.campo-pin, .campo-nome, .campo-texto { border-radius: 16px; }
+.ganho { border-radius: 999px; }
+.equipe-op, .pessoa-op, .ordenar li { border-radius: 18px; }
+.botao { border-radius: 16px; }
+
+/* ---------- resposta certa e fonte no celular ---------- */
+.aprender-cel { width: 100%; display: grid; gap: 0.45rem; padding: 0.9rem 1rem; border-radius: 20px; background: rgb(255 255 255 / 0.95); color: var(--tinta); text-align: left; }
+.aprender-cel p { margin: 0; }
+.aprender-certa strong { color: var(--verde); }
+.aprender-texto { font-size: 0.95rem; }
+.aprender-fonte { font-size: 0.85rem; color: var(--suave); }

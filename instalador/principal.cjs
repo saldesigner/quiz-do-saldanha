@@ -1,19 +1,26 @@
-// Programa único do Quiz do Saldanha (Windows). O Node.js e o jogo vão dentro do próprio .exe.
+// Programa único do Quiz do Saldanha (Windows). O Node.js e o jogo vão dentro do próprio .exe,
+// que é um programa de janela (sem a janela preta do terminal).
 //
 // - Aberto de qualquer lugar (por exemplo, da pasta Downloads): instala o jogo na pasta do usuário,
 //   cria os atalhos na área de trabalho e no menu Iniciar, registra em "Aplicativos instalados"
 //   e abre o jogo.
-// - Aberto pelo atalho: abre o jogo.
+// - Aberto pelo atalho: liga o jogo, abre a tela grande no navegador e põe o ícone do jogo ao lado
+//   do relógio. Pelo ícone dá para abrir a tela grande de novo e desligar o jogo.
 // - Com --desinstalar (atalho do menu Iniciar ou "Aplicativos instalados"): tira tudo do computador.
+//
+// O que o jogo escreveria na tela vai para registro.txt, na pasta do programa.
 //
 // Para testes, estas variáveis trocam os lugares de verdade por pastas de teste:
 // QUIZ_PASTA_INSTALACAO, QUIZ_AREA_DE_TRABALHO, QUIZ_MENU_INICIAR, QUIZ_DOCUMENTOS,
-// QUIZ_SEM_REGISTRO=1, QUIZ_SEM_DIALOGO=1 (responde "sim"), QUIZ_NAO_ABRIR=1 e QUIZ_SEM_NAVEGADOR=1.
+// QUIZ_SEM_REGISTRO=1, QUIZ_SEM_DIALOGO=1 (responde "sim"), QUIZ_NAO_ABRIR=1, QUIZ_SEM_NAVEGADOR=1
+// e QUIZ_SEM_BANDEJA=1 (sem o ícone ao lado do relógio).
 
 const sea = require('node:sea');
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 const http = require('node:http');
+const util = require('node:util');
 const crypto = require('node:crypto');
 const { spawn, spawnSync } = require('node:child_process');
 const { createRequire } = require('node:module');
@@ -21,29 +28,49 @@ const { createRequire } = require('node:module');
 const NOME = 'Quiz do Saldanha';
 const CHAVE_REGISTRO = 'HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\QuizDoSaldanha';
 const env = process.env;
-const PASTA = env.QUIZ_PASTA_INSTALACAO || path.join(env.LOCALAPPDATA || path.join(env.USERPROFILE || '.', 'AppData', 'Local'), 'Programs', NOME);
+const PASTA = env.QUIZ_PASTA_INSTALACAO || path.join(env.LOCALAPPDATA || path.join(os.homedir(), 'AppData', 'Local'), 'Programs', NOME);
 const EXE = path.join(PASTA, `${NOME}.exe`);
 const APP = path.join(PASTA, 'app');
 const ICONE = path.join(PASTA, 'icone.ico');
+const BANDEJA = path.join(PASTA, 'bandeja.ps1');
+const REGISTRO = path.join(PASTA, 'registro.txt');
 const ORIGINAIS = path.join(APP, 'quizzes-originais.json');
 const VERSAO = Buffer.from(sea.getAsset('versao')).toString('utf8');
+const BOM = Buffer.from([0xef, 0xbb, 0xbf]); // o PowerShell do Windows só lê acentos em .ps1 com BOM
 
 process.title = NOME;
 const args = process.argv.slice(2);
 const mesmoArquivo = (a, b) => path.resolve(a).toLowerCase() === path.resolve(b).toLowerCase();
 const hash = (dados) => crypto.createHash('sha256').update(dados).digest('hex');
+const semJanela = { windowsHide: true };
 
+// Num programa de janela não há terminal: o que iria para a tela vai para o registro.
+function registrarNoArquivo(...partes) {
+  try {
+    fs.mkdirSync(PASTA, { recursive: true });
+    fs.appendFileSync(REGISTRO, `${util.format(...partes)}\n`);
+  } catch {}
+}
+for (const metodo of ['log', 'info', 'warn', 'error']) console[metodo] = registrarNoArquivo;
+
+/** Roda um script do PowerShell sem abrir janela e devolve o que ele escreveu. */
 function powershell(script) {
-  const r = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-EncodedCommand', Buffer.from(script, 'utf16le').toString('base64')], { encoding: 'utf8', windowsHide: true });
-  if (r.status !== 0) throw new Error((r.stderr || r.stdout || 'PowerShell falhou').trim());
-  return r.stdout.trim();
+  const arquivo = path.join(os.tmpdir(), `quiz-do-saldanha-${process.pid}-${crypto.randomBytes(4).toString('hex')}.ps1`);
+  fs.writeFileSync(arquivo, Buffer.concat([BOM, Buffer.from(`[Console]::OutputEncoding = [Text.Encoding]::UTF8\n${script}`, 'utf8')]));
+  try {
+    const r = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', arquivo], { encoding: 'utf8', ...semJanela });
+    if (r.status !== 0) throw new Error((r.stderr || r.stdout || 'PowerShell falhou').trim());
+    return r.stdout.trim();
+  } finally {
+    fs.rmSync(arquivo, { force: true });
+  }
 }
 const ps = (texto) => `'${String(texto).replace(/'/g, "''")}'`;
 
 /** Caixa de mensagem do Windows. Devolve true para Sim/OK. */
 function avisar(texto, pergunta = false) {
   if (env.QUIZ_SEM_DIALOGO === '1') {
-    console.log(`[aviso] ${texto}`);
+    process.stdout.write(`[aviso] ${texto}\n`);
     return true;
   }
   try {
@@ -51,12 +78,13 @@ function avisar(texto, pergunta = false) {
     const icone = pergunta ? 'Question' : 'Information';
     const r = powershell(`Add-Type -AssemblyName PresentationFramework; [System.Windows.MessageBox]::Show(${ps(texto)}, ${ps(NOME)}, '${botoes}', '${icone}')`);
     return r === 'Yes' || r === 'OK';
-  } catch {
-    console.log(texto);
+  } catch (erro) {
+    registrarNoArquivo(texto, erro);
     return !pergunta;
   }
 }
 
+/** Área de trabalho, menu Iniciar e Documentos de quem usa o computador (também com OneDrive). */
 function pastasDoUsuario() {
   const lidas = (env.QUIZ_AREA_DE_TRABALHO && env.QUIZ_MENU_INICIAR && env.QUIZ_DOCUMENTOS)
     ? {}
@@ -94,6 +122,8 @@ function extrair() {
     fs.writeFileSync(destino, dados);
   }
   fs.writeFileSync(ORIGINAIS, JSON.stringify(originais, null, 2));
+  fs.writeFileSync(ICONE, Buffer.from(sea.getAsset('icone.ico')));
+  fs.writeFileSync(BANDEJA, Buffer.concat([BOM, Buffer.from(sea.getAsset('bandeja.ps1'))]));
   fs.writeFileSync(path.join(APP, 'versao.txt'), VERSAO);
 }
 
@@ -108,8 +138,14 @@ function quizzesDaPessoa() {
 
 // ---------- instalar ----------
 
-function criarAtalho(arquivo, alvo, argumentos, descricao) {
-  powershell(`$s = (New-Object -ComObject WScript.Shell).CreateShortcut(${ps(arquivo)}); $s.TargetPath = ${ps(alvo)}; $s.Arguments = ${ps(argumentos)}; $s.WorkingDirectory = ${ps(PASTA)}; $s.IconLocation = ${ps(`${ICONE},0`)}; $s.Description = ${ps(descricao)}; $s.Save()`);
+function criarAtalhos(desktop, menu) {
+  const atalho = (arquivo, argumentos, descricao) => `$s = $w.CreateShortcut(${ps(arquivo)}); $s.TargetPath = ${ps(EXE)}; $s.Arguments = ${ps(argumentos)}; $s.WorkingDirectory = ${ps(PASTA)}; $s.IconLocation = ${ps(`${ICONE},0`)}; $s.Description = ${ps(descricao)}; $s.Save()`;
+  powershell([
+    '$w = New-Object -ComObject WScript.Shell',
+    atalho(path.join(desktop, `${NOME}.lnk`), '', `Abrir o ${NOME}`),
+    atalho(path.join(menu, `${NOME}.lnk`), '', `Abrir o ${NOME}`),
+    atalho(path.join(menu, `Desinstalar o ${NOME}.lnk`), '--desinstalar', `Tirar o ${NOME} deste computador`),
+  ].join('\n'));
 }
 
 function registrar() {
@@ -121,33 +157,35 @@ function registrar() {
     ['URLInfoAbout', 'REG_SZ', 'https://github.com/saldesigner/quiz-do-saldanha'],
     ['NoModify', 'REG_DWORD', '1'], ['NoRepair', 'REG_DWORD', '1'], ['EstimatedSize', 'REG_DWORD', String(tamanhoKb)],
   ];
-  for (const [nome, tipo, valor] of valores) spawnSync('reg.exe', ['add', CHAVE_REGISTRO, '/v', nome, '/t', tipo, '/d', valor, '/f'], { windowsHide: true });
+  for (const [nome, tipo, valor] of valores) spawnSync('reg.exe', ['add', CHAVE_REGISTRO, '/v', nome, '/t', tipo, '/d', valor, '/f'], semJanela);
 }
 
 function instalar() {
-  console.log(`\n  Instalando o ${NOME}...\n`);
   fs.mkdirSync(PASTA, { recursive: true });
-  try {
-    fs.copyFileSync(process.execPath, EXE);
-  } catch (erro) {
-    if (['EBUSY', 'EPERM', 'EACCES'].includes(erro.code)) {
-      avisar(`O ${NOME} está aberto. Feche a janela do jogo e abra este instalador de novo.`);
-      process.exit(1);
+  // Numa atualização, o jogo antigo pode estar ligado: ele é desligado para o arquivo poder ser trocado.
+  for (let tentativa = 1; ; tentativa++) {
+    try {
+      fs.copyFileSync(process.execPath, EXE);
+      break;
+    } catch (erro) {
+      if (!['EBUSY', 'EPERM', 'EACCES'].includes(erro.code)) throw erro;
+      if (tentativa === 1) spawnSync('taskkill.exe', ['/f', '/fi', `IMAGENAME eq ${NOME}.exe`, '/fi', `PID ne ${process.pid}`], semJanela);
+      if (tentativa === 5) {
+        avisar(`Não consegui atualizar o ${NOME} porque ele está ligado. Desligue o jogo pelo ícone ao lado do relógio (botão direito > Desligar) e abra este instalador de novo.`);
+        process.exit(1);
+      }
+      spawnSync('ping.exe', ['-n', '2', '127.0.0.1'], semJanela); // espera um segundo
     }
-    throw erro;
   }
   extrair();
-  fs.writeFileSync(ICONE, Buffer.from(sea.getAsset('icone.ico')));
   const { desktop, menu } = pastasDoUsuario();
   fs.mkdirSync(menu, { recursive: true });
-  criarAtalho(path.join(desktop, `${NOME}.lnk`), EXE, '', 'Abrir o Quiz do Saldanha');
-  criarAtalho(path.join(menu, `${NOME}.lnk`), EXE, '', 'Abrir o Quiz do Saldanha');
-  criarAtalho(path.join(menu, `Desinstalar o ${NOME}.lnk`), EXE, '--desinstalar', 'Tirar o Quiz do Saldanha deste computador');
+  criarAtalhos(desktop, menu);
   registrar();
-  console.log(`  Pronto! O atalho "${NOME}" está na área de trabalho.\n`);
+  registrarNoArquivo(`Instalado em ${PASTA} (versão ${VERSAO})`);
   if (env.QUIZ_NAO_ABRIR === '1') return;
-  // Abre o jogo já instalado, numa janela própria, e fecha o instalador.
-  spawn('cmd.exe', ['/c', 'start', '""', `"${EXE}"`], { detached: true, stdio: 'ignore', windowsVerbatimArguments: true }).unref();
+  // Liga o jogo já instalado e fecha o instalador.
+  spawn(EXE, ['--primeira-vez'], { detached: true, stdio: 'ignore', cwd: PASTA }).unref();
 }
 
 // ---------- desinstalar ----------
@@ -166,23 +204,24 @@ function desinstalar() {
     fs.mkdirSync(copia, { recursive: true });
     for (const f of minhas) fs.copyFileSync(f, path.join(copia, path.basename(f)));
   }
-  // Fecha o jogo, se estiver aberto em outra janela.
-  spawnSync('taskkill.exe', ['/f', '/fi', `IMAGENAME eq ${NOME}.exe`, '/fi', `PID ne ${process.pid}`], { windowsHide: true });
+  // Desliga o jogo, se estiver ligado (o ícone ao lado do relógio some junto).
+  spawnSync('taskkill.exe', ['/f', '/fi', `IMAGENAME eq ${NOME}.exe`, '/fi', `PID ne ${process.pid}`], semJanela);
   fs.rmSync(path.join(desktop, `${NOME}.lnk`), { force: true });
   fs.rmSync(menu, { recursive: true, force: true });
-  if (env.QUIZ_SEM_REGISTRO !== '1') spawnSync('reg.exe', ['delete', CHAVE_REGISTRO, '/f'], { windowsHide: true });
+  if (env.QUIZ_SEM_REGISTRO !== '1') spawnSync('reg.exe', ['delete', CHAVE_REGISTRO, '/f'], semJanela);
   fs.rmSync(APP, { recursive: true, force: true });
-  fs.rmSync(ICONE, { force: true });
 
   avisar(`O ${NOME} foi desinstalado.${copia ? `\n\nSeus quizzes estão em:\n${copia}` : ''}`);
   // Este próprio .exe só pode ser apagado depois de fechar: um cmd espera um pouco e apaga a pasta.
-  spawn('cmd.exe', ['/c', `ping -n 3 127.0.0.1 >nul & rmdir /s /q "${PASTA}"`], { detached: true, stdio: 'ignore', windowsHide: true, windowsVerbatimArguments: true }).unref();
+  spawn('cmd.exe', ['/c', `ping -n 4 127.0.0.1 >nul & rmdir /s /q "${PASTA}"`], { detached: true, stdio: 'ignore', windowsVerbatimArguments: true, ...semJanela }).unref();
 }
 
 // ---------- jogar ----------
 
-/** Se o jogo já está aberto, só abre a tela grande de novo em vez de ligar outro servidor. */
-function jaAberto() {
+const abrirNoNavegador = (url) => spawn('cmd.exe', ['/c', 'start', '""', `"${url}"`], { detached: true, stdio: 'ignore', windowsVerbatimArguments: true, ...semJanela }).unref();
+
+/** Se o jogo já está ligado, só abre a tela grande de novo em vez de ligar outro. */
+function jaLigado() {
   return new Promise((resolver) => {
     const pedido = http.get({ host: '127.0.0.1', port: 3456, path: '/api/info', headers: { host: 'localhost:3456' }, timeout: 800 }, (res) => {
       let corpo = '';
@@ -194,29 +233,54 @@ function jaAberto() {
   });
 }
 
+/** Ícone ao lado do relógio. Quando a pessoa escolhe "Desligar", o jogo termina. */
+function mostrarIcone({ porta, ip }) {
+  if (env.QUIZ_SEM_BANDEJA === '1') return;
+  const parametros = ['-Icone', ICONE, '-Endereco', `http://localhost:${porta}/anfitriao`, '-Jogo', String(process.pid)];
+  if (ip) parametros.push('-Celulares', `${ip}:${porta}`);
+  if (args.includes('--primeira-vez')) parametros.push('-PrimeiraVez');
+  const bandeja = spawn('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-WindowStyle', 'Hidden', '-File', BANDEJA, ...parametros], { stdio: ['ignore', 'ignore', 'pipe'], ...semJanela });
+  const inicio = Date.now();
+  let erros = '';
+  bandeja.stderr.on('data', (c) => { erros += c; });
+  bandeja.on('exit', (codigo) => {
+    // Se o ícone nem chegou a aparecer, o jogo continua ligado (dá para fechar desligando o computador).
+    if (codigo !== 0 && Date.now() - inicio < 5000) return registrarNoArquivo('O ícone não abriu:', codigo, erros);
+    registrarNoArquivo('Desligado pelo ícone ao lado do relógio.');
+    process.exit(0);
+  });
+  process.on('exit', () => { try { bandeja.kill(); } catch {} });
+}
+
 async function jogar() {
-  if (env.QUIZ_SEM_NAVEGADOR !== '1' && await jaAberto()) {
-    spawn('cmd.exe', ['/c', 'start', '""', '"http://localhost:3456/anfitriao"'], { detached: true, stdio: 'ignore', windowsVerbatimArguments: true }).unref();
+  if (env.QUIZ_SEM_NAVEGADOR !== '1' && await jaLigado()) {
+    abrirNoNavegador('http://localhost:3456/anfitriao');
     return;
   }
   let versao = '';
   try { versao = fs.readFileSync(path.join(APP, 'versao.txt'), 'utf8'); } catch {}
-  if (versao !== VERSAO) extrair();
+  if (versao !== VERSAO || !fs.existsSync(BANDEJA)) extrair();
+  fs.writeFileSync(REGISTRO, `${NOME} ${VERSAO}, ligado em ${new Date().toLocaleString('pt-BR')}\n`);
+  process.on('quiz:no-ar', mostrarIcone);
   const servidor = path.join(APP, 'servidor.js');
-  process.argv = [process.execPath, servidor, ...(env.QUIZ_SEM_NAVEGADOR === '1' ? [] : ['--abrir']), ...args];
+  process.argv = [process.execPath, servidor, ...(env.QUIZ_SEM_NAVEGADOR === '1' ? [] : ['--abrir'])];
   createRequire(servidor)(servidor);
 }
 
 // ---------- início ----------
 
+process.on('uncaughtException', (erro) => {
+  registrarNoArquivo(erro);
+  avisar(`Algo deu errado: ${erro.message}`);
+  process.exit(1);
+});
+
 (async () => {
-  try {
-    if (args.includes('--desinstalar')) desinstalar();
-    else if (!mesmoArquivo(process.execPath, EXE)) instalar();
-    else await jogar();
-  } catch (erro) {
-    console.error(erro);
-    avisar(`Algo deu errado: ${erro.message}`);
-    process.exit(1);
-  }
-})();
+  if (args.includes('--desinstalar')) desinstalar();
+  else if (!mesmoArquivo(process.execPath, EXE)) instalar();
+  else await jogar();
+})().catch((erro) => {
+  registrarNoArquivo(erro);
+  avisar(`Algo deu errado: ${erro.message}`);
+  process.exit(1);
+});

@@ -16,6 +16,14 @@ Na primeira vez, o Windows pode mostrar avisos:
 - **"O Windows protegeu o computador"**: clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o programa é novo e não tem assinatura digital paga.
 - **Firewall do Windows**: marque **Redes privadas** e clique em **Permitir**. Sem isso, os celulares não conseguem entrar.
 
+### Ligar e desligar
+
+O jogo não abre janela preta: ele aparece no navegador e com o seu ícone (as quatro formas coloridas) ao lado do relógio do Windows. Se não encontrar o ícone, clique na setinha **^** ao lado do relógio.
+
+- **Abrir a tela grande de novo:** clique duas vezes no ícone, ou no atalho da área de trabalho.
+- **Desligar o jogo:** clique com o botão direito no ícone e escolha **Desligar o Quiz do Saldanha**.
+- Fechar a aba do navegador não desliga o jogo. Desligar o computador, sim.
+
 ### Desinstalar
 
 Abra o menu Iniciar e clique em **Desinstalar o Quiz do Saldanha**. Também dá pelo Windows: **Configurações > Aplicativos > Aplicativos instalados > Quiz do Saldanha > Desinstalar**.
@@ -24,7 +32,7 @@ Se você criou ou editou algum quiz, uma cópia fica guardada na pasta **Documen
 
 ### Atualizar
 
-Baixe o instalador novo e abra, com o jogo fechado. Os quizzes que você criou ou editou continuam do jeito que estão.
+Baixe o instalador novo e abra. Se o jogo estiver ligado, ele é desligado, atualizado e aberto de novo. Os quizzes que você criou ou editou continuam do jeito que estão.
 
 ## Como jogar
 

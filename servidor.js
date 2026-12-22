@@ -414,10 +414,12 @@ function ouvir() {
     if (principal) console.log(`  Celulares na mesma rede Wi-Fi:   http://${principal.ip}:${porta}`);
     else console.log('  Não achei uma rede. Conecte o computador ao Wi-Fi de casa.');
     console.log(`  Para desligar, feche esta janela ou aperte Ctrl+C.\n${linha}\n`);
+    // Avisa o programa instalado (instalador/principal.cjs), que mostra o ícone ao lado do relógio.
+    process.emit('quiz:no-ar', { porta, ip: principal?.ip });
     if (args.includes('--abrir')) {
       const url = `http://localhost:${porta}/anfitriao`;
       const comando = process.platform === 'win32' ? `start "" "${url}"` : process.platform === 'darwin' ? `open "${url}"` : `xdg-open "${url}"`;
-      exec(comando);
+      exec(comando, { windowsHide: true });
     }
   });
 }

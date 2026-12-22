@@ -1,20 +1,34 @@
 # Quiz do Saldanha
 
-Quiz em família pela rede de casa. O computador mostra as perguntas na TV e cada pessoa responde pelo próprio celular, entrando pelo QR code. Não precisa de internet nem de instalar nada além do Node.js.
+Quiz em família pela rede de casa. O computador mostra as perguntas na TV e cada pessoa responde pelo próprio celular, entrando pelo QR code. Não precisa de internet: tudo roda no computador de casa.
 
 Serve para qualquer dia: almoço de domingo, aniversário, viagem ou festa de fim de ano.
 
-## Instalar
+## Instalar no Windows
 
-1. Instale o [Node.js](https://nodejs.org) (versão 20 ou mais nova).
-2. Baixe este projeto: no GitHub, clique em **Code** e depois em **Download ZIP**, e descompacte a pasta onde quiser.
-3. No Windows, dê dois cliques em **Iniciar Quiz do Saldanha.bat**. Em outros sistemas, abra um terminal na pasta e rode `npm start`.
+1. Baixe o **[Instalar Quiz do Saldanha.exe](https://github.com/saldesigner/quiz-do-saldanha/releases/latest)**.
+2. Dê dois cliques nele. O jogo se instala sozinho, cria o atalho **Quiz do Saldanha** na área de trabalho e já abre.
 
-Não é preciso rodar `npm install`: tudo o que o jogo usa já vem dentro da pasta.
+Não precisa instalar mais nada: o programa já leva tudo o que o jogo usa.
+
+Na primeira vez, o Windows pode mostrar avisos:
+
+- **"O Windows protegeu o computador"**: clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o programa é novo e não tem assinatura digital paga.
+- **Firewall do Windows**: marque **Redes privadas** e clique em **Permitir**. Sem isso, os celulares não conseguem entrar.
+
+### Desinstalar
+
+Abra o menu Iniciar e clique em **Desinstalar o Quiz do Saldanha**. Também dá pelo Windows: **Configurações > Aplicativos > Aplicativos instalados > Quiz do Saldanha > Desinstalar**.
+
+Se você criou ou editou algum quiz, uma cópia fica guardada na pasta **Documentos** antes de o jogo sair do computador.
+
+### Atualizar
+
+Baixe o instalador novo e abra, com o jogo fechado. Os quizzes que você criou ou editou continuam do jeito que estão.
 
 ## Como jogar
 
-1. Dê dois cliques em **Iniciar Quiz do Saldanha.bat**. A tela grande abre sozinha no navegador.
+1. Dê dois cliques no atalho **Quiz do Saldanha** na área de trabalho. A tela grande abre sozinha no navegador.
 2. Escolha um quiz, o jeito de jogar e clique em **Abrir a sala**.
 3. Cada pessoa aponta a câmera do celular para o QR code. Quem preferir pode digitar o endereço que aparece na tela (por exemplo `192.168.15.10:3456`) e o PIN.
 4. Cada um escolhe o nome e monta o boneco. Quando todos aparecerem na sala, clique em **Começar**.
@@ -55,7 +69,7 @@ Na tela grande, clique em **Criar ou editar quizzes**. Dá para:
 - colar perguntas de uma planilha (colunas: pergunta, de 2 a 4 respostas, tempo e número da certa);
 - duplicar e apagar quizzes.
 
-Cada quiz fica num arquivo da pasta `quizzes`. Os apagados vão para `quizzes/lixeira`, de onde dá para recuperar.
+Cada quiz fica num arquivo da pasta `quizzes` (no jogo instalado, em `%LOCALAPPDATA%\Programs\Quiz do Saldanha\app\quizzes`). Os apagados vão para `quizzes/lixeira`, de onde dá para recuperar.
 
 ## Se o celular não conseguir entrar
 
@@ -68,6 +82,9 @@ Cada quiz fica num arquivo da pasta `quizzes`. Os apagados vão para `quizzes/li
 A tela grande e o editor só abrem no próprio computador. Assim ninguém pelo celular vê as respostas nem mexe nos quizzes. Para comandar a partida de outro aparelho, inicie com `node servidor.js --anfitriao-na-rede`.
 
 ## Para quem mexe no código
+
+- Para rodar sem instalar (em qualquer sistema), instale o [Node.js](https://nodejs.org) 20 ou mais novo, baixe o projeto e rode `npm start`. No Windows, também dá para usar o **Iniciar Quiz do Saldanha.bat**.
+- `npm run construir` gera `dist/Instalar Quiz do Saldanha.exe` (precisa do Node.js 25.5 ou mais novo, no Windows). O código do instalador fica em `instalador/`.
 
 - `npm test` roda os testes. Eles jogam partidas inteiras com robôs nos dois modos.
 - `node servidor.js --porta 4000` troca a porta (o padrão é 3456).

@@ -60,7 +60,7 @@ legend { font-weight: 700; font-size: 1.05rem; margin-bottom: 0.5rem; padding: 0
 /* ---------- barra de baixo ---------- */
 .barra { display: flex; align-items: center; gap: 1.2rem; padding: 0.6rem 1.6rem; background: #fff; border-top: 1px solid var(--linha); }
 body[data-fase='biblioteca'] .barra { display: none; }
-.barra-marca { font-size: 2rem; }
+.barra-marca { font-size: 2rem; white-space: nowrap; }
 .entrada-tardia { display: flex; align-items: baseline; gap: 0.45rem; color: var(--suave); flex-wrap: wrap; }
 .entrada-tardia strong { color: var(--tinta); font-size: 1.15rem; }
 .progresso { font-weight: 700; color: var(--suave); margin-left: auto; }
@@ -303,9 +303,18 @@ body[data-fase='biblioteca'] .barra { display: none; }
 
 @media (max-width: 900px) {
   body { overflow: auto; }
-  .biblioteca { grid-template-columns: 1fr; height: auto; }
-  .coluna-quizzes, .coluna-jogo { padding: 1rem 1.2rem; }
-  .cabeca { flex-wrap: wrap; padding: 1rem 1.2rem; }
+  /* Janela estreita: a biblioteca vira uma página só, que rola inteira (topo, quizzes e ajustes),
+     em vez de prender tudo na altura da janela e espremer os quizzes. */
+  body[data-fase='biblioteca'] #palco { height: auto; min-height: 100dvh; }
+  .biblioteca { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; min-height: 100dvh; }
+  .coluna-quizzes, .coluna-jogo { padding: 1rem 1.2rem; overflow: visible; }
+  .coluna-jogo { border-left: 0; border-top: 1px solid var(--linha); }
+  .cartoes { grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
+  .cabeca { flex-wrap: wrap; gap: 0.4rem 1.2rem; padding: 1rem 1.2rem; }
+  .lema { flex-basis: 100%; order: 3; }
+  /* O botão de abrir a sala fica sempre à mão, preso no pé da janela. */
+  .biblioteca { padding-bottom: 6rem; }
+  .coluna-jogo .botao.grande { position: fixed; left: 1rem; right: 1rem; bottom: 0.8rem; z-index: 5; box-shadow: 0 6px 0 #2b0f61, 0 10px 30px rgb(0 0 0 / 0.25); }
   .convite { flex-wrap: wrap; justify-content: center; }
 }
 

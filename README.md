@@ -59,7 +59,7 @@ Antes de abrir a sala, escolha quantas perguntas a partida terá (10, 15, 20, 30
 
 ## Temas
 
-São 19 temas, com 50 perguntas cada (950 no total):
+São 19 temas, com 50 perguntas cada (950 no total). O **Conhecimentos gerais** sorteia perguntas de todos os temas, e a tela mostra de qual tema veio cada uma:
 
 Conhecimentos gerais, Brasil de ponta a ponta, História, Mundo e geografia, Ciência e espaço, Química, Bichos do mundo, Comidas e sabores, Filmes e desenhos, Música (do básico ao avançado), Música brasileira, Esportes, Futebol, Bíblia (das passagens mais fáceis às mais difíceis), Pequenos gênios, Verdade ou mentira, Contas rápidas, Natal em família e Quem da família?.
 
@@ -104,4 +104,4 @@ A tela grande e o editor só abrem no próprio computador. Assim ninguém pelo c
 
 ## Licença
 
-Código sob a licença MIT (arquivo `LICENSE`). As bibliotecas e as fontes incluídas mantêm as próprias licenças: `ws` (MIT), `qrcode-generator` (MIT), Familjen Grotesk e Bebas Neue (SIL Open Font License).
+Código sob a licença MIT (arquivo `LICENSE`). As bibliotecas e as fontes incluídas mantêm as próprias licenças: `ws` (MIT), `qrcode-generator` (MIT), Familjen Grotesk, Fraunces e Bebas Neue (SIL Open Font License).

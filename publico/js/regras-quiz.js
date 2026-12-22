@@ -100,6 +100,8 @@ export function validarQuiz(bruto) {
     emoji: texto(bruto?.emoji, 16) || '🎉',
     perguntas: [],
   };
+  // Quiz de mistura: além das próprias perguntas, sorteia as dos outros temas (Conhecimentos gerais).
+  if (bruto?.mistura === true) quiz.mistura = true;
   if (!quiz.titulo) erros.push('Dê um nome ao quiz.');
   const lista = Array.isArray(bruto?.perguntas) ? bruto.perguntas.slice(0, 100) : [];
   lista.forEach((b, i) => {

@@ -313,7 +313,8 @@ function telaResposta(v) {
     enviar({ t: 'responder', valor });
     vibrar(25);
   };
-  const titulo = p.texto ? h('p.pergunta-cel.pequena', {}, p.texto) : h('p.pergunta-cel.pequena.na-tv', {}, 'Olhe a pergunta na tela grande');
+  const rotulo = h('span.pergunta-rotulo', {}, p.tema ? `${p.tema}, pergunta ${p.numero}` : `Pergunta ${p.numero}`);
+  const titulo = p.texto ? h('div.pergunta-cel.pequena', {}, rotulo, h('span.pergunta-cel-texto', {}, p.texto)) : h('p.pergunta-cel.pequena.na-tv', {}, 'Olhe a pergunta na tela grande');
   switch (p.tipo) {
     case 'quiz':
     case 'vf':
@@ -337,7 +338,10 @@ function telaResposta(v) {
             enviarMulti.disabled = !marcadas.size;
             return undefined;
           },
-        }, simbolo(p.tipo === 'vf' ? [1, 0][i] : i), o.texto ? h('span', {}, o.texto) : null);
+        },
+        h('span.ladrilho-faixa', {}, simbolo(p.tipo === 'vf' ? [1, 0][i] : i), NOMES_SIMBOLOS[p.tipo === 'vf' ? [1, 0][i] : i]),
+        h('span.ladrilho-texto', {}, o.texto ? o.texto : simbolo(p.tipo === 'vf' ? [1, 0][i] : i, 'simbolo grande')),
+        simbolo(p.tipo === 'vf' ? [1, 0][i] : i, 'simbolo marca-dagua'));
       });
       return h('div.resposta', {}, titulo, p.multipla ? h('p.dica', {}, 'Pode marcar mais de uma.') : null,
         h(`div.ladrilhos.n${opcoes.length}`, { 'data-com-texto': opcoes.some((o) => o.texto) ? 'sim' : null }, ladrilhos),
@@ -435,7 +439,8 @@ const SUSPENSE_DO_PODIO_MS = 12600;
 /** A resposta certa e a fonte, para quem jogou aprender. */
 function aprendizado(a) {
   return h('div.aprender-cel', {},
-    a.certa ? h('p.aprender-certa', {}, h('span', {}, 'Resposta: '), h('strong', {}, a.certa)) : null,
+    h('p.aprender-cabeca', {}, h('span', { 'aria-hidden': 'true' }, '✓'), 'Aprenda'),
+    a.certa ? h('p.aprender-certa', {}, h('span', {}, 'A resposta é'), h('strong', {}, a.certa)) : null,
     a.explicacao ? h('p.aprender-texto', {}, a.explicacao) : null,
     a.fonte ? h('p.aprender-fonte', {}, 'Fonte: ', a.fonte) : null);
 }

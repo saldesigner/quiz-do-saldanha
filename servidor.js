@@ -220,8 +220,9 @@ function transmissor(sala) {
 }
 
 async function abrirPartida(ws, { quizId, modo, opcoes }) {
-  const quiz = await acervo.ler(quizId);
+  let quiz = await acervo.ler(quizId);
   if (quiz.problemas.length) throw new Aviso(`Este quiz precisa de ajustes no editor: ${quiz.problemas[0]}`);
+  if (quiz.mistura) quiz = await acervo.misturar(quiz);
   const sala = { anfitrioes: new Set([ws]), celulares: new Map(), vistoEm: Date.now() };
   sala.partida = new Partida({ pin: novoPin(), quiz, modo, opcoes, aoMudar: transmissor(sala) });
   partidas.set(sala.partida.pin, sala);

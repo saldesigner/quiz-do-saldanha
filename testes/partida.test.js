@@ -284,3 +284,17 @@ test('avatar é um dos 48 bonecos; o modelo antigo por partes vira sempre o mesm
   assert.ok(Number.isInteger(limparAvatar({}).boneco));
   assert.ok(Number.isInteger(limparAvatar(null).boneco));
 });
+
+test('Conhecimentos gerais mistura perguntas que valem pontos de todos os temas, com o nome do tema', async () => {
+  const { juntarPerguntas } = await import('../lib/quizzes.js');
+  const base = { titulo: 'Gerais', perguntas: [{ tipo: 'quiz', texto: 'g1' }] };
+  const outros = [
+    { titulo: 'Bíblia', perguntas: [{ tipo: 'quiz', texto: 'b1' }, { tipo: 'vf', texto: 'b2' }] },
+    { titulo: 'Família', perguntas: [{ tipo: 'enquete', texto: 'f1' }, { tipo: 'nuvem', texto: 'f2' }, { tipo: 'slide', texto: 'f3' }] },
+    { titulo: 'Contas', perguntas: [{ tipo: 'deslizar', texto: 'c1', pontos: 0 }, { tipo: 'digitar', texto: 'c2' }] },
+  ];
+  const lista = juntarPerguntas(base, outros);
+  assert.deepEqual(lista.map((p) => p.texto).sort(), ['b1', 'b2', 'c2', 'g1']);
+  assert.equal(lista.find((p) => p.texto === 'b1').tema, 'Bíblia');
+  assert.equal(base.perguntas[0].tema, undefined, 'não altera o quiz original');
+});

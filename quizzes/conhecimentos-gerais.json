@@ -1,7 +1,8 @@
 {
   "titulo": "Conhecimentos gerais",
-  "descricao": "Um pouco de tudo, para aquecer.",
+  "descricao": "Perguntas sorteadas de todos os temas do jogo, mais as próprias.",
   "emoji": "🧠",
+  "mistura": true,
   "perguntas": [
     {
       "tipo": "quiz",

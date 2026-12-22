@@ -2,7 +2,7 @@
 
 import qrcode from '/vendor/qrcode.mjs';
 import {
-  h, $, trocar, simbolo, avatarImagem, conectar, cronometro, CORES, NOMES_MODOS, ROTULOS_TIPO, formatar, formatarValor, ordinal,
+  h, $, trocar, simbolo, avatarImagem, iconeDoTema, conectar, cronometro, CORES, NOMES_MODOS, ROTULOS_TIPO, formatar, formatarValor, ordinal,
 } from './comum.js';
 import { trilhaDe, efeito, destravarSom, ligarSom, somLigado } from './som.js';
 
@@ -106,6 +106,14 @@ async function mostrarBiblioteca() {
 
 let esperaAtualizacao = null;
 
+/** Conhecimentos gerais sorteia das próprias perguntas e das que valem pontos em todos os outros temas. */
+const TIPOS_QUE_VALEM = ['quiz', 'vf', 'digitar', 'ordenar', 'deslizar'];
+const CORES_TEMAS = ['vermelho', 'amarelo', 'verde', 'azul'];
+function perguntasDaMistura(q) {
+  return estado.quizzes.filter((o) => o === q || (!o.mistura && !o.problemas.length))
+    .reduce((soma, o) => soma + o.perguntas.filter((p) => TIPOS_QUE_VALEM.includes(p.tipo) && p.pontos !== 0).length, 0);
+}
+
 /** Pergunta ao jogo instalado se saiu versão nova. A procura no GitHub demora uns segundos depois de ligar. */
 async function procurarAtualizacao(tentativa = 1) {
   clearTimeout(esperaAtualizacao);
@@ -168,16 +176,17 @@ function desenharBiblioteca() {
   const { escolha } = estado;
   const quiz = estado.quizzes.find((q) => q.id === escolha.quizId);
 
-  const lista = h('ul.cartoes', { role: 'listbox', 'aria-label': 'Quizzes' }, estado.quizzes.map((q, i) => {
+  const lista = h('ul.temas', { role: 'listbox', 'aria-label': 'Quizzes' }, estado.quizzes.map((q, i) => {
     const pronto = !q.problemas.length;
+    const conta = q.mistura ? perguntasDaMistura(q) : q.perguntas.filter((p) => p.tipo !== 'slide').length;
     return h('li', {},
-      h(`button.cartao-quiz.cor-${CORES[i % 6]}`, {
+      h(`button.tema.cor-${CORES_TEMAS[i % CORES_TEMAS.length]}`, {
         role: 'option', 'aria-selected': String(q.id === escolha.quizId), disabled: !pronto, title: pronto ? '' : q.problemas[0],
         onclick: () => { escolha.quizId = q.id; desenharBiblioteca(); },
       },
-      h('span.cartao-capa', { 'aria-hidden': 'true' }, q.emoji),
-      h('span.cartao-titulo', {}, q.titulo),
-      h('span.cartao-conta', {}, pronto ? `${q.perguntas.filter((p) => p.tipo !== 'slide').length} perguntas` : 'Precisa de ajuste')));
+      h('span.tema-icone', {}, iconeDoTema(q)),
+      h('span.tema-textos', {}, h('span.tema-titulo', {}, q.titulo), h('span.tema-desc', {}, q.descricao)),
+      h('span.tema-conta', {}, pronto ? h('strong', {}, conta) : null, pronto ? (q.mistura ? 'perguntas de todos os temas' : 'perguntas') : 'Precisa de ajuste')));
   }));
 
   const modos = h('fieldset.modos', {}, h('legend', {}, 'Jeito de jogar'),
@@ -408,6 +417,7 @@ function telaSala(v) {
   const trancada = h('p.trancada', { hidden: !v.trancada }, '🔒 Entrada trancada');
   const el = h('div.sala', {},
     h('header.convite', {},
+      h('p.convite-faixa', {}, simbolo(1), 'Entre pelo celular', h('span', {}, v.quiz.titulo)),
       h('div.convite-bloco', {}, h('span', {}, 'Entre pelo navegador em'), h('strong.endereco', {}, endereco() ?? 'sem rede')),
       h('div.convite-bloco.convite-pin', {}, h('span', {}, 'PIN do jogo:'), h('strong.pin', { 'aria-label': `PIN ${v.pin.split('').join(' ')}` }, pinBonito(v.pin))),
       qrcodeEl ?? h('p', {}, 'Conecte este computador ao Wi-Fi para gerar o QR code.')),
@@ -424,6 +434,7 @@ function telaPronto(v) {
   return {
     el: h('div.pronto', {},
       h('div.pronto-formas', { 'aria-hidden': 'true' }, [0, 1, 2, 3].map((i) => h(`span.cor-${CORES[i]}`, {}, simbolo(i)))),
+      p.tema ? h('p.pronto-tema', {}, p.tema) : null,
       h('p.pronto-numero', {}, `Pergunta ${p.numero}`),
       h('p.pronto-tipo', {}, ROTULOS_TIPO[p.tipo], p.pontos === 2 ? ' · vale o dobro!' : '', p.pontos === 0 ? ' · não vale pontos' : ''),
       h('div.pronto-fio', {}, h('span', { style: { animationDuration: `${v.duracao}ms` } }))),
@@ -435,6 +446,7 @@ function telaLeitura(v) {
   const conversa = v.modo === 'equipes' && v.opcoes.conversa;
   return {
     el: h('div.leitura', {},
+      h('p.pergunta-rotulo', {}, p.tema ? h('span.pergunta-tema', {}, p.tema) : null, `Pergunta ${p.numero} de ${p.total}`),
       h('h1.pergunta-grande', {}, p.texto),
       midia(p) ?? formasPulando(),
       conversa ? h('p.conversa', {}, 'Conversem com a equipe!') : null,
@@ -448,10 +460,11 @@ function respostas(p, resultado) {
   return h(`div.respostas.n${opcoes.length}`, {}, opcoes.map((o, i) => {
     const certa = resultado?.certas?.[i];
     return h(`div.resposta-barra.cor-${corDaOpcao(p.tipo, i)}`, { 'data-certa': resultado?.certas ? String(Boolean(certa)) : null },
-      simbolo(simboloDaOpcao(p.tipo, i)),
+      h('span.resposta-faixa', {}, simbolo(simboloDaOpcao(p.tipo, i))),
       o.avatar ? h('span.resposta-boneco', {}, avatarImagem(o.avatar)) : null,
       h('span.resposta-texto', {}, o.texto),
-      resultado?.certas && certa ? h('span.resposta-certo', { 'aria-label': 'Resposta certa' }, '✓') : null);
+      resultado?.certas && certa ? h('span.resposta-certo', { 'aria-label': 'Resposta certa' }, '✓') : null,
+      simbolo(simboloDaOpcao(p.tipo, i), 'simbolo marca-dagua'));
   }));
 }
 
@@ -466,7 +479,9 @@ function grafico(p, r) {
 }
 
 function topoDaPergunta(p) {
-  return h('header.pergunta-topo', {}, h('h1.pergunta', {}, p.texto));
+  return h('header.pergunta-topo', {},
+    h('p.pergunta-rotulo', {}, p.tema ? h('span.pergunta-tema', {}, p.tema) : null, `Pergunta ${p.numero} de ${p.total}`),
+    h('h1.pergunta', {}, p.texto));
 }
 
 function centroDaPergunta(p) {
@@ -574,7 +589,8 @@ function telaResultado(v) {
 function cartaoDeAprendizado(a) {
   if (!a) return null;
   return h('div.aprender', {},
-    a.certa ? h('p.aprender-certa', {}, h('span', {}, 'Resposta'), h('strong', {}, a.certa)) : null,
+    h('p.aprender-cabeca', {}, h('span', { 'aria-hidden': 'true' }, '✓'), 'Aprenda'),
+    a.certa ? h('p.aprender-certa', {}, h('span', {}, 'A resposta é'), h('strong', {}, a.certa)) : null,
     a.explicacao ? h('p.aprender-texto', {}, a.explicacao) : null,
     a.fonte ? h('p.aprender-fonte', {}, h('span', {}, 'Fonte'), a.fonte) : null);
 }

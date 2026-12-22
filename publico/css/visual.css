@@ -124,7 +124,7 @@ body { background: var(--fundo-claro); background-attachment: fixed; color: var(
 .pronto-fio span { background: #fff; }
 .pronto-formas span { box-shadow: 0 5px 0 rgb(0 0 0 / 0.18); outline: 3px solid #fff; }
 .formas-pulando span { box-shadow: 0 6px 0 var(--sombra); }
-.leitura, .slide { background: var(--fundo-claro); }
+body:not(.celular) .leitura, body:not(.celular) .slide { background: var(--fundo-claro); }
 .pergunta-rotulo { margin: 0; display: flex; gap: 0.8rem; justify-content: center; align-items: center; flex-wrap: wrap; font-size: 0.9rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--vermelho); font-weight: 700; }
 .pergunta-tema { --fita: var(--vermelho); font-size: 0.95em; }
 .pergunta-grande, .slide h1 { font-family: var(--serifa); font-weight: 700; color: var(--tinta); }
@@ -269,7 +269,10 @@ body.celular[data-fase='resposta'] .reacoes button { background: #fff; }
 .celular .ladrilhos { min-height: 14rem; gap: 0.55rem; }
 .pergunta-cel.na-tv { font-family: var(--fonte); color: var(--suave); background: none; box-shadow: none; }
 .pergunta-cel.na-tv::after { display: none; }
-.leitura .pergunta-cel { color: #fff; }
+/* leitura no celular: a pergunta num cartão branco, em letra grande */
+.celular .leitura { background: none; }
+.celular .leitura .pergunta-cel { padding: 1.4rem 1.2rem; border-radius: 20px; background: #fff; color: var(--tinta); box-shadow: 0 6px 0 rgb(0 0 0 / 0.15); font-size: clamp(1.7rem, 7.6vw, 2.4rem); line-height: 1.15; overflow-wrap: anywhere; }
+.celular .leitura .dica { color: #fff; }
 
 /* respostas no celular: faixa escura com a forma e o nome, corpo vivo da mesma cor */
 .ladrilho {

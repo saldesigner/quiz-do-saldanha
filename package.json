@@ -1,6 +1,6 @@
 {
   "name": "quiz-do-saldanha",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Quiz em família pela rede de casa, com entrada por QR code",
   "type": "module",
   "private": true,

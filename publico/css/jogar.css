@@ -14,7 +14,7 @@ body[data-fase='resposta'] { background: var(--cinza); color: var(--tinta); }
 
 /* entrada */
 .entrada { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; padding: 2rem 1.2rem; }
-.entrada .marca { color: #fff; font-size: clamp(3.2rem, 15vw, 4.4rem); text-align: center; text-shadow: 0 4px 0 rgb(0 0 0 / 0.2); }
+.entrada .marca { color: #fff; font-size: clamp(2.4rem, 12vw, 4.4rem); white-space: nowrap; text-align: center; text-shadow: 0 4px 0 rgb(0 0 0 / 0.2); }
 .cartao { display: flex; flex-direction: column; gap: 0.9rem; width: 100%; background: #fff; color: var(--tinta); padding: 1.2rem; border-radius: 18px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.25); }
 .campo-pin, .campo-nome, .campo-texto {
   width: 100%; padding: 0.8rem 1rem; border-radius: 14px; border: 2px solid var(--linha); background: #fff; color: var(--tinta);

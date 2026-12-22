@@ -60,7 +60,7 @@ function telaPin() {
     return undefined;
   };
   trocar(tela, h('div.entrada', {},
-    h('h1.marca', {}, 'Quiz do Tio Sal'),
+    h('h1.marca', {}, 'Quiz do Saldanha'),
     h('form.cartao', { onsubmit: ir }, campo, h('button.botao.largo', { type: 'submit' }, 'Entrar')),
     h('p.dica', {}, 'Ou aponte a câmera para o QR code da tela grande.')));
   campo.focus();

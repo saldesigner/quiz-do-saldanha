@@ -1,4 +1,4 @@
-# Quiz do Tio Sal
+# Quiz do Saldanha
 
 Quiz em família pela rede de casa. O computador mostra as perguntas na TV e cada pessoa responde pelo próprio celular, entrando pelo QR code. Não precisa de internet nem de instalar nada além do Node.js.
 
@@ -8,13 +8,13 @@ Serve para qualquer dia: almoço de domingo, aniversário, viagem ou festa de fi
 
 1. Instale o [Node.js](https://nodejs.org) (versão 20 ou mais nova).
 2. Baixe este projeto: no GitHub, clique em **Code** e depois em **Download ZIP**, e descompacte a pasta onde quiser.
-3. No Windows, dê dois cliques em **Iniciar Quiz do Tio Sal.bat**. Em outros sistemas, abra um terminal na pasta e rode `npm start`.
+3. No Windows, dê dois cliques em **Iniciar Quiz do Saldanha.bat**. Em outros sistemas, abra um terminal na pasta e rode `npm start`.
 
 Não é preciso rodar `npm install`: tudo o que o jogo usa já vem dentro da pasta.
 
 ## Como jogar
 
-1. Dê dois cliques em **Iniciar Quiz do Tio Sal.bat**. A tela grande abre sozinha no navegador.
+1. Dê dois cliques em **Iniciar Quiz do Saldanha.bat**. A tela grande abre sozinha no navegador.
 2. Escolha um quiz, o jeito de jogar e clique em **Abrir a sala**.
 3. Cada pessoa aponta a câmera do celular para o QR code. Quem preferir pode digitar o endereço que aparece na tela (por exemplo `192.168.15.10:3456`) e o PIN.
 4. Cada um escolhe o nome e monta o boneco. Quando todos aparecerem na sala, clique em **Começar**.

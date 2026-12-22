@@ -135,7 +135,7 @@ function desenharBiblioteca() {
 
   trocar(palco, h('div.biblioteca', {},
     h('header.cabeca', {},
-      h('h1.marca', {}, 'Quiz do Tio Sal'),
+      h('h1.marca', {}, 'Quiz do Saldanha'),
       h('p.lema', {}, 'Escolha um quiz, abra a sala e cada pessoa entra pelo celular.'),
       h('a.botao.secundario', { href: '/editor' }, 'Criar ou editar quizzes')),
     h('section.coluna-quizzes', { 'aria-label': 'Escolha o quiz' },
@@ -227,7 +227,7 @@ function barraDeBaixo(v) {
   const conectados = v.jogadores.filter((j) => j.conectado).length;
   return h('div.barra', {},
     emJogo ? h('div.entrada-tardia', {},
-      h('span', {}, 'Ainda dá para entrar em'), h('strong', {}, endereco() ?? ''), h('span', {}, 'com o PIN'), h('strong', {}, pinBonito(v.pin))) : h('span.barra-marca.marca', {}, 'Quiz do Tio Sal'),
+      h('span', {}, 'Ainda dá para entrar em'), h('strong', {}, endereco() ?? ''), h('span', {}, 'com o PIN'), h('strong', {}, pinBonito(v.pin))) : h('span.barra-marca.marca', {}, 'Quiz do Saldanha'),
     v.pergunta && emJogo ? h('span.progresso', {}, `${v.pergunta.numero}/${v.pergunta.total}`) : null,
     h('div.barra-acoes', {},
       h('span.contagem', { title: 'Pessoas conectadas' }, `👤 ${conectados}`),
@@ -346,7 +346,7 @@ function telaSala(v) {
       h('div.convite-bloco.convite-pin', {}, h('span', {}, 'PIN do jogo:'), h('strong.pin', { 'aria-label': `PIN ${v.pin.split('').join(' ')}` }, pinBonito(v.pin))),
       qrcodeEl ?? h('p', {}, 'Conecte este computador ao Wi-Fi para gerar o QR code.')),
     h('div.sala-meio', {},
-      h('h1.marca.sala-marca', {}, 'Quiz do Tio Sal'),
+      h('h1.marca.sala-marca', {}, 'Quiz do Saldanha'),
       h('p.sala-quiz', {}, `${v.quiz.emoji} ${v.quiz.titulo}`, h('span.sala-modo', {}, NOMES_MODOS[v.modo].nome)),
       contador, trancada),
     h('section.chegada', { 'aria-live': 'polite' }, pessoas));

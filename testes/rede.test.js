@@ -192,7 +192,7 @@ test('páginas e API do anfitrião recusam pedidos de outros sites', async () =>
   assert.equal((await fetch(`${base}/api/quizzes/futebol`, { method: 'DELETE' })).status, 403);
   const status = await new Promise((resolve) => http.get({ port: porta, path: '/api/quizzes', headers: { host: 'malicioso.com' } }, (res) => { res.resume(); resolve(res.statusCode); }));
   assert.equal(status, 421);
-  const r = await fetch(`${base}/api/quizzes`, { method: 'POST', headers: { 'x-quiz-tio-sal': '1' }, body: JSON.stringify({ titulo: '' }) });
+  const r = await fetch(`${base}/api/quizzes`, { method: 'POST', headers: { 'x-quiz-saldanha': '1' }, body: JSON.stringify({ titulo: '' }) });
   assert.equal(r.status, 400);
   assert.ok((await r.json()).erros.length);
   const ws = new WebSocket(`ws://localhost:${porta}/ws`, { headers: { origin: 'http://malicioso.com' } });

@@ -7,7 +7,7 @@ const lista = $('#lista');
 const area = $('#area');
 const estado = { quizzes: [], id: null, quiz: null, sujo: false };
 
-const ENVIO = { 'Content-Type': 'application/json', 'x-quiz-tio-sal': '1' };
+const ENVIO = { 'Content-Type': 'application/json', 'x-quiz-saldanha': '1' };
 
 function avisar(texto) {
   document.querySelector('.aviso-flutuante')?.remove();
@@ -193,7 +193,7 @@ function campoImagem(p) {
       const arquivo = e.target.files[0];
       if (!arquivo) return;
       try {
-        const r = await pedir('/api/imagens', { method: 'POST', headers: { 'Content-Type': arquivo.type, 'x-quiz-tio-sal': '1' }, body: arquivo });
+        const r = await pedir('/api/imagens', { method: 'POST', headers: { 'Content-Type': arquivo.type, 'x-quiz-saldanha': '1' }, body: arquivo });
         if (r.erro) throw new Error(r.erro);
         p.imagem = r.caminho;
         marcar();
@@ -296,7 +296,7 @@ function apagar() {
       h('button.botao.perigo', {
         onclick: async () => {
           caixa.close();
-          await pedir(`/api/quizzes/${estado.id}`, { method: 'DELETE', headers: { 'x-quiz-tio-sal': '1' } });
+          await pedir(`/api/quizzes/${estado.id}`, { method: 'DELETE', headers: { 'x-quiz-saldanha': '1' } });
           estado.sujo = false;
           await carregarLista();
           avisar('Quiz apagado.');

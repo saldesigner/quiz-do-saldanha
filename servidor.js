@@ -1,4 +1,4 @@
-// Quiz do Tio Sal: servidor da partida na rede de casa.
+// Quiz do Saldanha: servidor da partida na rede de casa.
 // Uso: node servidor.js [--porta 3456] [--abrir] [--anfitriao-na-rede]
 
 import http from 'node:http';
@@ -109,13 +109,13 @@ async function servirArquivo(res, pasta, relativo) {
 }
 
 const PAGINA_SO_NO_COMPUTADOR = `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Quiz do Tio Sal</title><body style="font:18px system-ui;padding:2rem;max-width:32rem;margin:auto;background:#f2f2f2;color:#1d1b26">
+<title>Quiz do Saldanha</title><body style="font:18px system-ui;padding:2rem;max-width:32rem;margin:auto;background:#f2f2f2;color:#1d1b26">
 <h1>Esta tela só abre no computador da partida</h1><p>Para jogar, volte para a <a style="color:#4b1d9b" href="/">tela de entrada</a> e digite o PIN.</p>
 <p>Para comandar a partida de outro aparelho, inicie o servidor com <code>--anfitriao-na-rede</code>.</p></body>`;
 
 async function tratarApi(req, res, caminho) {
   if (!podeSerAnfitriao(req)) return responder(res, 403, { erro: 'Só o computador da partida pode fazer isso.' });
-  if (req.method !== 'GET' && req.headers['x-quiz-tio-sal'] !== '1') return responder(res, 403, { erro: 'Pedido recusado.' });
+  if (req.method !== 'GET' && req.headers['x-quiz-saldanha'] !== '1') return responder(res, 403, { erro: 'Pedido recusado.' });
 
   if (caminho === '/api/info') {
     return responder(res, 200, { enderecos: enderecos(), porta, anfitriaoNaRede: ANFITRIAO_NA_REDE });
@@ -409,7 +409,7 @@ function ouvir() {
   servidor.listen(porta, '0.0.0.0', () => {
     const [principal] = enderecos();
     const linha = '─'.repeat(54);
-    console.log(`\n${linha}\n  Quiz do Tio Sal está no ar!\n${linha}`);
+    console.log(`\n${linha}\n  Quiz do Saldanha está no ar!\n${linha}`);
     console.log(`  Tela grande (neste computador):  http://localhost:${porta}/anfitriao`);
     if (principal) console.log(`  Celulares na mesma rede Wi-Fi:   http://${principal.ip}:${porta}`);
     else console.log('  Não achei uma rede. Conecte o computador ao Wi-Fi de casa.');

@@ -314,7 +314,7 @@ function telaResposta(v) {
     vibrar(25);
   };
   const rotulo = h('span.pergunta-rotulo', {}, p.tema ? `${p.tema}, pergunta ${p.numero}` : `Pergunta ${p.numero}`);
-  const titulo = p.texto ? h('div.pergunta-cel.pequena', {}, rotulo, h('span.pergunta-cel-texto', {}, p.texto)) : h('p.pergunta-cel.pequena.na-tv', {}, 'Olhe a pergunta na tela grande');
+  const titulo = p.texto ? h('div.pergunta-cel.pequena', { 'data-tamanho': p.texto.length > 110 ? 'longa' : p.texto.length > 60 ? 'media' : 'curta' }, rotulo, h('span.pergunta-cel-texto', {}, p.texto)) : h('p.pergunta-cel.pequena.na-tv', {}, 'Olhe a pergunta na tela grande');
   switch (p.tipo) {
     case 'quiz':
     case 'vf':
@@ -440,6 +440,7 @@ const SUSPENSE_DO_PODIO_MS = 12600;
 function aprendizado(a) {
   return h('div.aprender-cel', {},
     h('p.aprender-cabeca', {}, h('span', { 'aria-hidden': 'true' }, '✓'), 'Aprenda'),
+    h('span.aprender-pilula', { 'aria-hidden': 'true' }),
     a.certa ? h('p.aprender-certa', {}, h('span', {}, 'A resposta é'), h('strong', {}, a.certa)) : null,
     a.explicacao ? h('p.aprender-texto', {}, a.explicacao) : null,
     a.fonte ? h('p.aprender-fonte', {}, 'Fonte: ', a.fonte) : null);

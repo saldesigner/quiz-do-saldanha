@@ -435,7 +435,7 @@ function telaPronto(v) {
     el: h('div.pronto', {},
       h('div.pronto-formas', { 'aria-hidden': 'true' }, [0, 1, 2, 3].map((i) => h(`span.cor-${CORES[i]}`, {}, simbolo(i)))),
       p.tema ? h('p.pronto-tema', {}, p.tema) : null,
-      h('p.pronto-numero', {}, `Pergunta ${p.numero}`),
+      h('p.pronto-numero', {}, h('small', {}, 'Pergunta'), String(p.numero).padStart(2, '0')),
       h('p.pronto-tipo', {}, ROTULOS_TIPO[p.tipo], p.pontos === 2 ? ' · vale o dobro!' : '', p.pontos === 0 ? ' · não vale pontos' : ''),
       h('div.pronto-fio', {}, h('span', { style: { animationDuration: `${v.duracao}ms` } }))),
   };
@@ -480,8 +480,10 @@ function grafico(p, r) {
 
 function topoDaPergunta(p) {
   return h('header.pergunta-topo', {},
-    h('p.pergunta-rotulo', {}, p.tema ? h('span.pergunta-tema', {}, p.tema) : null, `Pergunta ${p.numero} de ${p.total}`),
-    h('h1.pergunta', {}, p.texto));
+    h('span.pergunta-numero', { 'aria-label': `Pergunta ${p.numero} de ${p.total}` }, h('b', {}, String(p.numero).padStart(2, '0')), h('small', {}, `de ${p.total}`)),
+    h('div.pergunta-miolo', {},
+      p.tema ? h('p.pergunta-rotulo', {}, h('span.pergunta-tema', {}, p.tema)) : null,
+      h('h1.pergunta', {}, p.texto)));
 }
 
 function centroDaPergunta(p) {
@@ -589,19 +591,21 @@ function telaResultado(v) {
 function cartaoDeAprendizado(a) {
   if (!a) return null;
   return h('div.aprender', {},
-    h('p.aprender-cabeca', {}, h('span', { 'aria-hidden': 'true' }, '✓'), 'Aprenda'),
-    a.certa ? h('p.aprender-certa', {}, h('span', {}, 'A resposta é'), h('strong', {}, a.certa)) : null,
-    a.explicacao ? h('p.aprender-texto', {}, a.explicacao) : null,
-    a.fonte ? h('p.aprender-fonte', {}, h('span', {}, 'Fonte'), a.fonte) : null);
+    h('div.aprender-balao', {},
+      a.certa ? h('p.aprender-certa', {}, h('span', {}, 'A resposta é'), h('strong', {}, a.certa)) : null,
+      a.explicacao ? h('p.aprender-texto', {}, a.explicacao) : null,
+      a.fonte ? h('p.aprender-fonte', {}, h('span', {}, 'Fonte'), a.fonte) : null),
+    h('p.aprender-cabeca', {}, h('span', { 'aria-hidden': 'true' }, '✓'), 'Aprenda'));
 }
 
 function telaPlacar(v) {
   const linhas = v.placar.slice(0, v.modo === 'equipes' ? 6 : 5);
   const el = h('div.placar', {},
     h('h1.placar-titulo', {}, v.modo === 'equipes' ? 'Placar das equipes' : 'Placar'),
-    h('ol.placar-lista', {}, linhas.map((l) => {
+    h('ol.placar-lista', {}, linhas.map((l, i) => {
       const valor = h('span.placar-pontos', {}, formatar(l.pontos - l.ganho));
-      const linha = h('li.placar-linha', { style: { '--subiu': l.subiu } },
+      const linha = h(`li.placar-linha.cor-${['amarelo', 'vermelho', 'azul', 'verde', 'roxo', 'turquesa'][i % 6]}`, { style: { '--subiu': l.subiu } },
+        h('span.placar-posicao', {}, String(i + 1).padStart(2, '0')),
         h('span.placar-bonecos', {}, l.avatares.map((a) => avatarImagem(a))),
         h('span.placar-nome', {}, l.nome, l.sequencia >= 3 ? h('span.sequencia', { title: `${l.sequencia} acertos seguidos` }, ` 🔥${l.sequencia}`) : null),
         valor);
